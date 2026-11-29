@@ -1,32 +1,30 @@
-# Supervisor geral - Mata Adentro (28/11/2026 08:52 UTC)
+# Supervisor geral - Mata Adentro (29/11/2026 08:40 UTC)
 
 ## Alertas
 
-- REPETICAO de tema: 'generico' em 5 dos ultimos 8 Shorts.
-- 4 pares de Shorts seguidos com o mesmo tema.
-- CENARIO repetido: 'mata' aparece em 5 dos ultimos 8 Shorts.
-- MODELO repetido: 'vovo' aparece em 5 dos ultimos 8 Shorts.
 - Rodizio 2D/3D quebrado nos ultimos 8 Shorts: {'2d': 8}.
 - ESTOQUE baixo de Shorts 3D liberados: 0 (meta >= 3).
 
 ## O que fazer
 
-- Criar roteiros de OUTROS temas (nao 'generico') e novos cenarios/modelos para sair da mesmice.
 - Escrever mais Shorts 3D (temas novos, cenarios novos).
 
 ## Estoque liberado (fila)
 
-- 2D: 4 | 3D: 0
-- Por tema: boitata=1, caipora=1, vitoria-regia=1, pe-de-garrafa=1
+- 2D: 8 | 3D: 0
+- Por tema: pe-de-garrafa=1, lobisomem=1, urutau=1, mula-sem-cabeca=1, mapinguari=1, uirapuru=1, comadre-fulozinha=1, cabeca-de-cuia=1
 
 ## Foco por tema (views/dia, peso 0.5-2.0)
 
 | tema | videos | views/dia | peso |
 |---|---|---|---|
-| generico | 6 | 180 | 1.0 |
+| matinta | 1 | 1158 | 2.0 |
+| iara | 1 | 177 | 0.889 |
+| boiuna | 1 | 84 | 0.772 |
+| generico | 6 | 162 | 0.707 |
 
 ## Foco por formato
 
 | formato | videos | views/dia | peso |
 |---|---|---|---|
-| escolha | 6 | 180 | 1.0 |
+| escolha | 9 | 266 | 1.0 |
