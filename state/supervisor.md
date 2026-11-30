@@ -1,30 +1,32 @@
-# Supervisor geral - Mata Adentro (29/11/2026 08:40 UTC)
+# Supervisor geral - Mata Adentro (30/11/2026 09:46 UTC)
 
 ## Alertas
 
-- Rodizio 2D/3D quebrado nos ultimos 8 Shorts: {'2d': 8}.
-- ESTOQUE baixo de Shorts 3D liberados: 0 (meta >= 3).
+- Nenhum alerta de repeticao ou estoque.
 
 ## O que fazer
 
-- Escrever mais Shorts 3D (temas novos, cenarios novos).
+- Nada urgente.
 
 ## Estoque liberado (fila)
 
-- 2D: 8 | 3D: 0
-- Por tema: pe-de-garrafa=1, lobisomem=1, urutau=1, mula-sem-cabeca=1, mapinguari=1, uirapuru=1, comadre-fulozinha=1, cabeca-de-cuia=1
+- 2D: 9 | 3D: 0
+- Por tema: pe-de-garrafa=1, lobisomem=1, mula-sem-cabeca=1, mapinguari=1, uirapuru=1, comadre-fulozinha=1, corpo-seco=1, cobra-norato=1, minhocao=1
 
 ## Foco por tema (views/dia, peso 0.5-2.0)
 
 | tema | videos | views/dia | peso |
 |---|---|---|---|
-| matinta | 1 | 1158 | 2.0 |
-| iara | 1 | 177 | 0.889 |
-| boiuna | 1 | 84 | 0.772 |
-| generico | 6 | 162 | 0.707 |
+| boitata | 1 | 1834 | 2.0 |
+| vitoria-regia | 1 | 778 | 1.326 |
+| matinta | 1 | 677 | 1.24 |
+| caipora | 1 | 257 | 0.884 |
+| iara | 1 | 131 | 0.778 |
+| boiuna | 1 | 96 | 0.748 |
+| generico | 6 | 158 | 0.551 |
 
 ## Foco por formato
 
 | formato | videos | views/dia | peso |
 |---|---|---|---|
-| escolha | 9 | 266 | 1.0 |
+| escolha | 12 | 393 | 1.0 |
