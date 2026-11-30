@@ -1,13 +1,15 @@
 {
- "atualizado": "30/11/2026 09:46 UTC",
+ "atualizado": "30/11/2026 21:20 UTC",
  "tema_peso": {
-  "generico": 0.551,
-  "iara": 0.778,
-  "boiuna": 0.748,
-  "matinta": 1.24,
-  "vitoria-regia": 1.326,
-  "caipora": 0.884,
-  "boitata": 2.0
+  "generico": 0.563,
+  "iara": 0.764,
+  "boiuna": 0.738,
+  "matinta": 1.17,
+  "vitoria-regia": 1.196,
+  "caipora": 0.889,
+  "boitata": 1.876,
+  "urutau": 1.624,
+  "cabeca-de-cuia": 0.906
  },
  "formato_peso": {
   "escolha": 1.0
