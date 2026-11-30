@@ -94,6 +94,9 @@ def repeticao(c: dict, rec: list) -> float:
 def diversificar(fila: list) -> list:
     """Reordena o grupo do inicio da fila (mesmo motor do primeiro) pelo que menos repete os ultimos videos.
     Nao remove ninguem. Bonus de foco: temas com mais views/dia sobem."""
+    cont = [c for c in fila if c.get("continuacao_de")]      # parte 2 pedida nos comentarios: sempre primeiro
+    if cont:
+        return cont + diversificar([c for c in fila if not c.get("continuacao_de")])
     if len(fila) < 2:
         return fila
     rec = recentes()
