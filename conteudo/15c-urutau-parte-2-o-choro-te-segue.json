@@ -1,0 +1,188 @@
+{
+    "id": "15c-urutau-parte-2-o-choro-te-segue",
+    "ordem": 0,
+    "formato": "escolha",
+    "estilo": "noir",
+    "motor": "2d",
+    "tema": "urutau",
+    "continuacao_de": "15-urutau-canto-da-meia-noite",
+    "titulo": "Parte 2: deu empate. Você pega a trilha de volta... e o choro vem junto. A ou B?",
+    "titulo_youtube": "Urutau parte 2: deu empate nos comentários e o choro seguiu você na trilha. A ou B",
+    "titulo_curto": "URUTAU: PARTE 2",
+    "thumb_texto": "ELE TE SEGUIU",
+    "descricao": "Continuação do vídeo do Urutau. Nos comentários deu empate: um voto para procurar o pássaro e um para voltar pela trilha. Então você fez os dois. O Urutau é uma ave real, de canto triste, que se disfarça de galho seco. No folclore, contam que é o lamento de uma moça apaixonada pela lua. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+    "comentario_fixado": "A: seguir o canto até o rio. B: acender a fogueira e esperar o dia. Qual a sua escolha?",
+    "tags": [
+        "urutau",
+        "mae da lua",
+        "parte 2",
+        "folclore brasileiro",
+        "lendas brasileiras",
+        "voce decide"
+    ],
+    "elenco": {
+        "prot": "exploradora",
+        "f": [
+            "guia"
+        ]
+    },
+    "perfil": "generico",
+    "cenas": [
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Deu empate nos comentários. Metade mandou voltar, metade mandou achar o pássaro."
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Deu empate nos comentários. Metade mandou voltar, metade mandou achar o pássaro.",
+            "destaques": [
+                "empate"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Então você pega a trilha de volta. E o choro vem junto, galho por galho."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Então você pega a trilha de volta. E o choro vem junto, galho por galho.",
+            "destaques": [
+                "junto"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Ele está seguindo a gente? Pássaro não faz isso!"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Ele está seguindo a gente? Pássaro não faz isso!",
+            "destaques": [
+                "seguindo"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Faz quando quer ser visto. Olha o galho seco bem em cima da sua cabeça."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Faz quando quer ser visto. Olha o galho seco bem em cima da sua cabeça.",
+            "destaques": [
+                "galho"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Aquilo tem olho! O galho abriu os olhos!"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Aquilo tem olho! O galho abriu os olhos!",
+            "destaques": [
+                "olhos"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Dizem que é uma moça que chorou tanto pela lua que virou ave. Ela só canta pra quem anda sozinho."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Dizem que é uma moça que chorou tanto pela lua que virou ave. Ela só canta pra quem anda sozinho.",
+            "destaques": [
+                "lua"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Comenta A para seguir o canto até o rio, ou B para acender a fogueira e esperar o dia. A mais votada vira o próximo vídeo."
+                }
+            ],
+            "emocao": "neutro",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Comenta A para seguir o canto até o rio, ou B para acender a fogueira e esperar o dia. A mais votada vira o próximo vídeo.",
+            "destaques": [
+                "escolha"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        }
+    ]
+}
