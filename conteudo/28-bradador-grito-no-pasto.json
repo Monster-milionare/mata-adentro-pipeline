@@ -1,0 +1,187 @@
+{
+ "id": "28-bradador-grito-no-pasto",
+ "ordem": 28,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "bradador",
+ "titulo": "Um grito longo chama no pasto no meio da noite. Você abre a janela ou finge que não ouviu? A ou B?",
+ "titulo_youtube": "O Bradador: o grito veio do pasto. Abrir a janela ou ignorar? A ou B",
+ "titulo_curto": "O GRITO NO PASTO",
+ "thumb_texto": "ABRE OU IGNORA?",
+ "descricao": "O Bradador é uma assombração contada no interior do Brasil: um grito que corre pelos campos à noite. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: abrir a janela. B: fingir que não ouviu. Qual a sua escolha?",
+ "tags": [
+  "bradador",
+  "assombracao",
+  "interior",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "moca",
+  "f": [
+   "vovo"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Um grito atravessou o pasto, e agora está mais perto da sua casa."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "Um grito atravessou o pasto, e agora está mais perto da sua casa.",
+   "destaques": [
+    "mais perto"
+   ],
+   "hora": "noite",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Parece alguém pedindo socorro lá na porteira."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "Parece alguém pedindo socorro lá na porteira.",
+   "destaques": [
+    "socorro"
+   ],
+   "hora": "noite",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Não responde, minha filha. Ninguém passa por ali essa hora."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "Não responde, minha filha. Ninguém passa por ali essa hora.",
+   "destaques": [
+    "Não responde"
+   ],
+   "hora": "noite",
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O povo antigo chama de Bradador, a assombração que só se anuncia gritando."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "O povo antigo chama de Bradador, a assombração que só se anuncia gritando.",
+   "destaques": [
+    "Bradador"
+   ],
+   "hora": "noite",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "E se for mesmo alguém ferido no escuro?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "E se for mesmo alguém ferido no escuro?",
+   "destaques": [
+    "ferido"
+   ],
+   "hora": "noite",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Escuta. Agora o grito disse o seu nome."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "Escuta. Agora o grito disse o seu nome.",
+   "destaques": [
+    "nome"
+   ],
+   "hora": "noite",
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para abrir a janela, ou B para fingir que não ouviu. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "Comenta A para abrir a janela, ou B para fingir que não ouviu. A mais votada vira o próximo vídeo.",
+   "destaques": [
+    "escolha"
+   ],
+   "hora": "noite",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

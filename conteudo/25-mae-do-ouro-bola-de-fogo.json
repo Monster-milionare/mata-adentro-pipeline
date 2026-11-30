@@ -1,0 +1,187 @@
+{
+ "id": "25-mae-do-ouro-bola-de-fogo",
+ "ordem": 25,
+ "formato": "escolha",
+ "estilo": "aquarela",
+ "motor": "2d",
+ "tema": "mae-do-ouro",
+ "titulo": "Uma bola de fogo cai atrás da serra. Você vai atrás do ouro ou fica em casa? A ou B?",
+ "titulo_youtube": "Mãe-do-Ouro: a luz caiu na serra. Ir atrás ou ficar? A ou B",
+ "titulo_curto": "A LUZ NA SERRA",
+ "thumb_texto": "OURO OU CASA?",
+ "descricao": "A Mãe-do-Ouro é uma lenda contada no interior do Brasil: uma luz que cruza o céu e mostraria onde há ouro. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: subir a serra atrás da luz. B: ficar em casa. Qual a sua escolha?",
+ "tags": [
+  "mae do ouro",
+  "serra",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "caipira",
+  "f": [
+   "vovo"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma bola de fogo acabou de cruzar o céu e cair atrás da serra."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "Uma bola de fogo acabou de cruzar o céu e cair atrás da serra.",
+   "destaques": [
+    "bola de fogo"
+   ],
+   "hora": "noite",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Aquilo brilhou como ouro. Dá pra ir lá a pé."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "Aquilo brilhou como ouro. Dá pra ir lá a pé.",
+   "destaques": [
+    "ouro"
+   ],
+   "hora": "noite",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Senta aí. Quem corre atrás dessa luz esquece o caminho de volta."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "Senta aí. Quem corre atrás dessa luz esquece o caminho de volta.",
+   "destaques": [
+    "volta"
+   ],
+   "hora": "noite",
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Contam que a Mãe-do-Ouro mostra o tesouro só para quem ela escolhe."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "Contam que a Mãe-do-Ouro mostra o tesouro só para quem ela escolhe.",
+   "destaques": [
+    "escolhe"
+   ],
+   "hora": "noite",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "E se for a minha única chance de pagar o sítio?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "E se for a minha única chance de pagar o sítio?",
+   "destaques": [
+    "chance"
+   ],
+   "hora": "noite",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Olha lá. A luz acendeu de novo, como se esperasse você."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "Olha lá. A luz acendeu de novo, como se esperasse você.",
+   "destaques": [
+    "esperasse"
+   ],
+   "hora": "noite",
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para subir a serra atrás da luz, ou B para ficar em casa. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "fala": "Comenta A para subir a serra atrás da luz, ou B para ficar em casa. A mais votada vira o próximo vídeo.",
+   "destaques": [
+    "escolha"
+   ],
+   "hora": "noite",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

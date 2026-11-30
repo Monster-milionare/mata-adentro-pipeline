@@ -1,0 +1,187 @@
+{
+ "id": "26-caboclo-dagua-canoa",
+ "ordem": 26,
+ "formato": "escolha",
+ "estilo": "sepia",
+ "motor": "2d",
+ "tema": "caboclo-dagua",
+ "titulo": "Uma mão segura a borda da sua canoa. Você oferece fumo ou rema com força? A ou B?",
+ "titulo_youtube": "Caboclo-d'Água: algo segurou a canoa. Oferecer ou remar? A ou B",
+ "titulo_curto": "ALGO SEGUROU",
+ "thumb_texto": "OFERECE OU REMA?",
+ "descricao": "O Caboclo-d'Água é uma lenda dos barqueiros do rio São Francisco: um ser das águas que vira canoas e que alguns tentam agradar com fumo. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: oferecer fumo. B: remar com força. Qual a sua escolha?",
+ "tags": [
+  "caboclo dagua",
+  "rio sao francisco",
+  "barqueiro",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "pescador",
+  "f": [
+   "ribeirinha"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "A canoa parou no meio do rio, e ninguém soltou o remo."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "fala": "A canoa parou no meio do rio, e ninguém soltou o remo.",
+   "destaques": [
+    "parou"
+   ],
+   "hora": "entardecer",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Tem uma mão escura segurando a borda."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "fala": "Tem uma mão escura segurando a borda.",
+   "destaques": [
+    "mão"
+   ],
+   "hora": "entardecer",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Pai, não olha pra ela. Pega o fumo, rápido!"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "fala": "Pai, não olha pra ela. Pega o fumo, rápido!",
+   "destaques": [
+    "fumo"
+   ],
+   "hora": "entardecer",
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Os barqueiros contam do Caboclo-d'Água, dono dos poços fundos do São Francisco."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "fala": "Os barqueiros contam do Caboclo-d'Água, dono dos poços fundos do São Francisco.",
+   "destaques": [
+    "Caboclo-d'Água"
+   ],
+   "hora": "entardecer",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Se eu bater o remo, ele pode virar a gente."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "fala": "Se eu bater o remo, ele pode virar a gente.",
+   "destaques": [
+    "virar"
+   ],
+   "hora": "entardecer",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "A água está subindo dentro da canoa!"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "fala": "A água está subindo dentro da canoa!",
+   "destaques": [
+    "subindo"
+   ],
+   "hora": "entardecer",
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para oferecer o fumo, ou B para remar com toda força. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "fala": "Comenta A para oferecer o fumo, ou B para remar com toda força. A mais votada vira o próximo vídeo.",
+   "destaques": [
+    "escolha"
+   ],
+   "hora": "entardecer",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "27-capelobo-acampamento",
+ "ordem": 27,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "capelobo",
+ "titulo": "Passos pesados rondam o acampamento na mata. Você apaga o fogo ou aumenta? A ou B?",
+ "titulo_youtube": "Capelobo: algo ronda o acampamento. Apagar ou aumentar o fogo? A ou B",
+ "titulo_curto": "ALGO RONDA",
+ "thumb_texto": "APAGA OU AUMENTA?",
+ "descricao": "O Capelobo é uma lenda contada no Norte e no Maranhão: um ser com focinho comprido que ronda acampamentos à noite. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: apagar o fogo. B: aumentar o fogo. Qual a sua escolha?",
+ "tags": [
+  "capelobo",
+  "maranhao",
+  "acampamento",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "explorador",
+  "f": [
+   "guia"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Alguma coisa está dando voltas no seu acampamento, e não é gente."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "fala": "Alguma coisa está dando voltas no seu acampamento, e não é gente.",
+   "destaques": [
+    "não é gente"
+   ],
+   "hora": "noite",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Ouviu? Os passos pararam bem atrás das árvores."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "fala": "Ouviu? Os passos pararam bem atrás das árvores.",
+   "destaques": [
+    "passos"
+   ],
+   "hora": "noite",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Fala baixo. Esse grito eu conheço desde criança."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "fala": "Fala baixo. Esse grito eu conheço desde criança.",
+   "destaques": [
+    "grito"
+   ],
+   "hora": "noite",
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "No Maranhão contam do Capelobo, de focinho comprido e andar pesado."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "fala": "No Maranhão contam do Capelobo, de focinho comprido e andar pesado.",
+   "destaques": [
+    "Capelobo"
+   ],
+   "hora": "noite",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Com o fogo alto, pelo menos a gente enxerga."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "fala": "Com o fogo alto, pelo menos a gente enxerga.",
+   "destaques": [
+    "fogo"
+   ],
+   "hora": "noite",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Ou ele enxerga a gente primeiro."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "fala": "Ou ele enxerga a gente primeiro.",
+   "destaques": [
+    "primeiro"
+   ],
+   "hora": "noite",
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para apagar o fogo, ou B para aumentar o fogo. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "fala": "Comenta A para apagar o fogo, ou B para aumentar o fogo. A mais votada vira o próximo vídeo.",
+   "destaques": [
+    "escolha"
+   ],
+   "hora": "noite",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}
