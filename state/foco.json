@@ -1,19 +1,23 @@
 {
- "atualizado": "30/11/2026 21:20 UTC",
+ "atualizado": "01/12/2026 17:18 UTC",
  "tema_peso": {
-  "generico": 0.563,
-  "iara": 0.764,
-  "boiuna": 0.738,
-  "matinta": 1.17,
-  "vitoria-regia": 1.196,
-  "caipora": 0.889,
-  "boitata": 1.876,
-  "urutau": 1.624,
-  "cabeca-de-cuia": 0.906
+  "generico": 0.655,
+  "iara": 0.766,
+  "boiuna": 0.739,
+  "matinta": 1.176,
+  "vitoria-regia": 1.146,
+  "caipora": 0.874,
+  "boitata": 1.756,
+  "urutau": 1.434,
+  "cabeca-de-cuia": 0.89,
+  "anhanga": 1.193,
+  "corpo-seco": 0.946
  },
  "formato_peso": {
   "escolha": 1.0
  },
- "alertas": [],
+ "alertas": [
+  "MODELO repetido: 'moca' aparece em 5 dos ultimos 8 Shorts."
+ ],
  "tarefas": []
 }
