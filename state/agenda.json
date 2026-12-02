@@ -1,31 +1,31 @@
 {
- "data": "2026-12-01",
+ "data": "2026-12-02",
  "shorts": [
   {
    "slot": 0,
    "id": "15c-urutau-parte-2-o-choro-te-segue",
    "motor": "2d",
-   "publicar_em": "2026-12-01T10:00:00Z"
+   "publicar_em": "2026-12-02T10:00:00Z"
   },
   {
    "slot": 1,
-   "id": "14c-lobisomem-parte-2-arranhao-na-porta",
+   "id": "27-capelobo-acampamento",
    "motor": "2d",
-   "publicar_em": "2026-12-01T21:10:00Z"
+   "publicar_em": "2026-12-02T15:10:00Z"
   },
   {
    "slot": 2,
-   "id": "18-uirapuru-canto-da-sorte",
+   "id": "13-pe-de-garrafa-grito",
    "motor": "2d",
-   "publicar_em": "2026-12-01T23:05:00Z"
+   "publicar_em": "2026-12-02T22:05:00Z"
   },
   {
    "slot": 3,
-   "id": "24-minhocao-barranco-do-sao-francisco",
+   "id": "17-mapinguari-cheiro-na-floresta",
    "motor": "2d",
-   "publicar_em": "2026-12-02T01:15:00Z"
+   "publicar_em": "2026-12-03T01:15:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-01T15:51:55+00:00"
+ "gerado_em": "2026-12-02T05:43:56+00:00"
 }
