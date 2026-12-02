@@ -1,8 +1,8 @@
-# Supervisor geral - Mata Adentro (01/12/2026 17:18 UTC)
+# Supervisor geral - Mata Adentro (02/12/2026 22:40 UTC)
 
 ## Alertas
 
-- MODELO repetido: 'moca' aparece em 5 dos ultimos 8 Shorts.
+- CENARIO repetido: 'mata' aparece em 5 dos ultimos 8 Shorts.
 
 ## O que fazer
 
@@ -10,27 +10,31 @@
 
 ## Estoque liberado (fila)
 
-- 2D: 9 | 3D: 0
-- Por tema: urutau=1, pe-de-garrafa=1, mapinguari=1, comadre-fulozinha=1, cobra-norato=1, mae-do-ouro=1, caboclo-dagua=1, capelobo=1, bradador=1
+- 2D: 10 | 3D: 0
+- Por tema: boitata=1, comadre-fulozinha=1, cobra-norato=1, mae-do-ouro=1, caboclo-dagua=1, bradador=1, pisadeira=1, romaozinho=1, mulher-de-branco=1, alamoa=1
 
 ## Foco por tema (views/dia, peso 0.5-2.0)
 
 | tema | videos | views/dia | peso |
 |---|---|---|---|
-| boitata | 1 | 953 | 1.756 |
-| urutau | 1 | 671 | 1.434 |
-| anhanga | 1 | 460 | 1.193 |
-| matinta | 1 | 446 | 1.176 |
-| vitoria-regia | 1 | 419 | 1.146 |
-| corpo-seco | 1 | 244 | 0.946 |
-| cabeca-de-cuia | 1 | 196 | 0.89 |
-| caipora | 1 | 182 | 0.874 |
-| iara | 1 | 87 | 0.766 |
-| boiuna | 1 | 63 | 0.739 |
-| generico | 6 | 157 | 0.655 |
+| boitata | 1 | 669 | 1.513 |
+| lobisomem | 2 | 497 | 1.444 |
+| mula-sem-cabeca | 1 | 471 | 1.263 |
+| matinta | 1 | 425 | 1.205 |
+| urutau | 1 | 406 | 1.18 |
+| anhanga | 1 | 335 | 1.09 |
+| vitoria-regia | 1 | 291 | 1.035 |
+| minhocao | 1 | 216 | 0.94 |
+| uirapuru | 1 | 207 | 0.929 |
+| corpo-seco | 1 | 154 | 0.861 |
+| cabeca-de-cuia | 1 | 135 | 0.838 |
+| caipora | 1 | 134 | 0.836 |
+| iara | 1 | 86 | 0.775 |
+| boiuna | 1 | 60 | 0.743 |
+| generico | 6 | 158 | 0.7 |
 
 ## Foco por formato
 
 | formato | videos | views/dia | peso |
 |---|---|---|---|
-| escolha | 16 | 292 | 1.0 |
+| escolha | 21 | 263 | 1.0 |

@@ -1,23 +1,27 @@
 {
- "atualizado": "01/12/2026 17:18 UTC",
+ "atualizado": "02/12/2026 22:40 UTC",
  "tema_peso": {
-  "generico": 0.655,
-  "iara": 0.766,
-  "boiuna": 0.739,
-  "matinta": 1.176,
-  "vitoria-regia": 1.146,
-  "caipora": 0.874,
-  "boitata": 1.756,
-  "urutau": 1.434,
-  "cabeca-de-cuia": 0.89,
-  "anhanga": 1.193,
-  "corpo-seco": 0.946
+  "generico": 0.7,
+  "iara": 0.775,
+  "boiuna": 0.743,
+  "matinta": 1.205,
+  "vitoria-regia": 1.035,
+  "caipora": 0.836,
+  "boitata": 1.513,
+  "urutau": 1.18,
+  "cabeca-de-cuia": 0.838,
+  "anhanga": 1.09,
+  "mula-sem-cabeca": 1.263,
+  "lobisomem": 1.444,
+  "corpo-seco": 0.861,
+  "uirapuru": 0.929,
+  "minhocao": 0.94
  },
  "formato_peso": {
   "escolha": 1.0
  },
  "alertas": [
-  "MODELO repetido: 'moca' aparece em 5 dos ultimos 8 Shorts."
+  "CENARIO repetido: 'mata' aparece em 5 dos ultimos 8 Shorts."
  ],
  "tarefas": []
 }
