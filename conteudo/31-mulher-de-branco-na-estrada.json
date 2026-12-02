@@ -1,0 +1,166 @@
+{
+ "id": "31-mulher-de-branco-na-estrada",
+ "ordem": 31,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "mulher-de-branco",
+ "titulo": "Uma moça de vestido branco pede carona na estrada de terra à meia-noite. Você para ou acelera? A ou B?",
+ "titulo_youtube": "Mulher de branco: ela pediu carona à meia-noite. Parar ou acelerar? A ou B",
+ "titulo_curto": "ELA PEDIU CARONA",
+ "thumb_texto": "PARA OU ACELERA?",
+ "descricao": "A Mulher de Branco é uma das lendas mais contadas do Brasil: uma moça que aparece à noite em estradas e pontes, pede carona e some antes de chegar ao destino. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: parar e dar a carona. B: acelerar e não olhar pelo retrovisor. Qual a sua escolha?",
+ "tags": [
+  "mulher de branco",
+  "estrada",
+  "carona",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "caipira",
+  "f": [
+   "moca",
+   "guia"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Meia-noite, estrada de terra, voltando da festa da cidade. O farol ilumina um vestido branco."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Meia-noite, estrada de terra, voltando da festa da cidade. O farol ilumina um vestido branco.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Moço, me leva até a ponte? Minha mãe tá me esperando."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Moço, me leva até a ponte? Minha mãe tá me esperando.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Essa estrada não tem casa por perto. De onde você veio, moça?"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Essa estrada não tem casa por perto. De onde você veio, moça?",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O cachorro no banco de trás começa a rosnar. E ela não pisca."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "O cachorro no banco de trás começa a rosnar. E ela não pisca.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "Lá no posto falaram de uma moça que morreu na ponte faz quarenta anos."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Lá no posto falaram de uma moça que morreu na ponte faz quarenta anos.",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Pode ser só uma moça perdida. E se for, eu largo ela aqui no escuro?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Pode ser só uma moça perdida. E se for, eu largo ela aqui no escuro?",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para parar e dar a carona, ou B para acelerar e não olhar pelo retrovisor. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Comenta A para parar e dar a carona, ou B para acelerar e não olhar pelo retrovisor. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

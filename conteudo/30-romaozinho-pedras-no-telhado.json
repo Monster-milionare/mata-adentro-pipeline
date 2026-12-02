@@ -1,0 +1,166 @@
+{
+ "id": "30-romaozinho-pedras-no-telhado",
+ "ordem": 30,
+ "formato": "escolha",
+ "estilo": "sepia",
+ "motor": "2d",
+ "tema": "romaozinho",
+ "titulo": "Pedras caem no telhado toda noite, mas ninguém está lá fora. Você deixa um prato de comida ou sai com a lanterna? A ou B?",
+ "titulo_youtube": "Romãozinho: pedras no telhado e ninguém lá fora. Deixar comida ou sair com a lanterna? A ou B",
+ "titulo_curto": "QUEM JOGA PEDRA?",
+ "thumb_texto": "COMIDA OU LANTERNA?",
+ "descricao": "Romãozinho é uma lenda do Centro-Oeste e do Nordeste: um menino amaldiçoado que vaga pela noite jogando pedras nos telhados, quebrando telhas e assustando as criações. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: deixar um prato de comida na porta. B: sair com a lanterna e procurar. Qual a sua escolha?",
+ "tags": [
+  "romaozinho",
+  "pedras",
+  "assombracao",
+  "goias",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "ribeirinha",
+  "f": [
+   "menino",
+   "vovo"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Plec. Plec. Plec. A terceira noite seguida que pedra cai no seu telhado."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Plec. Plec. Plec. A terceira noite seguida que pedra cai no seu telhado.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Eu olhei pela janela. Não tem ninguém no terreiro."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Eu olhei pela janela. Não tem ninguém no terreiro.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Mãe, as galinhas tão todas em cima da árvore. Alguém espantou elas."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Mãe, as galinhas tão todas em cima da árvore. Alguém espantou elas.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Do pasto, uma risada de criança. Depois, outra pedra. Bem na janela."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Do pasto, uma risada de criança. Depois, outra pedra. Bem na janela.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "É o Romãozinho. Menino que não tem descanso. Com ele, ou se agrada, ou se enfrenta."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "É o Romãozinho. Menino que não tem descanso. Com ele, ou se agrada, ou se enfrenta.",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Agradar como? E enfrentar o quê, se eu nem consigo ver?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Agradar como? E enfrentar o quê, se eu nem consigo ver?",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para deixar um prato de comida na porta, ou B para sair com a lanterna e procurar quem joga. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para deixar um prato de comida na porta, ou B para sair com a lanterna e procurar quem joga. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "32-alamoa-mulher-da-praia",
+ "ordem": 32,
+ "formato": "escolha",
+ "estilo": "epico",
+ "motor": "2d",
+ "tema": "alamoa",
+ "titulo": "Uma moça loira chama você para dentro de uma pedra na beira do rio. Você vai atrás dela ou volta para a canoa? A ou B?",
+ "titulo_youtube": "Alamoa: a moça loira chamou você para dentro da pedra. Ir atrás ou voltar para a canoa? A ou B",
+ "titulo_curto": "ELA TE CHAMOU",
+ "thumb_texto": "VAI OU VOLTA?",
+ "descricao": "A Alamoa é uma lenda de Fernando de Noronha, também contada em beiras de rio do Norte: uma mulher loira e muito bonita que aparece à noite, encanta pescadores e os leva para dentro de uma pedra. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: ir atrás dela para dentro da pedra. B: voltar correndo para a canoa. Qual a sua escolha?",
+ "tags": [
+  "alamoa",
+  "fernando de noronha",
+  "pescador",
+  "encanto",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "pescador",
+  "f": [
+   "moca",
+   "ribeirinha"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Lua cheia, rede no barco, e uma luz dourada saindo de dentro de uma pedra na margem."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Lua cheia, rede no barco, e uma luz dourada saindo de dentro de uma pedra na margem.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Pescador, vem ver o que tem aqui dentro. Tem ouro pra você levar."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Pescador, vem ver o que tem aqui dentro. Tem ouro pra você levar.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Uma pedra não abre sozinha. E essa moça não tava aqui agora há pouco."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Uma pedra não abre sozinha. E essa moça não tava aqui agora há pouco.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "A rede escorrega das suas mãos. A música vem de dentro da pedra."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "A rede escorrega das suas mãos. A música vem de dentro da pedra.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "Não olha pra ela! Quem entra na pedra da Alamoa não volta mais pra casa!"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Não olha pra ela! Quem entra na pedra da Alamoa não volta mais pra casa!",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Mas é ouro, comadre. Com isso a gente nunca mais passa fome."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Mas é ouro, comadre. Com isso a gente nunca mais passa fome.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para ir atrás dela para dentro da pedra, ou B para voltar correndo para a canoa. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Comenta A para ir atrás dela para dentro da pedra, ou B para voltar correndo para a canoa. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

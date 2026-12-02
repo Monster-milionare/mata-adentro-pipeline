@@ -1,0 +1,165 @@
+{
+ "id": "29-pisadeira-peso-no-peito",
+ "ordem": 29,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "pisadeira",
+ "titulo": "Você acorda de madrugada e não consegue se mexer. Algo pesa no seu peito. Você reza ou abre os olhos? A ou B?",
+ "titulo_youtube": "Pisadeira: você acordou sem conseguir se mexer. Rezar ou abrir os olhos? A ou B",
+ "titulo_curto": "QUEM PISA NO PEITO?",
+ "thumb_texto": "REZA OU OLHA?",
+ "descricao": "A Pisadeira é uma lenda do Sudeste e do interior: uma velha magra, de unhas compridas, que anda pelos telhados e pisa no peito de quem dorme de barriga cheia. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: rezar de olhos fechados. B: abrir os olhos e encarar. Qual a sua escolha?",
+ "tags": [
+  "pisadeira",
+  "paralisia do sono",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "caipira",
+  "f": [
+   "vovo",
+   "menino"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você jantou feijoada demais e foi dormir de barriga cheia. A vó avisou."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Você jantou feijoada demais e foi dormir de barriga cheia. A vó avisou.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Quem dorme de barriga cheia, a Pisadeira vem pisar no peito."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Quem dorme de barriga cheia, a Pisadeira vem pisar no peito.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Isso é história pra assustar criança, vó."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Isso é história pra assustar criança, vó.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Três da madrugada. Passos no telhado. Unhas arranhando a telha."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Três da madrugada. Passos no telhado. Unhas arranhando a telha.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Eu não consigo mexer os braços. Tem alguma coisa sentada em mim."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Eu não consigo mexer os braços. Tem alguma coisa sentada em mim.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "Pai? Você tá fazendo um barulho esquisito, parece engasgado."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Pai? Você tá fazendo um barulho esquisito, parece engasgado.",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para rezar de olhos fechados, ou B para abrir os olhos e encarar o que está no seu peito. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para rezar de olhos fechados, ou B para abrir os olhos e encarar o que está no seu peito. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}
