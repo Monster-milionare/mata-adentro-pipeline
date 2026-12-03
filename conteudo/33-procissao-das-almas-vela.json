@@ -1,0 +1,187 @@
+{
+ "id": "33-procissao-das-almas-vela",
+ "ordem": 33,
+ "formato": "escolha",
+ "estilo": "neon",
+ "motor": "2d",
+ "tema": "procissao-das-almas",
+ "titulo": "Uma procissão passa à meia-noite e alguém te oferece uma vela. Você pega ou fecha a janela? A ou B?",
+ "titulo_youtube": "Procissão das Almas: te ofereceram uma vela pela janela. Pegar ou fechar? A ou B",
+ "titulo_curto": "A VELA NA JANELA",
+ "thumb_texto": "PEGA OU FECHA?",
+ "descricao": "A Procissão das Almas é uma história contada em cidades antigas do interior: quem espia o cortejo da madrugada pode receber uma vela, que depois vira outra coisa. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: pegar a vela. B: fechar a janela. Qual a sua escolha?",
+ "tags": [
+  "procissao das almas",
+  "assombracao",
+  "meia noite",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "ribeirinha",
+  "f": [
+   "vovo"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Existe uma regra aqui: depois da meia-noite, ninguém abre a janela."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Existe uma regra aqui: depois da meia-noite, ninguém abre a janela.",
+   "destaques": [
+    "regra"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Só uma frestinha. Tem muita gente passando lá fora."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Só uma frestinha. Tem muita gente passando lá fora.",
+   "destaques": [
+    "frestinha"
+   ],
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma fila de vultos de branco, cada um com uma vela, e nenhum passo faz barulho."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Uma fila de vultos de branco, cada um com uma vela, e nenhum passo faz barulho.",
+   "destaques": [
+    "vultos"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Sai daí, menina! Essa procissão não é de gente viva."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Sai daí, menina! Essa procissão não é de gente viva.",
+   "destaques": [
+    "viva"
+   ],
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Um deles parou. Está me estendendo a vela."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Um deles parou. Está me estendendo a vela.",
+   "destaques": [
+    "parou"
+   ],
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Minha mãe contava que essa vela, guardada, vira osso."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Minha mãe contava que essa vela, guardada, vira osso.",
+   "destaques": [
+    "osso"
+   ],
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para pegar a vela, ou B para fechar a janela. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para pegar a vela, ou B para fechar a janela. A mais votada vira o próximo vídeo.",
+   "destaques": [
+    "escolha"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "id": "27c-capelobo-parte-2-o-fogo-fica-como-esta",
+ "ordem": 0,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "capelobo",
+ "continuacao_de": "27-capelobo-acampamento",
+ "titulo": "Parte 2: o fogo ficou como estava. E o Capelobo chegou mais perto. A ou B?",
+ "titulo_youtube": "Capelobo parte 2: o pedido foi não mexer no fogo. Aí ele chegou perto. A ou B",
+ "titulo_curto": "CAPELOBO: PARTE 2",
+ "thumb_texto": "ELE CHEGOU",
+ "descricao": "Continuação do vídeo do Capelobo. O pedido nos comentários foi deixar o fogo do jeito que estava. O Capelobo é uma lenda contada no Norte e no Maranhão, e as versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: subir na árvore. B: jogar a comida para longe. Qual a sua escolha?",
+ "tags": [
+  "capelobo",
+  "parte 2",
+  "maranhao",
+  "acampamento",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "explorador",
+  "f": [
+   "guia"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Pediram pra deixar o fogo como estava. Nem apagar, nem aumentar."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Pediram pra deixar o fogo como estava. Nem apagar, nem aumentar.",
+   "destaques": [
+    "como estava"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Tudo bem. Eu não mexo em nada. Nem respiro."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Tudo bem. Eu não mexo em nada. Nem respiro.",
+   "destaques": [
+    "nada"
+   ],
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "As brasas foram baixando, e um focinho comprido apareceu entre duas árvores."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "As brasas foram baixando, e um focinho comprido apareceu entre duas árvores.",
+   "destaques": [
+    "focinho"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Não olha direto. Ele está sentindo o cheiro da nossa comida."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Não olha direto. Ele está sentindo o cheiro da nossa comida.",
+   "destaques": [
+    "cheiro"
+   ],
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Ele deu mais um passo! O chão até tremeu!"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Ele deu mais um passo! O chão até tremeu!",
+   "destaques": [
+    "tremeu"
+   ],
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Esse fogo fraco não segura bicho nenhum a noite toda."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Esse fogo fraco não segura bicho nenhum a noite toda.",
+   "destaques": [
+    "fraco"
+   ],
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para subir na árvore, ou B para jogar a comida longe. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Comenta A para subir na árvore, ou B para jogar a comida longe. A mais votada vira o próximo vídeo.",
+   "destaques": [
+    "escolha"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

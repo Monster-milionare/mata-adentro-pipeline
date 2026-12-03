@@ -1,0 +1,187 @@
+{
+ "id": "35-porca-dos-sete-leitoes",
+ "ordem": 35,
+ "formato": "escolha",
+ "estilo": "epico",
+ "motor": "2d",
+ "tema": "porca-dos-sete-leitoes",
+ "titulo": "Uma porca enorme com sete leitões fecha o caminho de noite. Você dá a volta ou passa pelo meio? A ou B?",
+ "titulo_youtube": "Porca dos Sete Leitões: ela fechou o seu caminho. Dar a volta ou passar? A ou B",
+ "titulo_curto": "SETE LEITÕES",
+ "thumb_texto": "VOLTA OU PASSA?",
+ "descricao": "A Porca dos Sete Leitões é uma assombração contada no interior do Brasil: uma porca que aparece de madrugada com sua ninhada e atrapalha quem volta tarde. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: dar a volta pelo pasto. B: passar pelo meio deles. Qual a sua escolha?",
+ "tags": [
+  "porca dos sete leitoes",
+  "assombracao",
+  "roca",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "exploradora",
+  "f": [
+   "caipira"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Um, dois, três, quatro, cinco, seis, sete. Conta de novo, porque eles não saem da frente."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Um, dois, três, quatro, cinco, seis, sete. Conta de novo, porque eles não saem da frente.",
+   "destaques": [
+    "sete"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "É só uma porca com filhotes. Qual o problema?"
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "É só uma porca com filhotes. Qual o problema?",
+   "destaques": [
+    "porca"
+   ],
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "O problema é que ninguém aqui cria porco nenhum."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "O problema é que ninguém aqui cria porco nenhum.",
+   "destaques": [
+    "ninguém"
+   ],
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Os olhos deles estão acesos. Os oito pares!"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Os olhos deles estão acesos. Os oito pares!",
+   "destaques": [
+    "acesos"
+   ],
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Meu pai contava: ela aparece pra quem anda sozinho e teimoso."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Meu pai contava: ela aparece pra quem anda sozinho e teimoso.",
+   "destaques": [
+    "teimoso"
+   ],
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Quando você dá um passo, a porca dá outro, e os leitões fecham a roda."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Quando você dá um passo, a porca dá outro, e os leitões fecham a roda.",
+   "destaques": [
+    "roda"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para dar a volta pelo pasto, ou B para passar pelo meio. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para dar a volta pelo pasto, ou B para passar pelo meio. A mais votada vira o próximo vídeo.",
+   "destaques": [
+    "escolha"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

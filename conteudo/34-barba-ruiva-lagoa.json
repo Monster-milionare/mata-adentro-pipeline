@@ -1,0 +1,187 @@
+{
+ "id": "34-barba-ruiva-lagoa",
+ "ordem": 34,
+ "formato": "escolha",
+ "estilo": "aquarela",
+ "motor": "2d",
+ "tema": "barba-ruiva",
+ "titulo": "Um homem de barba vermelha sai da lagoa e senta perto de você. Você joga água nele ou foge? A ou B?",
+ "titulo_youtube": "Barba Ruiva: ele saiu da lagoa e sentou do seu lado. Jogar água ou fugir? A ou B",
+ "titulo_curto": "O HOMEM DA LAGOA",
+ "thumb_texto": "ÁGUA OU FUGA?",
+ "descricao": "O Barba Ruiva é uma lenda do Piauí, ligada à lagoa de Parnaguá: um homem encantado que sai da água para descansar na margem. Contam que um pouco de água na cabeça pode quebrar o encanto. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: jogar água na cabeça dele. B: sair correndo. Qual a sua escolha?",
+ "tags": [
+  "barba ruiva",
+  "lagoa de parnagua",
+  "piaui",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "moca",
+  "f": [
+   "pescador"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Moço, o senhor estava nadando de roupa esse tempo todo?"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "entardecer",
+   "fala": "Moço, o senhor estava nadando de roupa esse tempo todo?",
+   "destaques": [
+    "nadando"
+   ],
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Ele não responde. A barba vermelha pinga, e os olhos não piscam."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "entardecer",
+   "fala": "Ele não responde. A barba vermelha pinga, e os olhos não piscam.",
+   "destaques": [
+    "barba vermelha"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Vem pra cá devagar. Esse aí eu nunca vi chegar de canoa."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "entardecer",
+   "fala": "Vem pra cá devagar. Esse aí eu nunca vi chegar de canoa.",
+   "destaques": [
+    "devagar"
+   ],
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "No Piauí contam do Barba Ruiva, um encantado que mora no fundo da lagoa."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "entardecer",
+   "fala": "No Piauí contam do Barba Ruiva, um encantado que mora no fundo da lagoa.",
+   "destaques": [
+    "Barba Ruiva"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Dizem que água na cabeça quebra o encanto. Ou deixa ele furioso."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "entardecer",
+   "fala": "Dizem que água na cabeça quebra o encanto. Ou deixa ele furioso.",
+   "destaques": [
+    "encanto"
+   ],
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Ele abaixou a cabeça. Parece que está pedindo."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "entardecer",
+   "fala": "Ele abaixou a cabeça. Parece que está pedindo.",
+   "destaques": [
+    "pedindo"
+   ],
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para jogar água nele, ou B para fugir. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "entardecer",
+   "fala": "Comenta A para jogar água nele, ou B para fugir. A mais votada vira o próximo vídeo.",
+   "destaques": [
+    "escolha"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

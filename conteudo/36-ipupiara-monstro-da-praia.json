@@ -1,0 +1,187 @@
+{
+ "id": "36-ipupiara-monstro-da-praia",
+ "ordem": 36,
+ "formato": "escolha",
+ "estilo": "sepia",
+ "motor": "2d",
+ "tema": "ipupiara",
+ "titulo": "Algo alto como um homem sai da água e olha pra sua canoa. Você chama ajuda ou se esconde? A ou B?",
+ "titulo_youtube": "Ipupiara: o monstro das águas apareceu perto da canoa. Gritar ou se esconder? A ou B",
+ "titulo_curto": "SAIU DA ÁGUA",
+ "thumb_texto": "GRITA OU SOME?",
+ "descricao": "O Ipupiara é um monstro das águas citado por cronistas do século 16, com um relato famoso em São Vicente. Hoje muitos acham que podia ser um animal marinho desconhecido pelos colonos. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: gritar por ajuda. B: se esconder atrás da canoa. Qual a sua escolha?",
+ "tags": [
+  "ipupiara",
+  "monstro das aguas",
+  "sao vicente",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "explorador",
+  "f": [
+   "pescador"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Faz mais de quatrocentos anos que alguém escreveu sobre isto. E agora é a sua vez de ver."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Faz mais de quatrocentos anos que alguém escreveu sobre isto. E agora é a sua vez de ver.",
+   "destaques": [
+    "sua vez"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Tem um bicho em pé dentro da água. Em pé!"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Tem um bicho em pé dentro da água. Em pé!",
+   "destaques": [
+    "Em pé"
+   ],
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Abaixa a lamparina. Meu avô chamava isso de Ipupiara."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Abaixa a lamparina. Meu avô chamava isso de Ipupiara.",
+   "destaques": [
+    "Ipupiara"
+   ],
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Cronistas antigos contam de um monstro assim, visto em São Vicente."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Cronistas antigos contam de um monstro assim, visto em São Vicente.",
+   "destaques": [
+    "São Vicente"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Talvez seja só um lobo-marinho perdido."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Talvez seja só um lobo-marinho perdido.",
+   "destaques": [
+    "lobo-marinho"
+   ],
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Então me explica por que ele está andando na sua direção."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Então me explica por que ele está andando na sua direção.",
+   "destaques": [
+    "andando"
+   ],
+   "cams": [
+    "f0",
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para gritar por ajuda, ou B para se esconder atrás da canoa. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Comenta A para gritar por ajuda, ou B para se esconder atrás da canoa. A mais votada vira o próximo vídeo.",
+   "destaques": [
+    "escolha"
+   ],
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}
