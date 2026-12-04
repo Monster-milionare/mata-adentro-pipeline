@@ -1,0 +1,185 @@
+{
+ "id": "41-teiniagua-pedra-vermelha",
+ "ordem": 41,
+ "formato": "escolha",
+ "estilo": "neon",
+ "motor": "2d",
+ "tema": "teiniagua",
+ "titulo": "Uma lagartixa com uma pedra vermelha acesa na cabeça para no seu pé. Você prende ela ou deixa ir? A ou B?",
+ "titulo_youtube": "Teiniaguá: a lagartixa que traz riqueza parou no seu pé. Prender ou soltar? A ou B",
+ "titulo_curto": "A PEDRA QUE ANDA",
+ "thumb_texto": "PRENDE OU SOLTA?",
+ "descricao": "A Teiniaguá é uma lenda do Rio Grande do Sul, ligada ao Cerro do Jarau: uma princesa encantada em forma de lagartixa, com uma pedra que brilha como brasa na cabeça e que promete riqueza. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: prender a lagartixa e ficar com o tesouro. B: deixar ela voltar pro cerro. Qual a sua escolha?",
+ "tags": [
+  "teiniagua",
+  "salamanca do jarau",
+  "rio grande do sul",
+  "encantado",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "exploradora",
+  "f": [
+   "vovo"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Tem uma brasa andando sozinha no meio do capim."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "entardecer",
+   "fala": "Tem uma brasa andando sozinha no meio do capim.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Não é brasa. É uma lagartixa pequena, com uma pedra vermelha acesa na cabeça."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "entardecer",
+   "fala": "Não é brasa. É uma lagartixa pequena, com uma pedra vermelha acesa na cabeça.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Não pisca, guria. Essa é a Teiniaguá, a encantada do Cerro do Jarau."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "entardecer",
+   "fala": "Não pisca, guria. Essa é a Teiniaguá, a encantada do Cerro do Jarau.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Quem consegue prender ela nunca mais passa necessidade. Mas também nunca mais tem sossego."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Quem consegue prender ela nunca mais passa necessidade. Mas também nunca mais tem sossego.",
+   "cams": [
+    "f0",
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Ela para bem no bico da sua bota. E a luz começa a desenhar moedas no chão."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Ela para bem no bico da sua bota. E a luz começa a desenhar moedas no chão.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Minha guampa está vazia. Cabe certinho aqui dentro."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Minha guampa está vazia. Cabe certinho aqui dentro.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Então uma voz de moça sai da pedra: escolhe logo."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Então uma voz de moça sai da pedra: escolhe logo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para prender a lagartixa, ou B para deixar ela voltar pro cerro. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para prender a lagartixa, ou B para deixar ela voltar pro cerro. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

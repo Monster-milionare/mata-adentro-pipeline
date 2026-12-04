@@ -1,0 +1,188 @@
+{
+ "id": "42-pai-do-mato-passos-que-tremem",
+ "ordem": 42,
+ "formato": "escolha",
+ "estilo": "aquarela",
+ "motor": "2d",
+ "tema": "pai-do-mato",
+ "titulo": "A mata treme e um gigante protetor dos bichos pergunta quem cortou a árvore. Você assume ou se esconde? A ou B?",
+ "titulo_youtube": "Pai do Mato: o gigante quer saber quem cortou a árvore. Assumir ou se esconder? A ou B",
+ "titulo_curto": "QUEM CORTOU?",
+ "thumb_texto": "FALA OU FOGE?",
+ "descricao": "O Pai do Mato é uma lenda contada no Nordeste e no Centro-Oeste: um ser gigante, de cabelos compridos, que protege a mata e os bichos. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: assumir e pedir desculpa. B: se esconder no oco do tronco. Qual a sua escolha?",
+ "tags": [
+  "pai do mato",
+  "gigante",
+  "mata",
+  "protetor da floresta",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "explorador",
+  "f": [
+   "menino"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Moço, a árvore que você cortou... tinha ninho."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "manha",
+   "fala": "Moço, a árvore que você cortou... tinha ninho.",
+   "cams": [
+    "f0",
+    "ampla"
+   ],
+   "presentes": [
+    "f0"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Antes de você responder, o chão treme. Uma vez. Duas. Três."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "manha",
+   "fala": "Antes de você responder, o chão treme. Uma vez. Duas. Três.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Isso é árvore caindo?"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "manha",
+   "fala": "Isso é árvore caindo?",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Não. É passo. O Pai do Mato é mais alto que o telhado de casa e cuida de cada bicho daqui."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "manha",
+   "fala": "Não. É passo. O Pai do Mato é mais alto que o telhado de casa e cuida de cada bicho daqui.",
+   "cams": [
+    "f0",
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Os passarinhos somem. Lá em cima, entre as copas, uma cabeleira enorme se mexe."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "dia",
+   "fala": "Os passarinhos somem. Lá em cima, entre as copas, uma cabeleira enorme se mexe.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "E uma voz grossa pergunta, bem devagar: quem foi?"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "dia",
+   "fala": "E uma voz grossa pergunta, bem devagar: quem foi?",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Se eu falar, ele me leva. Se eu mentir, ele descobre."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "dia",
+   "fala": "Se eu falar, ele me leva. Se eu mentir, ele descobre.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para assumir e pedir desculpa, ou B para se esconder no oco do tronco. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "dia",
+   "fala": "Comenta A para assumir e pedir desculpa, ou B para se esconder no oco do tronco. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}
