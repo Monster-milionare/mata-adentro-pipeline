@@ -1,0 +1,166 @@
+{
+ "id": "40-cuca-sete-anos-de-sono",
+ "ordem": 40,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "cuca",
+ "titulo": "Na beira do rio você acha uma caverna e lá dentro alguém dorme há sete anos. Você acorda ou sai de fininho? A ou B?",
+ "titulo_youtube": "Cuca: alguém dorme há sete anos na caverna do rio. Acordar ou sair de fininho? A ou B",
+ "titulo_curto": "QUEM DORME AÍ?",
+ "thumb_texto": "ACORDA OU SAI?",
+ "descricao": "A Cuca é uma das lendas mais antigas do Brasil, trazida de Portugal: uma velha bruxa que, em muitas versões, só dorme uma noite a cada sete anos e anda à noite procurando quem não obedece. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: acordar quem está dormindo. B: sair de fininho sem fazer barulho. Qual a sua escolha?",
+ "tags": [
+  "cuca",
+  "lenda",
+  "caverna",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "ribeirinha",
+  "f": [
+   "pescador",
+   "vovo"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Remando no fim da tarde, você vê uma caverna na margem que nunca esteve ali."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "entardecer",
+   "fala": "Remando no fim da tarde, você vê uma caverna na margem que nunca esteve ali.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Não encosta não. Dizem que a Cuca dorme numa caverna dessas."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "entardecer",
+   "fala": "Não encosta não. Dizem que a Cuca dorme numa caverna dessas.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Tem alguém lá dentro. Ronca. E tem um calendário riscado na pedra."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "entardecer",
+   "fala": "Tem alguém lá dentro. Ronca. E tem um calendário riscado na pedra.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Sete riscos por ano. E o último ano está quase completo."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Sete riscos por ano. E o último ano está quase completo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "A Cuca dorme uma noite a cada sete anos. E acorda com fome de gente desobediente."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "A Cuca dorme uma noite a cada sete anos. E acorda com fome de gente desobediente.",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "E se for só uma velhinha perdida, dormindo no frio?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "E se for só uma velhinha perdida, dormindo no frio?",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para acordar quem está dormindo, ou B para sair de fininho sem fazer barulho. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Comenta A para acordar quem está dormindo, ou B para sair de fininho sem fazer barulho. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

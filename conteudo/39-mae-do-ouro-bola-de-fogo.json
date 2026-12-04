@@ -1,0 +1,166 @@
+{
+ "id": "39-mae-do-ouro-bola-de-fogo",
+ "ordem": 39,
+ "formato": "escolha",
+ "estilo": "epico",
+ "motor": "2d",
+ "tema": "mae-do-ouro",
+ "titulo": "Uma bola de fogo atravessa o céu e cai atrás do morro, onde dizem que tem ouro. Você cava ou deixa o tesouro em paz? A ou B?",
+ "titulo_youtube": "Mãe do Ouro: a bola de fogo caiu onde tem ouro. Cavar ou deixar em paz? A ou B",
+ "titulo_curto": "O FOGO CAIU ALI",
+ "thumb_texto": "CAVA OU DEIXA?",
+ "descricao": "A Mãe do Ouro é uma lenda do interior de Minas, Goiás e Mato Grosso: uma bola de fogo que voa à noite entre os morros e mostra onde há ouro, mas castiga quem é ganancioso. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: cavar onde o fogo caiu. B: deixar o tesouro em paz. Qual a sua escolha?",
+ "tags": [
+  "mae do ouro",
+  "garimpo",
+  "minas",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "caipira",
+  "f": [
+   "guia",
+   "vovo"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Noite sem lua. Uma bola de fogo risca o céu, faz a curva no morro e some lá embaixo."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Noite sem lua. Uma bola de fogo risca o céu, faz a curva no morro e some lá embaixo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "É a Mãe do Ouro. Onde ela pousa, tem ouro enterrado. Todo garimpeiro sabe."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "É a Mãe do Ouro. Onde ela pousa, tem ouro enterrado. Todo garimpeiro sabe.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Ouro? Aqui, no nosso morro? Pega a pá agora!"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Ouro? Aqui, no nosso morro? Pega a pá agora!",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "Calma. O ouro dela é emprestado. Quem pega por ganância perde mais do que ganha."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Calma. O ouro dela é emprestado. Quem pega por ganância perde mais do que ganha.",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "No lugar onde o fogo caiu, a terra ainda está quente. E brilha."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "No lugar onde o fogo caiu, a terra ainda está quente. E brilha.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "A gente tá devendo a roça inteira. Isso aqui resolveria tudo."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "A gente tá devendo a roça inteira. Isso aqui resolveria tudo.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para cavar onde o fogo caiu, ou B para deixar o tesouro em paz. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Comenta A para cavar onde o fogo caiu, ou B para deixar o tesouro em paz. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

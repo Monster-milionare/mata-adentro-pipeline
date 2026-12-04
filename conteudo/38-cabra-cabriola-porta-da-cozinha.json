@@ -1,0 +1,166 @@
+{
+ "id": "38-cabra-cabriola-porta-da-cozinha",
+ "ordem": 38,
+ "formato": "escolha",
+ "estilo": "sepia",
+ "motor": "2d",
+ "tema": "cabra-cabriola",
+ "titulo": "À meia-noite, algo bate os cascos na porta da cozinha e imita a voz da sua mãe. Você abre ou fica quieta? A ou B?",
+ "titulo_youtube": "Cabra Cabriola: algo imita a voz da sua mãe na porta. Abrir ou ficar em silêncio? A ou B",
+ "titulo_curto": "QUEM TÁ NA PORTA?",
+ "thumb_texto": "ABRE OU CALA?",
+ "descricao": "A Cabra Cabriola é uma lenda do Nordeste e de Portugal: um bicho com corpo de cabra, olhos de fogo e voz que imita gente, que ronda as casas à noite. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: abrir a porta da cozinha. B: ficar em silêncio até o sol nascer. Qual a sua escolha?",
+ "tags": [
+  "cabra cabriola",
+  "nordeste",
+  "porta",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "moca",
+  "f": [
+   "vovo",
+   "menino"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Meia-noite na roça. Sua mãe foi pra cidade e só volta amanhã."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Meia-noite na roça. Sua mãe foi pra cidade e só volta amanhã.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Tá ouvindo? Parece casco batendo na porta da cozinha."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Tá ouvindo? Parece casco batendo na porta da cozinha.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Tec, tec, tec. E então, uma voz igualzinha à da sua mãe: abre, filha, sou eu."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Tec, tec, tec. E então, uma voz igualzinha à da sua mãe: abre, filha, sou eu.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Sua mãe não volta hoje. Cabra Cabriola imita a voz de quem a gente ama."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Sua mãe não volta hoje. Cabra Cabriola imita a voz de quem a gente ama.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "Mas e se a mãe voltou mais cedo e tá lá fora no frio?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Mas e se a mãe voltou mais cedo e tá lá fora no frio?",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Pela fresta eu vi dois pontos vermelhos. Ou era a lamparina?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Pela fresta eu vi dois pontos vermelhos. Ou era a lamparina?",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para abrir a porta da cozinha, ou B para ficar em silêncio até o sol nascer. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para abrir a porta da cozinha, ou B para ficar em silêncio até o sol nascer. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "37-pe-de-garrafa-pegada-redonda",
+ "ordem": 37,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "pe-de-garrafa",
+ "titulo": "Na mata você acha pegadas redondas, como fundo de garrafa, e ouve um grito chamando. Você segue as pegadas ou volta pela trilha? A ou B?",
+ "titulo_youtube": "Pé de garrafa: pegadas redondas e um grito na mata. Seguir ou voltar? A ou B",
+ "titulo_curto": "PEGADA REDONDA",
+ "thumb_texto": "SEGUE OU VOLTA?",
+ "descricao": "O Pé de Garrafa é uma lenda do interior do Brasil, contada em Goiás, Minas e no Nordeste: um ser da mata que deixa pegadas redondas como fundo de garrafa e grita para atrair caçadores perdidos. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: seguir as pegadas redondas. B: voltar pela trilha sem olhar pra trás. Qual a sua escolha?",
+ "tags": [
+  "pe de garrafa",
+  "mata",
+  "caçador",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "explorador",
+  "f": [
+   "guia"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Fim de tarde, caçando na mata. No barro, uma pegada redonda, perfeita, como o fundo de uma garrafa."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "tarde",
+   "fala": "Fim de tarde, caçando na mata. No barro, uma pegada redonda, perfeita, como o fundo de uma garrafa.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Isso não é bicho que eu conheça. E olha: é um pé só, um atrás do outro."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "tarde",
+   "fala": "Isso não é bicho que eu conheça. E olha: é um pé só, um atrás do outro.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Ouviu isso? Alguém gritou meu nome lá no fundo."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "entardecer",
+   "fala": "Ouviu isso? Alguém gritou meu nome lá no fundo.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O grito vem de novo. Agora da direita. Depois, da esquerda. As pegadas seguem pra dentro do mato."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "entardecer",
+   "fala": "O grito vem de novo. Agora da direita. Depois, da esquerda. As pegadas seguem pra dentro do mato.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Meu avô dizia: quem segue o grito do Pé de Garrafa não acha mais o caminho de casa."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "entardecer",
+   "fala": "Meu avô dizia: quem segue o grito do Pé de Garrafa não acha mais o caminho de casa.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "E se for alguém perdido, pedindo ajuda?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "entardecer",
+   "fala": "E se for alguém perdido, pedindo ajuda?",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para seguir as pegadas redondas, ou B para voltar pela trilha sem olhar pra trás. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "entardecer",
+   "fala": "Comenta A para seguir as pegadas redondas, ou B para voltar pela trilha sem olhar pra trás. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}
