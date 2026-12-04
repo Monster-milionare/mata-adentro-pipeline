@@ -1,25 +1,31 @@
 {
- "data": "2026-12-03",
+ "data": "2026-12-04",
  "shorts": [
   {
-   "slot": 1,
-   "id": "08c-boitata-parte-2-a-luz-parou-na-sua-frente",
+   "slot": 0,
+   "id": "27c-capelobo-parte-2-o-fogo-fica-como-esta",
    "motor": "2d",
-   "publicar_em": "2026-12-03T15:10:00Z"
+   "publicar_em": "2026-12-04T10:00:00Z"
+  },
+  {
+   "slot": 1,
+   "id": "36-ipupiara-monstro-da-praia",
+   "motor": "2d",
+   "publicar_em": "2026-12-04T15:10:00Z"
   },
   {
    "slot": 2,
-   "id": "25-mae-do-ouro-bola-de-fogo",
+   "id": "26-caboclo-dagua-canoa",
    "motor": "2d",
-   "publicar_em": "2026-12-03T22:05:00Z"
+   "publicar_em": "2026-12-04T22:05:00Z"
   },
   {
    "slot": 3,
-   "id": "23-cobra-norato-leite-na-margem",
+   "id": "34-barba-ruiva-lagoa",
    "motor": "2d",
-   "publicar_em": "2026-12-04T01:15:00Z"
+   "publicar_em": "2026-12-05T00:15:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-03T16:41:30+00:00"
+ "gerado_em": "2026-12-04T07:14:31+00:00"
 }
