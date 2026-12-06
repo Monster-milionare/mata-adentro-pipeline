@@ -34,7 +34,7 @@ def _ler(p, d):
         return d
 
 
-def horas_do_dia(d: date, qtd: int = 4) -> list:
+def horas_do_dia(d: date, qtd: int = 6) -> list:   # 06/12: 6 por dia
     """[(h, m)]: 07h00 fixo (trajeto) + as melhores horas aprendidas a partir das 11h, com 2h+ de espaco."""
     ranking = []
     try:

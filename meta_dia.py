@@ -13,7 +13,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 BRT = timezone(timedelta(hours=-3))
-META = int(os.environ.get("META_SHORTS", "4"))
+META = int(os.environ.get("META_SHORTS", "6"))   # 06/12: 6 por dia (pedido do Andre)
 JANELAS_FIXAS = [9, 12, 15, 18][:META] if META <= 4 else [9, 11, 13, 15, 17, 19][:META]
 INTERVALO_MIN = 70  # minutos entre dois videos
 ANTECEDENCIA_MIN = 45  # dispara o render este tanto antes do horario-alvo (o render leva ~5 min em 2D e ~25 em 3D)
