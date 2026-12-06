@@ -1,0 +1,146 @@
+{
+ "id": "46-chibamba-folhas-de-bananeira",
+ "ordem": 46,
+ "formato": "escolha",
+ "estilo": "sepia",
+ "motor": "2d",
+ "tema": "chibamba",
+ "titulo": "Um vulto coberto de folhas de bananeira dança no terreiro e ronca como porco. Você fica quieto ou acende a luz? A ou B?",
+ "titulo_youtube": "Chibamba: um vulto de folhas de bananeira dança no terreiro. Ficar quieto ou acender a luz? A ou B",
+ "titulo_curto": "QUEM DANÇA LÁ FORA?",
+ "thumb_texto": "QUIETO OU LUZ?",
+ "descricao": "O Chibamba é uma assombração do sul de Minas Gerais: um vulto todo coberto de folhas de bananeira, que dança devagar e ronca como porco, rondando casas onde alguém não consegue dormir. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: ficar quieto embaixo da coberta. B: acender a luz e olhar pela janela. Qual a sua escolha?",
+ "tags": [
+  "chibamba",
+  "minas gerais",
+  "terreiro",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "menino",
+  "f": [
+   "vovo"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Fazenda no sul de Minas. Todo mundo dormiu, menos você."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Fazenda no sul de Minas. Todo mundo dormiu, menos você.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Vó, tem barulho no terreiro. Parece folha arrastando no chão."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Vó, tem barulho no terreiro. Parece folha arrastando no chão.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Fecha o olho e dorme. Se for o Chibamba, ele só dança enquanto tem alguém acordado."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Fecha o olho e dorme. Se for o Chibamba, ele só dança enquanto tem alguém acordado.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Ronc, ronc. Um ronco de porco. E as folhas de bananeira balançando, sem vento nenhum."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Ronc, ronc. Um ronco de porco. E as folhas de bananeira balançando, sem vento nenhum.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Ele parou na frente da janela, vó. Ele tá esperando eu olhar."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Ele parou na frente da janela, vó. Ele tá esperando eu olhar.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para ficar quieto embaixo da coberta, ou B para acender a luz e olhar pela janela. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para ficar quieto embaixo da coberta, ou B para acender a luz e olhar pela janela. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

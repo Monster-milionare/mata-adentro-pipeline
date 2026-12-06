@@ -1,0 +1,147 @@
+{
+ "id": "49-jurupari-sonho-que-avisa",
+ "ordem": 49,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "jurupari",
+ "titulo": "Três noites seguidas você sonha com o mesmo homem na beira do rio mandando você não pescar. Você vai pescar ou obedece? A ou B?",
+ "titulo_youtube": "Jurupari: o mesmo sonho três noites seguidas mandando não pescar. Ir ou obedecer? A ou B",
+ "titulo_curto": "O SONHO VOLTOU",
+ "thumb_texto": "PESCA OU OBEDECE?",
+ "descricao": "Jurupari é uma figura das tradições indígenas da Amazônia, ligada aos sonhos, aos segredos e às regras da floresta. Em algumas histórias populares, ele aparece nos sonhos para avisar quem vai quebrar uma regra. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: ir pescar mesmo assim. B: obedecer ao sonho e ficar em casa. Qual a sua escolha?",
+ "tags": [
+  "jurupari",
+  "amazonia",
+  "sonho",
+  "lenda",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "pescador",
+  "f": [
+   "ribeirinha",
+   "guia"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Terceira noite seguida. O mesmo sonho. Um homem na beira do rio, de costas."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Terceira noite seguida. O mesmo sonho. Um homem na beira do rio, de costas.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Ele virou dessa vez. Disse: amanhã, não entra no rio."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "manha",
+   "fala": "Ele virou dessa vez. Disse: amanhã, não entra no rio.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Isso é o Jurupari avisando. Quem desobedece sonho de três noites, se arrepende."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "manha",
+   "fala": "Isso é o Jurupari avisando. Quem desobedece sonho de três noites, se arrepende.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "A gente tá sem peixe faz uma semana. Hoje o rio tá cheio de cardume."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "manha",
+   "fala": "A gente tá sem peixe faz uma semana. Hoje o rio tá cheio de cardume.",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "De manhã, na beira do rio, pegadas molhadas. Saindo da água. Até a sua canoa."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "manha",
+   "fala": "De manhã, na beira do rio, pegadas molhadas. Saindo da água. Até a sua canoa.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para ir pescar mesmo assim, ou B para obedecer ao sonho e ficar em casa. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "manha",
+   "fala": "Comenta A para ir pescar mesmo assim, ou B para obedecer ao sonho e ficar em casa. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

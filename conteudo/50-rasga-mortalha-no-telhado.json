@@ -1,0 +1,147 @@
+{
+ "id": "50-rasga-mortalha-no-telhado",
+ "ordem": 50,
+ "formato": "escolha",
+ "estilo": "sepia",
+ "motor": "2d",
+ "tema": "rasga-mortalha",
+ "titulo": "Um pássaro branco pousa no seu telhado e solta um grito que parece pano rasgando. Você espanta ou deixa ele em paz? A ou B?",
+ "titulo_youtube": "Rasga-mortalha: o grito de pano rasgando no telhado. Espantar ou deixar em paz? A ou B",
+ "titulo_curto": "O GRITO NO TELHADO",
+ "thumb_texto": "ESPANTA OU DEIXA?",
+ "descricao": "No Nordeste e no interior, a coruja-das-torres é chamada de rasga-mortalha: seu grito parece pano sendo rasgado e, pela crença popular, avisa que alguém da casa vai partir. Na vida real, é uma coruja inofensiva que come ratos. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: espantar o pássaro do telhado. B: deixar ele em paz e esperar o dia. Qual a sua escolha?",
+ "tags": [
+  "rasga mortalha",
+  "coruja",
+  "nordeste",
+  "crenca popular",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "ribeirinha",
+  "f": [
+   "vovo",
+   "menino"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Meia-noite. Um grito em cima da casa. Parece um lençol sendo rasgado devagar."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Meia-noite. Um grito em cima da casa. Parece um lençol sendo rasgado devagar.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Rasga-mortalha. Quando ela grita em cima de uma casa, é aviso."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Rasga-mortalha. Quando ela grita em cima de uma casa, é aviso.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "Mãe, eu vi pela fresta. É um pássaro branco, com cara de gente."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Mãe, eu vi pela fresta. É um pássaro branco, com cara de gente.",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Minha vó dizia pra jogar sal e espantar. Mas e se espantar trouxer azar?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Minha vó dizia pra jogar sal e espantar. Mas e se espantar trouxer azar?",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Ela grita de novo. E dessa vez, o cachorro não late. Só se esconde."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Ela grita de novo. E dessa vez, o cachorro não late. Só se esconde.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para espantar o pássaro do telhado, ou B para deixar ele em paz e esperar o dia. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para espantar o pássaro do telhado, ou B para deixar ele em paz e esperar o dia. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

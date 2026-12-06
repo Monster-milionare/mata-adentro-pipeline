@@ -1,0 +1,147 @@
+{
+ "id": "53-cobra-grande-de-belem",
+ "ordem": 53,
+ "formato": "escolha",
+ "estilo": "epico",
+ "motor": "2d",
+ "tema": "cobra-grande",
+ "titulo": "Dizem que uma cobra gigante dorme debaixo da cidade. Hoje o chão tremeu. Você desce ao porão ou sai correndo? A ou B?",
+ "titulo_youtube": "Cobra Grande de Belém: o chão tremeu em cima dela. Descer ao porão ou fugir? A ou B",
+ "titulo_curto": "ELA SE MEXEU",
+ "thumb_texto": "DESCE OU FOGE?",
+ "descricao": "Em Belém do Pará se conta que uma Cobra Grande dorme debaixo da cidade, com a cabeça sob uma igreja e a cauda sob outra. Se ela acordar e se mexer, a cidade afunda no rio. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: descer ao porão para ver. B: sair correndo para a rua. Qual a sua escolha?",
+ "tags": [
+  "cobra grande",
+  "belem",
+  "para",
+  "lenda amazonica",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "ribeirinha",
+  "f": [
+   "pescador",
+   "vovo"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Belém, beira do rio. De madrugada, o chão da casa treme. Os copos tilintam."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Belém, beira do rio. De madrugada, o chão da casa treme. Os copos tilintam.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "É a Cobra Grande. Ela dorme debaixo da cidade. Se ela acordar, tudo afunda."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "É a Cobra Grande. Ela dorme debaixo da cidade. Se ela acordar, tudo afunda.",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Do porão vem um barulho. Como uma coisa enorme se arrastando."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Do porão vem um barulho. Como uma coisa enorme se arrastando.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Minha mãe dizia: quem vê o olho dela, fica preso no rio pra sempre."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Minha mãe dizia: quem vê o olho dela, fica preso no rio pra sempre.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Pela fresta do porão, duas luzes amarelas. Do tamanho de duas lamparinas."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Pela fresta do porão, duas luzes amarelas. Do tamanho de duas lamparinas.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para descer ao porão para ver, ou B para sair correndo para a rua. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Comenta A para descer ao porão para ver, ou B para sair correndo para a rua. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "47-curacanga-cabeca-de-fogo",
+ "ordem": 47,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "curacanga",
+ "titulo": "Uma cabeça de fogo atravessa o céu e para em cima da sua casa. Você joga água ou se esconde? A ou B?",
+ "titulo_youtube": "Curacanga: uma cabeça de fogo parou em cima da casa. Jogar água ou se esconder? A ou B",
+ "titulo_curto": "CABEÇA DE FOGO",
+ "thumb_texto": "ÁGUA OU ESCONDE?",
+ "descricao": "A Curacanga é uma lenda do Maranhão: uma cabeça de fogo que se solta do corpo à noite e voa pelos campos, assustando quem anda sozinho. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: jogar água na cabeça de fogo. B: se esconder dentro de casa até ela ir embora. Qual a sua escolha?",
+ "tags": [
+  "curacanga",
+  "maranhao",
+  "fogo",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "caipira",
+  "f": [
+   "moca",
+   "vovo"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Interior do Maranhão. Uma bola de fogo risca o céu, vindo do mato."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Interior do Maranhão. Uma bola de fogo risca o céu, vindo do mato.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Isso não é estrela não. Olha direito: tem cabelo pegando fogo."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Isso não é estrela não. Olha direito: tem cabelo pegando fogo.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "É uma cabeça. Uma cabeça voando. E tá vindo pra cá!"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "É uma cabeça. Uma cabeça voando. E tá vindo pra cá!",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "É a Curacanga. Meu pai dizia que água espanta. Mas também dizia que ela volta com raiva."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "É a Curacanga. Meu pai dizia que água espanta. Mas também dizia que ela volta com raiva.",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Ela para em cima do telhado de palha. O calor já dá pra sentir na pele."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Ela para em cima do telhado de palha. O calor já dá pra sentir na pele.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para jogar água na cabeça de fogo, ou B para se esconder dentro de casa até ela ir embora. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para jogar água na cabeça de fogo, ou B para se esconder dentro de casa até ela ir embora. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

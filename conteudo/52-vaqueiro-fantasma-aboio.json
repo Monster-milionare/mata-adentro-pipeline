@@ -1,0 +1,147 @@
+{
+ "id": "52-vaqueiro-fantasma-aboio",
+ "ordem": 52,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "vaqueiro-fantasma",
+ "titulo": "No sertão, à noite, um vaqueiro sem rosto aboia e o seu gado vai atrás dele. Você segue o aboio ou fecha a porteira? A ou B?",
+ "titulo_youtube": "Vaqueiro fantasma: o aboio na noite levou o seu gado. Seguir ou fechar a porteira? A ou B",
+ "titulo_curto": "QUEM TÁ ABOIANDO?",
+ "thumb_texto": "SEGUE OU FECHA?",
+ "descricao": "No sertão nordestino se conta de vaqueiros que morreram correndo atrás de boi e continuam aboiando à noite, chamando o gado dos vivos para os pastos de onde não se volta. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: seguir o aboio atrás do gado. B: fechar a porteira e esperar o sol. Qual a sua escolha?",
+ "tags": [
+  "vaqueiro",
+  "aboio",
+  "sertao",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "caipira",
+  "f": [
+   "vovo",
+   "guia"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Sertão, lua cheia. Lá longe, alguém aboia. Ê boi, ê boi."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Sertão, lua cheia. Lá longe, alguém aboia. Ê boi, ê boi.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "O gado levantou sozinho. Tá indo todo na direção da voz."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "O gado levantou sozinho. Tá indo todo na direção da voz.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Esse aboio não é de gente viva. É o vaqueiro que morreu na seca de antigamente."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Esse aboio não é de gente viva. É o vaqueiro que morreu na seca de antigamente.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "Se o gado for, a gente perde tudo. E ninguém mais tem nada pra vender."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Se o gado for, a gente perde tudo. E ninguém mais tem nada pra vender.",
+   "cams": [
+    "f1",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Na cerca, um vaqueiro de gibão. Sem rosto. Esperando você abrir a porteira."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Na cerca, um vaqueiro de gibão. Sem rosto. Esperando você abrir a porteira.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para seguir o aboio atrás do gado, ou B para fechar a porteira e esperar o sol. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para seguir o aboio atrás do gado, ou B para fechar a porteira e esperar o sol. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

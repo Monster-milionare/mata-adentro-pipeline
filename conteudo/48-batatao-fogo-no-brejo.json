@@ -1,0 +1,146 @@
+{
+ "id": "48-batatao-fogo-no-brejo",
+ "ordem": 48,
+ "formato": "escolha",
+ "estilo": "epico",
+ "motor": "2d",
+ "tema": "batatao",
+ "titulo": "Uma luz azulada sai do brejo e começa a seguir você na estrada. Você corre ou para e reza? A ou B?",
+ "titulo_youtube": "Batatão: uma luz do brejo começou a seguir você. Correr ou parar e rezar? A ou B",
+ "titulo_curto": "A LUZ TE SEGUE",
+ "thumb_texto": "CORRE OU REZA?",
+ "descricao": "O Batatão é um fogo misterioso do Nordeste e do interior, aparentado com o Boitatá: uma luz que sai dos brejos e cemitérios à noite e persegue quem está na estrada. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: sair correndo pela estrada. B: parar e rezar com os olhos fechados. Qual a sua escolha?",
+ "tags": [
+  "batatao",
+  "fogo fatuo",
+  "nordeste",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "moca",
+  "f": [
+   "caipira"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Voltando do forró, pelo atalho do brejo. Lua nenhuma no céu."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Voltando do forró, pelo atalho do brejo. Lua nenhuma no céu.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Ali no mato. Uma luz azul, do tamanho de uma cabaça."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Ali no mato. Uma luz azul, do tamanho de uma cabaça.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Não olha pra ela! É o Batatão. Quem olha, ele segue até em casa."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Não olha pra ela! É o Batatão. Quem olha, ele segue até em casa.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você dá um passo. A luz dá um passo. Você para. Ela para."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Você dá um passo. A luz dá um passo. Você para. Ela para.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Ela tá chegando mais perto. E agora tá ficando vermelha."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Ela tá chegando mais perto. E agora tá ficando vermelha.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para sair correndo pela estrada, ou B para parar e rezar com os olhos fechados. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Comenta A para sair correndo pela estrada, ou B para parar e rezar com os olhos fechados. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}
