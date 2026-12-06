@@ -14,10 +14,22 @@
    "publicar_em": "2026-12-06T14:10:00Z"
   },
   {
+   "slot": 4,
+   "id": "50-maria-caninana-carona-na-canoa",
+   "motor": "2d",
+   "publicar_em": "2026-12-06T22:00:00Z"
+  },
+  {
    "slot": 2,
    "id": "30-romaozinho-pedras-no-telhado",
    "motor": "2d",
    "publicar_em": "2026-12-06T22:05:00Z"
+  },
+  {
+   "slot": 5,
+   "id": "47-sino-embaixo-da-lagoa",
+   "motor": "2d",
+   "publicar_em": "2026-12-07T01:10:00Z"
   },
   {
    "slot": 3,
@@ -27,5 +39,5 @@
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-06T08:02:43+00:00"
+ "gerado_em": "2026-12-06T17:02:17+00:00"
 }
