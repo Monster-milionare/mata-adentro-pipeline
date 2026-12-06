@@ -1,146 +1,148 @@
 {
- "id": "51-sinos-no-fundo-da-lagoa",
- "ordem": 51,
- "formato": "escolha",
- "estilo": "epico",
- "motor": "2d",
- "tema": "cidade-submersa",
- "titulo": "No meio da lagoa, à meia-noite, você escuta sinos de igreja tocando debaixo d'água. Você mergulha ou rema de volta? A ou B?",
- "titulo_youtube": "Sinos no fundo da lagoa: uma igreja tocando debaixo d'água. Mergulhar ou remar de volta? A ou B",
- "titulo_curto": "SINOS DEBAIXO D'ÁGUA",
- "thumb_texto": "MERGULHA OU REMA?",
- "descricao": "Em várias regiões do Brasil se conta de lagoas que cobriram vilas inteiras, castigadas por algum pecado, e onde em noites calmas se ouvem os sinos da igreja afundada. As versões variam de região para região. A mais votada vira o próximo vídeo.",
- "comentario_fixado": "A: mergulhar para ver de onde vem o som. B: remar de volta sem olhar pra trás. Qual a sua escolha?",
- "tags": [
-  "lagoa encantada",
-  "sinos",
-  "cidade submersa",
-  "lenda",
-  "folclore brasileiro",
-  "lendas brasileiras",
-  "voce decide"
- ],
- "elenco": {
-  "prot": "pescador",
-  "f": [
-   "moca"
-  ]
- },
- "perfil": "generico",
- "cenas": [
-  {
-   "falas": [
-    {
-     "quem": "narrador",
-     "texto": "Meia-noite, pescando no meio da lagoa. A água tá lisa como espelho."
-    }
-   ],
-   "emocao": "misterioso",
-   "visuais": [
-    "cinematic scene"
-   ],
-   "amb": "rio",
-   "hora": "noite",
-   "fala": "Meia-noite, pescando no meio da lagoa. A água tá lisa como espelho.",
-   "cams": [
-    "ampla",
-    "eu-frente"
-   ]
+  "id": "51-sinos-no-fundo-da-lagoa",
+  "ordem": 51,
+  "formato": "escolha",
+  "estilo": "epico",
+  "motor": "2d",
+  "tema": "cidade-submersa",
+  "titulo": "No meio da lagoa, à meia-noite, você escuta sinos de igreja tocando debaixo d'água. Você mergulha ou rema de volta? A ou B?",
+  "titulo_youtube": "Sinos no fundo da lagoa: uma igreja tocando debaixo d'água. Mergulhar ou remar de volta? A ou B",
+  "titulo_curto": "SINOS DEBAIXO D'ÁGUA",
+  "thumb_texto": "MERGULHA OU REMA?",
+  "descricao": "Em várias regiões do Brasil se conta de lagoas que cobriram vilas inteiras, castigadas por algum pecado, e onde em noites calmas se ouvem os sinos da igreja afundada. As versões variam de região para região. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: mergulhar para ver de onde vem o som. B: remar de volta sem olhar pra trás. Qual a sua escolha?",
+  "tags": [
+    "lagoa encantada",
+    "sinos",
+    "cidade submersa",
+    "lenda",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "pescador",
+    "f": [
+      "moca"
+    ]
   },
-  {
-   "falas": [
+  "perfil": "generico",
+  "cenas": [
     {
-     "quem": "prot",
-     "texto": "Escutou? Blém... blém... Parece sino de igreja."
-    }
-   ],
-   "emocao": "surpreso",
-   "visuais": [
-    "cinematic scene"
-   ],
-   "amb": "rio",
-   "hora": "noite",
-   "fala": "Escutou? Blém... blém... Parece sino de igreja.",
-   "cams": [
-    "eu-frente",
-    "ampla"
-   ]
-  },
-  {
-   "falas": [
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Meia-noite, pescando no meio da lagoa. A água tá lisa como espelho."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Meia-noite, pescando no meio da lagoa. A água tá lisa como espelho.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ]
+    },
     {
-     "quem": "f0",
-     "texto": "Vem de baixo. De dentro da água. Minha avó dizia que aqui tinha uma vila antes da lagoa."
-    }
-   ],
-   "emocao": "preocupado",
-   "visuais": [
-    "cinematic scene"
-   ],
-   "amb": "rio",
-   "hora": "noite",
-   "fala": "Vem de baixo. De dentro da água. Minha avó dizia que aqui tinha uma vila antes da lagoa.",
-   "cams": [
-    "f0",
-    "ampla"
-   ]
-  },
-  {
-   "falas": [
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Escutou? Blém... blém... Parece sino de igreja."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Escutou? Blém... blém... Parece sino de igreja.",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
     {
-     "quem": "narrador",
-     "texto": "Debaixo da canoa, bem lá no fundo, uma luz amarela. Como vela acesa numa janela."
-    }
-   ],
-   "emocao": "misterioso",
-   "visuais": [
-    "cinematic scene"
-   ],
-   "amb": "rio",
-   "hora": "noite",
-   "fala": "Debaixo da canoa, bem lá no fundo, uma luz amarela. Como vela acesa numa janela.",
-   "cams": [
-    "ampla",
-    "eu-frente"
-   ]
-  },
-  {
-   "falas": [
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Vem de baixo. De dentro da água. Minha avó dizia que aqui tinha uma vila antes da lagoa."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Vem de baixo. De dentro da água. Minha avó dizia que aqui tinha uma vila antes da lagoa.",
+      "cams": [
+        "f0",
+        "ampla"
+      ]
+    },
     {
-     "quem": "prot",
-     "texto": "Tem alguém lá embaixo chamando. Eu ouvi meu nome no meio do sino."
-    }
-   ],
-   "emocao": "preocupado",
-   "visuais": [
-    "cinematic scene"
-   ],
-   "amb": "rio",
-   "hora": "noite",
-   "fala": "Tem alguém lá embaixo chamando. Eu ouvi meu nome no meio do sino.",
-   "cams": [
-    "eu-frente",
-    "ampla"
-   ]
-  },
-  {
-   "falas": [
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Debaixo da canoa, bem lá no fundo, uma luz amarela. Como vela acesa numa janela."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Debaixo da canoa, bem lá no fundo, uma luz amarela. Como vela acesa numa janela.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ]
+    },
     {
-     "quem": "narrador",
-     "texto": "Comenta A para mergulhar para ver de onde vem o som, ou B para remar de volta sem olhar pra trás. A mais votada vira o próximo vídeo."
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Tem alguém lá embaixo chamando. Eu ouvi meu nome no meio do sino."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Tem alguém lá embaixo chamando. Eu ouvi meu nome no meio do sino.",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A para mergulhar para ver de onde vem o som, ou B para remar de volta sem olhar pra trás. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Comenta A para mergulhar para ver de onde vem o som, ou B para remar de volta sem olhar pra trás. A mais votada vira o próximo vídeo.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ]
     }
-   ],
-   "emocao": "neutro",
-   "visuais": [
-    "cinematic scene"
-   ],
-   "amb": "rio",
-   "hora": "noite",
-   "fala": "Comenta A para mergulhar para ver de onde vem o som, ou B para remar de volta sem olhar pra trás. A mais votada vira o próximo vídeo.",
-   "cams": [
-    "ampla",
-    "eu-frente"
-   ]
-  }
- ]
+  ],
+  "desativado": true,
+  "motivo_desativado": "repete 47-sino-embaixo-da-lagoa (supervisor)"
 }
