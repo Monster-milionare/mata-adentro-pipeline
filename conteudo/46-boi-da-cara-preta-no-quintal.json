@@ -1,0 +1,170 @@
+{
+ "id": "46-boi-da-cara-preta-no-quintal",
+ "ordem": 46,
+ "formato": "escolha",
+ "estilo": "sepia",
+ "motor": "2d",
+ "tema": "boi-da-cara-preta",
+ "titulo": "Todo mundo canta pro neném dormir. Agora o Boi da Cara Preta está no seu quintal. Você fecha os olhos ou encara? A ou B?",
+ "titulo_youtube": "Boi da Cara Preta: ele está parado no quintal, olhando sua janela. Fechar os olhos ou encarar? A ou B",
+ "titulo_curto": "O BOI NO QUINTAL",
+ "thumb_texto": "ELE VEIO MESMO",
+ "descricao": "O Boi da Cara Preta é o bicho da cantiga de ninar brasileira, que leva quem não dorme. As versões variam por região. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: fechar os olhos e cantar de volta. B: acender a luz e encarar o boi. Qual a sua escolha?",
+ "tags": [
+  "boi da cara preta",
+  "cantiga de ninar",
+  "assombracao",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "moca",
+  "f": [
+   "caipira"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Sua avó cantava pra você dormir: o Boi da Cara Preta leva quem não fecha o olho."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Sua avó cantava pra você dormir: o Boi da Cara Preta leva quem não fecha o olho.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ],
+   "destaques": [
+    "Boi da Cara Preta"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Moça, é sério. Tem um boi preto parado no seu quintal desde cedo."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Moça, é sério. Tem um boi preto parado no seu quintal desde cedo.",
+   "cams": [
+    "f0",
+    "ampla"
+   ],
+   "presentes": [
+    "f0"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Ele não pasta, não balança o rabo. A cabeça fica virada para a sua janela."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Ele não pasta, não balança o rabo. A cabeça fica virada para a sua janela.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Eu só queria dormir. Ele está olhando para mim?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Eu só queria dormir. Ele está olhando para mim?",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Contam que ele só entra em quem tem medo. Quem sorri, ele deixa passar."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Contam que ele só entra em quem tem medo. Quem sorri, ele deixa passar.",
+   "cams": [
+    "f0",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O boi dá um passo. A tábua do quintal range. Você precisa decidir agora."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "O boi dá um passo. A tábua do quintal range. Você precisa decidir agora.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para fechar os olhos e cantar de volta, ou B para acender a luz e encarar o boi. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para fechar os olhos e cantar de volta, ou B para acender a luz e encarar o boi. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

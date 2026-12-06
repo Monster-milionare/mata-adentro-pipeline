@@ -1,0 +1,170 @@
+{
+ "id": "47-sino-embaixo-da-lagoa",
+ "ordem": 47,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "sino-da-lagoa",
+ "titulo": "Um sino toca embaixo da lagoa, e dizem que uma vila inteira afundou ali. Você rema até a luz ou volta pra margem? A ou B?",
+ "titulo_youtube": "O sino que toca debaixo da lagoa: remar até a luz amarela ou voltar? A ou B",
+ "titulo_curto": "O SINO DA LAGOA",
+ "thumb_texto": "REMA OU VOLTA?",
+ "descricao": "Em várias regiões do Brasil se conta de uma igreja que afundou e ainda toca o sino debaixo d'água. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: remar até a luz amarela. B: voltar para a margem. Qual a sua escolha?",
+ "tags": [
+  "sino",
+  "lagoa encantada",
+  "cidade submersa",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "explorador",
+  "f": [
+   "pescador"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Cala a boca e escuta. Esse sino não toca na igreja. Toca debaixo da lagoa."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Cala a boca e escuta. Esse sino não toca na igreja. Toca debaixo da lagoa.",
+   "cams": [
+    "f0",
+    "ampla"
+   ],
+   "presentes": [
+    "f0"
+   ],
+   "destaques": [
+    "sino"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Dizem que uma vila inteira afundou aqui, com o padre e a missa das seis."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Dizem que uma vila inteira afundou aqui, com o padre e a missa das seis.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Deve ser o vento batendo numa pedra, não?"
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Deve ser o vento batendo numa pedra, não?",
+   "cams": [
+    "eu-frente",
+    "f0"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Vento não toca missa. Olha as luzes lá embaixo."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Vento não toca missa. Olha as luzes lá embaixo.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma luz amarela sobe devagar, igual a janela de uma igreja acesa."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Uma luz amarela sobe devagar, igual a janela de uma igreja acesa.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O sino bate sete vezes. Na sétima, a água da lagoa fica morna."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "O sino bate sete vezes. Na sétima, a água da lagoa fica morna.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para remar até a luz, ou B para voltar para a margem. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Comenta A para remar até a luz, ou B para voltar para a margem. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

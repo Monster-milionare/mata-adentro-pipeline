@@ -1,0 +1,170 @@
+{
+ "id": "48-negrinho-do-pastoreio-vela",
+ "ordem": 48,
+ "formato": "escolha",
+ "estilo": "epico",
+ "motor": "2d",
+ "tema": "negrinho-do-pastoreio",
+ "titulo": "Você perdeu o cavalo do patrão e a noite chegou. Acende a vela pro Negrinho do Pastoreio? Entrega ou guarda? A ou B?",
+ "titulo_youtube": "Negrinho do Pastoreio: perdeu o cavalo e acendeu a vela. Entregar a vela ou apagar? A ou B",
+ "titulo_curto": "A VELA ACESA",
+ "thumb_texto": "ELE ACHOU!",
+ "descricao": "Na lenda gaúcha, o Negrinho do Pastoreio ajuda quem perdeu algo e acende uma vela para ele. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: entregar a vela acesa. B: apagar a vela e voltar para casa. Qual a sua escolha?",
+ "tags": [
+  "negrinho do pastoreio",
+  "vela",
+  "lenda gaucha",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "caipira",
+  "f": [
+   "ribeirinha"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Perdi o cavalo do patrão. Se não achar até escurecer, perco o emprego."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "entardecer",
+   "fala": "Perdi o cavalo do patrão. Se não achar até escurecer, perco o emprego.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Acende uma vela pro Negrinho do Pastoreio. Dizem que ele acha tudo que se perde."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "entardecer",
+   "fala": "Acende uma vela pro Negrinho do Pastoreio. Dizem que ele acha tudo que se perde.",
+   "cams": [
+    "f0",
+    "eu-frente"
+   ],
+   "presentes": [
+    "f0"
+   ],
+   "destaques": [
+    "vela"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Segundo a lenda do Sul, ele foi um menino injustiçado que virou protetor de quem perdeu algo."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Segundo a lenda do Sul, ele foi um menino injustiçado que virou protetor de quem perdeu algo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você acende a vela no toco da cerca. A chama não balança, nem com o vento forte."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Você acende a vela no toco da cerca. A chama não balança, nem com o vento forte.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Tem um assobio no meio do campo. E está vindo na minha direção."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Tem um assobio no meio do campo. E está vindo na minha direção.",
+   "cams": [
+    "eu-frente",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Um menino descalço aparece na luz, segurando as rédeas do seu cavalo. Ele estende a mão pedindo a vela."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Um menino descalço aparece na luz, segurando as rédeas do seu cavalo. Ele estende a mão pedindo a vela.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para entregar a vela acesa, ou B para apagar e voltar para casa. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para entregar a vela acesa, ou B para apagar e voltar para casa. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

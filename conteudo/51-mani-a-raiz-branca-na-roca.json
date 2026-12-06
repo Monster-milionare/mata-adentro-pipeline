@@ -1,0 +1,170 @@
+{
+ "id": "51-mani-a-raiz-branca-na-roca",
+ "ordem": 51,
+ "formato": "escolha",
+ "estilo": "aquarela",
+ "motor": "2d",
+ "tema": "mani-mandioca",
+ "titulo": "Uma raiz branca nasceu onde a menina Mani foi enterrada. Você arranca ou pede licença? A ou B?",
+ "titulo_youtube": "Lenda da mandioca: a raiz branca da menina Mani. Arrancar ou pedir licença? A ou B",
+ "titulo_curto": "A RAIZ DA MANI",
+ "thumb_texto": "ARRANCA OU PEDE?",
+ "descricao": "Na lenda tupi da mandioca, a menina Mani foi enterrada na oca e da terra nasceu a planta. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: arrancar a raiz. B: pedir licença e replantar. Qual a sua escolha?",
+ "tags": [
+  "mani",
+  "mandioca",
+  "lenda indigena",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "guia",
+  "f": [
+   "ribeirinha"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Segundo a lenda tupi, a pequena Mani morreu sorrindo e foi enterrada dentro da própria oca."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "tarde",
+   "fala": "Segundo a lenda tupi, a pequena Mani morreu sorrindo e foi enterrada dentro da própria oca.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ],
+   "destaques": [
+    "Mani"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Do chão nasceu uma planta nunca vista. Cavaram a terra e acharam uma raiz branca como a pele dela."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "tarde",
+   "fala": "Do chão nasceu uma planta nunca vista. Cavaram a terra e acharam uma raiz branca como a pele dela.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Ela alimentou o povo inteiro. Mani mais oca virou mandioca: a casa da Mani."
+    }
+   ],
+   "emocao": "feliz",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "tarde",
+   "fala": "Ela alimentou o povo inteiro. Mani mais oca virou mandioca: a casa da Mani.",
+   "cams": [
+    "f0",
+    "ampla"
+   ],
+   "presentes": [
+    "f0"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Então cada prato de farinha é um pedacinho de lenda?"
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "entardecer",
+   "fala": "Então cada prato de farinha é um pedacinho de lenda?",
+   "cams": [
+    "eu-frente",
+    "f0"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Mas quem arranca sem pedir licença escuta uma voz de criança chamando de dentro da terra."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "entardecer",
+   "fala": "Mas quem arranca sem pedir licença escuta uma voz de criança chamando de dentro da terra.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você ajoelha na roça e a terra mexe sozinha. Uma raiz branca sobe, bem devagar."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Você ajoelha na roça e a terra mexe sozinha. Uma raiz branca sobe, bem devagar.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para arrancar a raiz, ou B para pedir licença e replantar. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Comenta A para arrancar a raiz, ou B para pedir licença e replantar. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "49-tutu-maramba-embaixo-da-cama",
+ "ordem": 49,
+ "formato": "escolha",
+ "estilo": "neon",
+ "motor": "2d",
+ "tema": "tutu-maramba",
+ "titulo": "Você ouviu arranhar embaixo da cama, duas vezes. Dizem que é o Tutu-Marambá. Você olha ou finge que dorme? A ou B?",
+ "titulo_youtube": "Tutu-Marambá: arranhou embaixo da cama. Olhar ou fingir que dorme? A ou B",
+ "titulo_curto": "ARRANHOU EMBAIXO",
+ "thumb_texto": "OLHA OU FINGE?",
+ "descricao": "O Tutu-Marambá é o bicho do medo infantil, que fica embaixo da cama. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: olhar embaixo da cama. B: ficar quieto e fingir que dorme. Qual a sua escolha?",
+ "tags": [
+  "tutu marambá",
+  "bicho papao",
+  "medo de escuro",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "pescador",
+  "f": [
+   "moca"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Todo mundo já ouviu: dorme logo, senão o Tutu-Marambá te pega."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Todo mundo já ouviu: dorme logo, senão o Tutu-Marambá te pega.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ],
+   "destaques": [
+    "Tutu-Marambá"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Rapaz, você tem trinta e cinco anos e dorme com a luz acesa?"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Rapaz, você tem trinta e cinco anos e dorme com a luz acesa?",
+   "cams": [
+    "f0",
+    "eu-frente"
+   ],
+   "presentes": [
+    "f0"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Eu ouvi arranhar embaixo da cama. Duas vezes."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Eu ouvi arranhar embaixo da cama. Duas vezes.",
+   "cams": [
+    "eu-frente",
+    "f0"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Na lenda, o Tutu não tem forma. É uma sombra baixa que fica onde a luz não alcança."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Na lenda, o Tutu não tem forma. É uma sombra baixa que fica onde a luz não alcança.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Meu avô dizia que ele odeia cantiga e rede balançando."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Meu avô dizia que ele odeia cantiga e rede balançando.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O lampião treme. Embaixo da cama, uma sombra do tamanho de um cachorro se mexe."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "O lampião treme. Embaixo da cama, uma sombra do tamanho de um cachorro se mexe.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para olhar embaixo da cama, ou B para ficar quieto e fingir que dorme. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "roca",
+   "hora": "noite",
+   "fala": "Comenta A para olhar embaixo da cama, ou B para ficar quieto e fingir que dorme. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

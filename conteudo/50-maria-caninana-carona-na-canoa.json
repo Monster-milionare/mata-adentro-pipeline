@@ -1,0 +1,170 @@
+{
+ "id": "50-maria-caninana-carona-na-canoa",
+ "ordem": 50,
+ "formato": "escolha",
+ "estilo": "noir",
+ "motor": "2d",
+ "tema": "maria-caninana",
+ "titulo": "Uma moça de vestido molhado pede carona na sua canoa, e contam que ela é a Maria Caninana. Você leva ou rema embora? A ou B?",
+ "titulo_youtube": "Maria Caninana: a moça molhada pediu carona na canoa. Levar ou remar embora? A ou B",
+ "titulo_curto": "CARONA NO RIO",
+ "thumb_texto": "LEVA OU FOGE?",
+ "descricao": "Contam na Amazônia que Maria Caninana é uma cobra que vira moça, irmã da Cobra Norato. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: levar a moça na canoa. B: remar embora sem responder. Qual a sua escolha?",
+ "tags": [
+  "maria caninana",
+  "cobra norato",
+  "lenda amazonica",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "exploradora",
+  "f": [
+   "pescador"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Não pesca nesse remanso depois que escurece. É terreno da Maria Caninana."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Não pesca nesse remanso depois que escurece. É terreno da Maria Caninana.",
+   "cams": [
+    "f0",
+    "ampla"
+   ],
+   "presentes": [
+    "f0"
+   ],
+   "destaques": [
+    "Maria Caninana"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Contam na Amazônia que ela é uma cobra enorme que vira moça quando quer, irmã da Cobra Norato."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Contam na Amazônia que ela é uma cobra enorme que vira moça quando quer, irmã da Cobra Norato.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Cobra que vira moça? O senhor está me enrolando."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Cobra que vira moça? O senhor está me enrolando.",
+   "cams": [
+    "eu-frente",
+    "f0"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "A água faz um círculo, depois outro. Uma moça de vestido molhado sai da margem pedindo carona."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "A água faz um círculo, depois outro. Uma moça de vestido molhado sai da margem pedindo carona.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Ela sorri demais. E os pés dela não deixam marca na lama."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Ela sorri demais. E os pés dela não deixam marca na lama.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "A moça estende a mão e diz o seu nome. Você nunca contou a ela."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "A moça estende a mão e diz o seu nome. Você nunca contou a ela.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para levar a moça na canoa, ou B para remar embora sem responder. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "rio",
+   "hora": "noite",
+   "fala": "Comenta A para levar a moça na canoa, ou B para remar embora sem responder. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "52-guarana-o-fruto-com-olhos",
+ "ordem": 52,
+ "formato": "escolha",
+ "estilo": "epico",
+ "motor": "2d",
+ "tema": "guarana",
+ "titulo": "Na floresta, um fruto vermelho abre e parece um olho. Dizem que é o olho de um menino. Você prova ou devolve? A ou B?",
+ "titulo_youtube": "Lenda do guaraná: o fruto que parece um olho. Provar ou devolver à mata? A ou B",
+ "titulo_curto": "O FRUTO COM OLHO",
+ "thumb_texto": "PROVA OU DEVOLVE?",
+ "descricao": "Na lenda dos Sateré-Mawé, o guaraná nasceu dos olhos de um menino. As versões variam. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: provar a semente. B: devolver o fruto à mata. Qual a sua escolha?",
+ "tags": [
+  "guarana",
+  "lenda indigena",
+  "satere mawe",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "voce decide"
+ ],
+ "elenco": {
+  "prot": "exploradora",
+  "f": [
+   "guia"
+  ]
+ },
+ "perfil": "generico",
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "No meio da trilha, um fruto vermelho abre ao meio e mostra uma semente preta que parece um olho."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "tarde",
+   "fala": "No meio da trilha, um fruto vermelho abre ao meio e mostra uma semente preta que parece um olho.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ],
+   "destaques": [
+    "olho"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "É o guaraná. Os Sateré-Mawé contam que ele nasceu dos olhos de um menino."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "tarde",
+   "fala": "É o guaraná. Os Sateré-Mawé contam que ele nasceu dos olhos de um menino.",
+   "cams": [
+    "f0",
+    "ampla"
+   ],
+   "presentes": [
+    "f0"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Dizem que uma serpente levou o menino, e o deus Tupã plantou os olhos dele na terra."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "entardecer",
+   "fala": "Dizem que uma serpente levou o menino, e o deus Tupã plantou os olhos dele na terra.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Mas eu já tomei guaraná a vida inteira. Isso não faz mal."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "entardecer",
+   "fala": "Mas eu já tomei guaraná a vida inteira. Isso não faz mal.",
+   "cams": [
+    "eu-frente",
+    "f0"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Faz mal quando é o olho de verdade. Ele vê quem pega sem avisar."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Faz mal quando é o olho de verdade. Ele vê quem pega sem avisar.",
+   "cams": [
+    "f0",
+    "ampla"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "A semente pisca. Dentro da mata, algo se mexe, parado, como se também olhasse."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "A semente pisca. Dentro da mata, algo se mexe, parado, como se também olhasse.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A para provar a semente, ou B para devolver o fruto à mata. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "mata",
+   "hora": "noite",
+   "fala": "Comenta A para provar a semente, ou B para devolver o fruto à mata. A mais votada vira o próximo vídeo.",
+   "cams": [
+    "ampla",
+    "eu-frente"
+   ]
+  }
+ ]
+}
