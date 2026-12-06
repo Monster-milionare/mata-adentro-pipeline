@@ -1,30 +1,40 @@
 {
- "atualizado": "05/12/2026 08:58 UTC",
+ "atualizado": "06/12/2026 08:46 UTC",
  "tema_peso": {
-  "generico": 0.881,
-  "iara": 0.818,
-  "boiuna": 0.773,
-  "matinta": 1.419,
-  "vitoria-regia": 1.18,
-  "caipora": 0.904,
-  "boitata": 1.619,
-  "urutau": 1.022,
-  "cabeca-de-cuia": 0.854,
-  "anhanga": 1.095,
-  "mula-sem-cabeca": 1.096,
-  "lobisomem": 1.048,
-  "corpo-seco": 0.823,
-  "uirapuru": 0.917,
-  "minhocao": 0.845,
-  "capelobo": 0.959,
-  "pe-de-garrafa": 0.848,
-  "mapinguari": 0.804,
-  "mae-do-ouro": 0.872,
-  "cobra-norato": 1.202
+  "generico": 0.924,
+  "iara": 0.828,
+  "boiuna": 0.78,
+  "matinta": 1.47,
+  "vitoria-regia": 1.214,
+  "caipora": 0.92,
+  "boitata": 1.604,
+  "urutau": 1.027,
+  "cabeca-de-cuia": 0.866,
+  "anhanga": 1.124,
+  "mula-sem-cabeca": 1.125,
+  "lobisomem": 1.049,
+  "corpo-seco": 0.834,
+  "uirapuru": 0.895,
+  "minhocao": 0.826,
+  "capelobo": 0.859,
+  "pe-de-garrafa": 0.805,
+  "mapinguari": 0.769,
+  "mae-do-ouro": 0.843,
+  "cobra-norato": 1.172,
+  "ipupiara": 1.259,
+  "caboclo-dagua": 0.955,
+  "barba-ruiva": 0.799
  },
  "formato_peso": {
   "escolha": 1.0
  },
- "alertas": [],
- "tarefas": []
+ "alertas": [
+  "CENARIO repetido: 'roca' aparece em 5 dos ultimos 8 Shorts.",
+  "MODELO repetido: 'menino' aparece em 5 dos ultimos 8 Shorts.",
+  "MODELO repetido: 'vovo' aparece em 6 dos ultimos 8 Shorts.",
+  "ESTOQUE total de roteiros liberados: 7 (meta >= 8)."
+ ],
+ "tarefas": [
+  "Escrever mais roteiros (temas novos, cenarios novos) ate ter pelo menos 8 liberados."
+ ]
 }
