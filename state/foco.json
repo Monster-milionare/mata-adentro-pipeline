@@ -1,40 +1,40 @@
 {
- "atualizado": "06/12/2026 08:46 UTC",
+ "atualizado": "07/12/2026 09:44 UTC",
  "tema_peso": {
-  "generico": 0.924,
-  "iara": 0.828,
-  "boiuna": 0.78,
-  "matinta": 1.47,
-  "vitoria-regia": 1.214,
-  "caipora": 0.92,
-  "boitata": 1.604,
-  "urutau": 1.027,
-  "cabeca-de-cuia": 0.866,
-  "anhanga": 1.124,
-  "mula-sem-cabeca": 1.125,
-  "lobisomem": 1.049,
-  "corpo-seco": 0.834,
-  "uirapuru": 0.895,
-  "minhocao": 0.826,
-  "capelobo": 0.859,
-  "pe-de-garrafa": 0.805,
-  "mapinguari": 0.769,
-  "mae-do-ouro": 0.843,
-  "cobra-norato": 1.172,
-  "ipupiara": 1.259,
-  "caboclo-dagua": 0.955,
-  "barba-ruiva": 0.799
+  "generico": 0.861,
+  "iara": 0.813,
+  "boiuna": 0.77,
+  "matinta": 1.395,
+  "vitoria-regia": 1.164,
+  "caipora": 0.897,
+  "boitata": 1.459,
+  "urutau": 0.977,
+  "cabeca-de-cuia": 0.849,
+  "anhanga": 1.081,
+  "mula-sem-cabeca": 1.083,
+  "lobisomem": 0.997,
+  "corpo-seco": 0.818,
+  "uirapuru": 0.874,
+  "minhocao": 0.811,
+  "capelobo": 0.773,
+  "pe-de-garrafa": 0.775,
+  "mapinguari": 0.745,
+  "mae-do-ouro": 0.779,
+  "cobra-norato": 0.984,
+  "ipupiara": 1.015,
+  "caboclo-dagua": 0.84,
+  "barba-ruiva": 0.779,
+  "teiniagua": 0.84,
+  "porca-dos-sete-leitoes": 1.449,
+  "pai-do-mato": 0.896,
+  "cuca": 1.014,
+  "cabra-cabriola": 2.0
  },
  "formato_peso": {
   "escolha": 1.0
  },
  "alertas": [
-  "CENARIO repetido: 'roca' aparece em 5 dos ultimos 8 Shorts.",
-  "MODELO repetido: 'menino' aparece em 5 dos ultimos 8 Shorts.",
-  "MODELO repetido: 'vovo' aparece em 6 dos ultimos 8 Shorts.",
-  "ESTOQUE total de roteiros liberados: 7 (meta >= 8)."
+  "CENARIO repetido: 'mata' aparece em 5 dos ultimos 8 Shorts."
  ],
- "tarefas": [
-  "Escrever mais roteiros (temas novos, cenarios novos) ate ter pelo menos 8 liberados."
- ]
+ "tarefas": []
 }
