@@ -1,43 +1,43 @@
 {
- "data": "2026-12-06",
+ "data": "2026-12-07",
  "shorts": [
   {
    "slot": 0,
-   "id": "38-cabra-cabriola-porta-da-cozinha",
+   "id": "54-saci-preso-na-garrafa",
    "motor": "2d",
-   "publicar_em": "2026-12-06T10:00:00Z"
+   "publicar_em": "2026-12-07T10:00:00Z"
   },
   {
    "slot": 1,
-   "id": "44-carro-de-boi-sem-boi",
+   "id": "51-mani-a-raiz-branca-na-roca",
    "motor": "2d",
-   "publicar_em": "2026-12-06T14:10:00Z"
-  },
-  {
-   "slot": 4,
-   "id": "50-maria-caninana-carona-na-canoa",
-   "motor": "2d",
-   "publicar_em": "2026-12-06T22:00:00Z"
+   "publicar_em": "2026-12-07T15:10:00Z"
   },
   {
    "slot": 2,
-   "id": "30-romaozinho-pedras-no-telhado",
+   "id": "55-curupira-a-arvore-mais-velha",
    "motor": "2d",
-   "publicar_em": "2026-12-06T22:05:00Z"
-  },
-  {
-   "slot": 5,
-   "id": "47-sino-embaixo-da-lagoa",
-   "motor": "2d",
-   "publicar_em": "2026-12-07T01:10:00Z"
+   "publicar_em": "2026-12-07T18:05:00Z"
   },
   {
    "slot": 3,
-   "id": "19-comadre-fulozinha-lenha",
+   "id": "57-boitata-fogo-no-pasto",
    "motor": "2d",
-   "publicar_em": "2026-12-07T01:15:00Z"
+   "publicar_em": "2026-12-07T20:15:00Z"
+  },
+  {
+   "slot": 4,
+   "id": "48-batatao-fogo-no-brejo",
+   "motor": "2d",
+   "publicar_em": "2026-12-07T22:00:00Z"
+  },
+  {
+   "slot": 5,
+   "id": "52-guarana-o-fruto-com-olhos",
+   "motor": "2d",
+   "publicar_em": "2026-12-08T00:10:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-06T21:57:35+00:00"
+ "gerado_em": "2026-12-07T08:07:43+00:00"
 }
