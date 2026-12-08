@@ -1,43 +1,43 @@
 {
- "data": "2026-12-07",
+ "data": "2026-12-08",
  "shorts": [
   {
    "slot": 0,
-   "id": "54-saci-preso-na-garrafa",
+   "id": "56-matinta-a-velha-veio-cobrar",
    "motor": "2d",
-   "publicar_em": "2026-12-07T10:00:00Z"
+   "publicar_em": "2026-12-08T10:00:00Z"
   },
   {
    "slot": 1,
-   "id": "51-mani-a-raiz-branca-na-roca",
+   "id": "49-jurupari-sonho-que-avisa",
    "motor": "2d",
-   "publicar_em": "2026-12-07T15:10:00Z"
+   "publicar_em": "2026-12-08T15:10:00Z"
   },
   {
    "slot": 2,
-   "id": "55-curupira-a-arvore-mais-velha",
+   "id": "46-chibamba-folhas-de-bananeira",
    "motor": "2d",
-   "publicar_em": "2026-12-07T18:05:00Z"
+   "publicar_em": "2026-12-08T17:05:00Z"
   },
   {
    "slot": 3,
-   "id": "57-boitata-fogo-no-pasto",
+   "id": "50-rasga-mortalha-no-telhado",
    "motor": "2d",
-   "publicar_em": "2026-12-07T20:15:00Z"
+   "publicar_em": "2026-12-08T21:15:00Z"
   },
   {
    "slot": 4,
-   "id": "48-batatao-fogo-no-brejo",
+   "id": "28-bradador-grito-no-pasto",
    "motor": "2d",
-   "publicar_em": "2026-12-07T22:00:00Z"
+   "publicar_em": "2026-12-08T23:00:00Z"
   },
   {
    "slot": 5,
-   "id": "52-guarana-o-fruto-com-olhos",
+   "id": "33-procissao-das-almas-vela",
    "motor": "2d",
-   "publicar_em": "2026-12-08T00:10:00Z"
+   "publicar_em": "2026-12-09T01:10:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-07T21:48:45+00:00"
+ "gerado_em": "2026-12-08T03:39:02+00:00"
 }
