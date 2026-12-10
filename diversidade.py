@@ -113,7 +113,15 @@ def diversificar(fila: list) -> list:
         i, c = ic
         return (repeticao(c, rec) - 1.5 * (foco.get(tema(c), 1.0) - 1.0), i)
 
-    grupo = [c for _i, c in sorted(enumerate(grupo), key=nota)]
+    # 10/12: escolha gulosa - cada escolhido entra nos "recentes" antes do proximo, para o mesmo tema nao sair
+    # 3 vezes no mesmo dia (aconteceu com o Curupira em 10/12)
+    pool, ordem, rec_din = list(enumerate(grupo)), [], list(rec)
+    while pool:
+        melhor = min(pool, key=lambda ic: (repeticao(ic[1], rec_din) - 1.5 * (foco.get(tema(ic[1]), 1.0) - 1.0), ic[0]))
+        pool.remove(melhor)
+        ordem.append(melhor[1])
+        rec_din = [assinatura(melhor[1])] + rec_din[:K_RECENTES - 1]
+    grupo = ordem
     if grupo[0] is not fila[0]:
         print(f"[diversidade] {grupo[0]['id']} passa na frente de {fila[0]['id']} (menos parecido com os ultimos videos)", flush=True)
     return grupo + resto
