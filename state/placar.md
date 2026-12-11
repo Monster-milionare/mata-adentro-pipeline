@@ -1,40 +1,40 @@
-# Placar do Mata Adentro - 10/12/2026 15:19 UTC
+# Placar do Mata Adentro - 11/12/2026 13:41 UTC
 
-Fonte das views: api-chave. Videos medidos (20h+ no ar): 57. Media geral: 177.0 views/dia (janela de 4 dias).
+Fonte das views: api-chave. Videos medidos (20h+ no ar): 62. Media geral: 170.5 views/dia (janela de 4 dias).
 
 
 ## Estilos de edicao
 
 | nome | videos | views/dia | peso |
 |---|---|---|---|
-| neon | 10 | 235.1 | 1.273 |
-| epico | 15 | 232.2 | 1.275 |
-| aquarela | 9 | 161.1 | 0.926 |
-| noir | 12 | 128.9 | 0.767 |
-| sepia | 11 | 114.6 | 0.702 |
+| neon | 12 | 246.3 | 1.381 |
+| epico | 17 | 197.7 | 1.143 |
+| noir | 13 | 143.2 | 0.861 |
+| aquarela | 9 | 136.1 | 0.835 |
+| sepia | 11 | 106.2 | 0.681 |
 
 ## Formatos
 
 | nome | videos | views/dia | peso |
 |---|---|---|---|
-| escolha | 57 | 177.0 | 1.0 |
+| escolha | 62 | 170.5 | 1.0 |
 
 ## Ultimos videos
 
 | video | estilo | formato | views |
 |---|---|---|---|
-| Uma moça de vestido branco pede carona na estrada de te | noir | escolha | ? |
-| Uma voz na mata pede fumo em troca de deixar você caçar | sepia | escolha | ? |
-| Você está caçando e as pegadas na trilha apontam pro la | epico | escolha | ? |
-| Duas onças com casco de boi se revezam embaixo da sua á | noir | escolha | ? |
-| Você acordou no acampamento e o seu machado sumiu. As p | epico | escolha | 4 |
-| Um menino de cabelo de fogo está com o pé preso numa ar | noir | escolha | 102 |
-| Uma moça loira chama você para dentro de uma pedra na b | epico | escolha | 58 |
-| Uma procissão passa à meia-noite e alguém te oferece um | neon | escolha | 76 |
-| Você ouviu arranhar embaixo da cama, duas vezes. Dizem  | neon | escolha | 1023 |
-| O maior peixe da sua vida caiu na rede, e dizem que ele | epico | escolha | 964 |
-| Seu irmão foi pescar e voltou cantando uma música que n | neon | escolha | 253 |
-| Quinta à noite, um galope com fogo vem pela ponte do ri | neon | escolha | 573 |
-| Na mira, uma veada com o filhote. Atrás dela, olhos de  | epico | escolha | 409 |
-| Todo leite da casa azedou de uma vez e tem uma risada n | aquarela | escolha | 1008 |
-| Um pássaro branco pousa no seu telhado e solta um grito | sepia | escolha | 299 |
+| Um grito longo chama no pasto no meio da noite. Você ab | noir | escolha | ? |
+| Um redemoinho levou seu chapéu e você ouviu uma risada  | neon | escolha | ? |
+| À meia-noite, uma galinha passa com pintinhos que brilh | epico | escolha | ? |
+| A cabra cabriola apareceu no chiqueiro e está cantando  | sepia | escolha | ? |
+| A rede do bebê está balançando sozinha e alguém canta b | aquarela | escolha | ? |
+| O Saci te desafia: uma corrida num pé só até a porteira | aquarela | escolha | 250 |
+| Uma moça de vestido branco pede carona na estrada de te | noir | escolha | 56 |
+| Uma voz na mata pede fumo em troca de deixar você caçar | sepia | escolha | 301 |
+| Você está caçando e as pegadas na trilha apontam pro la | epico | escolha | 491 |
+| Duas onças com casco de boi se revezam embaixo da sua á | noir | escolha | 92 |
+| Você acordou no acampamento e o seu machado sumiu. As p | epico | escolha | 309 |
+| Um menino de cabelo de fogo está com o pé preso numa ar | noir | escolha | 426 |
+| Uma moça loira chama você para dentro de uma pedra na b | epico | escolha | 136 |
+| Uma procissão passa à meia-noite e alguém te oferece um | neon | escolha | 159 |
+| Você ouviu arranhar embaixo da cama, duas vezes. Dizem  | neon | escolha | 1034 |
