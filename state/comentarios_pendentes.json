@@ -1,7 +1,16 @@
 {
- "atualizado": "2026-12-10T07:46-03:00",
+ "atualizado": "2026-12-11T03:10-03:00",
  "canal": "UC54v7t26XcbeCJxYrd36cpw",
  "comentarios": [
+  {
+   "id": "Ugzl_wKtfI8ukvJsWZB4AaABAg",
+   "video": "xJsp7dXbhNk",
+   "texto": "Primeira fixa??",
+   "curtidas": 1,
+   "em": "2026-12-11T02:01:53Z",
+   "respostas_de_outros": 0,
+   "titulo_video": "A Caipora pediu fumo pra liberar a caça: pagar ou recusar? A ou B #shorts"
+  },
   {
    "id": "UgxcXgFbjGbeE8EaehJ4AaABAg",
    "video": "Uky5LHfo3tI",
@@ -21,5 +30,5 @@
    "titulo_video": "Lobisomem parte 2: vocês mandaram trancar a porta. E agora bateram nela. A ou B #shorts"
   }
  ],
- "novos_desde_ultima": 0
+ "novos_desde_ultima": 1
 }
