@@ -1,16 +1,16 @@
 {
  "estilos": {
-  "epico": 1.143,
-  "sepia": 0.681,
-  "neon": 1.381,
-  "aquarela": 0.835,
-  "noir": 0.861
+  "epico": 1.148,
+  "sepia": 0.691,
+  "neon": 1.378,
+  "aquarela": 0.843,
+  "noir": 0.853
  },
  "formatos": {
   "escolha": 1.0
  },
- "amostra": 62,
- "media_views_dia": 170.5,
- "atualizado": "2026-12-11T13:41+00:00",
+ "amostra": 63,
+ "media_views_dia": 166.4,
+ "atualizado": "2026-12-11T16:19+00:00",
  "fonte_views": "api-chave"
 }
