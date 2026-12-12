@@ -20,9 +20,11 @@ STATE = BASE / "state"
 PEND = STATE / "comentarios_pendentes.json"
 RESP = STATE / "respostas.json"
 LOG = STATE / "respostas_log.json"
+VOTOS = STATE / "votos.json"
 LIMITE_DIA = 12
 MAX_CHARS = 220
 SPAM = re.compile(r"https?://|www\.|\.com\b|\.ly\b|wa\.me|whats ?app|telegram|t\.me/|pix\b|inscrev[ae]-?se no meu|meu canal|sub4sub|onlyfans|bitcoin|cripto|ganhe dinheiro|renda extra", re.I)
+OFENSA = re.compile(r"porra|caralh|merda|puta|fod[ae]|buceta|cuzao|viad|nazi|hitler|bolsonar|lula", re.I)
 LINK = re.compile(r"https?://|www\.|\.com\b|\.br\b|\.ly\b|@\w", re.I)
 BRT = timezone(timedelta(hours=-3))
 
@@ -62,13 +64,16 @@ def coletar():
     vistos = {p["id"] for p in _ler(PEND, {"comentarios": []}).get("comentarios", [])}
     log = _ler(LOG, {"enviadas": []})
     ja = {r["comentario"] for r in log.get("enviadas", [])}
-    novos, token = [], None
+    novos, todos, token = [], [], None
     for _ in range(3):
         r = yt.commentThreads().list(part="snippet,replies", allThreadsRelatedToChannelId=eu, order="time", maxResults=100,
                                      textFormat="plainText", pageToken=token).execute()
         for th in r.get("items", []):
             top = th["snippet"]["topLevelComment"]
             sn = top["snippet"]
+            if sn.get("authorChannelId", {}).get("value") != eu:
+                todos.append({"video": sn.get("videoId") or th["snippet"].get("videoId"), "autor": sn.get("authorDisplayName", ""),
+                              "texto": (sn.get("textOriginal") or "").strip()[:300], "curtidas": sn.get("likeCount", 0) or 0})
             if sn.get("authorChannelId", {}).get("value") == eu or top["id"] in ja:
                 continue
             respostas = (th.get("replies") or {}).get("comments", [])
@@ -94,6 +99,58 @@ def coletar():
     _gravar(PEND, {"atualizado": datetime.now(BRT).isoformat(timespec="minutes"), "canal": eu,
                    "comentarios": novos[:80], "novos_desde_ultima": len([n for n in novos if n["id"] not in vistos])})
     print(f"[comentarios] {len(novos)} comentarios sem resposta do canal (guardados {min(80, len(novos))})")
+    _gravar(VOTOS, apurar_votos(todos, titulos_de(yt, {t["video"] for t in todos if t.get("video")})))
+    print(f"[comentarios] votos apurados em {VOTOS.name}")
+
+
+def titulos_de(yt, ids):
+    ids, out = sorted(ids), {}
+    for i in range(0, len(ids), 50):
+        for v in yt.videos().list(part="snippet", id=",".join(ids[i:i + 50])).execute().get("items", []):
+            out[v["id"]] = v["snippet"]["title"]
+    return out
+
+
+def _nome_legivel(n):
+    """Nome para agradecer no video: sem @, sem numeros no fim; None se nao der para ler ou for ofensivo."""
+    n = re.sub(r"^@", "", n or "").strip()
+    n = re.sub(r"[\d_\-\.]+$", "", n)
+    n = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", n).replace("_", " ").strip()
+    if len(n) < 3 or n.lower().startswith("user") or SPAM.search(n) or OFENSA.search(n):
+        return None
+    return " ".join(p.capitalize() if p.islower() else p for p in n.split()[:2])
+
+
+def apurar_votos(todos, titulos):
+    """Votos A/B/C (e ideias proprias) por video. Cada comentario pesa 1 + curtidas (pedido do Andre, 12/12/2026:
+    o que a galera comenta TEM que virar video). O supervisor le state/votos.json e escreve a continuacao."""
+    por = {}
+    for c in todos:
+        v = c.get("video")
+        if not v or not c.get("texto"):
+            continue
+        t = c["texto"]
+        m = re.match(r"^\W*(?:op[cç][aã]o\s*|letra\s*)?([abcABC])\b(?!\w)", t)
+        escolha = m.group(1).upper() if m else ("ideia" if len(t) >= 25 else None)
+        if not escolha:
+            continue
+        d = por.setdefault(v, {"titulo": titulos.get(v, ""), "placar": {}, "ideias": [], "comentarios": 0})
+        peso = 1 + int(c.get("curtidas") or 0)
+        d["comentarios"] += 1
+        if escolha == "ideia":
+            d["ideias"].append({"texto": t, "peso": peso, "autor": _nome_legivel(c.get("autor"))})
+        else:
+            d["placar"][escolha] = d["placar"].get(escolha, 0) + peso
+            if m and len(t) > 12:      # "C. ele chama ela pra jogar" = opcao C com ideia junto
+                d["ideias"].append({"texto": t, "peso": peso, "autor": _nome_legivel(c.get("autor")), "opcao": escolha})
+        top = d.get("mais_engajado")
+        if _nome_legivel(c.get("autor")) and (not top or peso > top["peso"]):
+            d["mais_engajado"] = {"nome": _nome_legivel(c.get("autor")), "peso": peso}
+    for d in por.values():
+        d["ideias"].sort(key=lambda i: -i["peso"])
+        d["ideias"] = d["ideias"][:5]
+        d["vencedor"] = max(d["placar"], key=d["placar"].get) if d["placar"] else (d["ideias"][0]["texto"][:80] if d["ideias"] else None)
+    return {"atualizado": datetime.now(BRT).isoformat(timespec="minutes"), "videos": dict(sorted(por.items(), key=lambda kv: -kv[1]["comentarios"]))}
 
 
 def _valida(txt, usados):
