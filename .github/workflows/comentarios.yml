@@ -40,7 +40,7 @@ jobs:
           rm -f token.json
           git config user.name "comentarios-bot"
           git config user.email "actions@users.noreply.github.com"
-          for f in state/comentarios_pendentes.json state/respostas.json state/respostas_log.json; do [ -f "$f" ] && git add -f "$f"; done
+          for f in state/comentarios_pendentes.json state/respostas.json state/respostas_log.json state/votos.json; do [ -f "$f" ] && git add -f "$f"; done
           git diff --cached --quiet || git commit -m "chore: comentarios"
           for i in 1 2 3 4 5; do
             if git push; then break; fi
