@@ -1,76 +1,82 @@
-# Supervisor geral - Mata Adentro (14/12/2026 15:32 UTC)
+# Supervisor geral - Mata Adentro (15/12/2026 20:15 UTC)
 
 ## Alertas
 
+- REPETICAO de tema: 'saci' em 3 dos ultimos 8 Shorts.
+- CENARIO repetido: 'roca' aparece em 5 dos ultimos 8 Shorts.
 - luz/efeito 58-chupa-cabra-no-curral: cena 0: o texto diz 'manha' e o ceu esta 'dia' (horario proximo)
 
 ## O que fazer
 
-- Nada urgente.
+- Criar roteiros de OUTROS temas (nao 'saci') e novos cenarios/modelos para sair da mesmice.
 
 ## Estoque liberado (fila)
 
-- 2D: 24 | 3D: 0
-- Por tema: saci=3, negrinho-do-pastoreio=1, quibungo=1, boi-da-cara-preta=1, bicho-papao=1, cuca=1, acaua=1, chupa-cabra=1, homem-do-saco=1, labatut=1, lobisomem=1, jaci-jatere=1, bumba-meu-boi=1, dom-sebastiao=1, pisadeira=1, mao-de-cabelo=1, arranca-lingua=1, unhudo=1, cidade-encantada=1, bernuncia=1, curacanga=1, vaqueiro-fantasma=1
+- 2D: 21 | 3D: 0
+- Por tema: bradador=1, mulher-de-branco=1, negrinho-do-pastoreio=1, quibungo=1, bicho-papao=1, cuca=1, acaua=1, chupa-cabra=1, homem-do-saco=1, labatut=1, jaci-jatere=1, bumba-meu-boi=1, saci=1, boi-vaquim=1, pisadeira=1, mao-de-cabelo=1, arranca-lingua=1, cidade-encantada=1, bernuncia=1, curacanga=1, vaqueiro-fantasma=1
 
 ## Foco por tema (views/dia, peso 0.5-2.0)
 
 | tema | videos | views/dia | peso |
 |---|---|---|---|
-| saci | 5 | 371 | 1.753 |
-| cabeca-de-cuia | 2 | 416 | 1.65 |
-| pirarucu | 2 | 389 | 1.577 |
-| cabra-cabriola | 2 | 377 | 1.544 |
-| bradador | 2 | 312 | 1.365 |
-| mula-sem-cabeca | 3 | 289 | 1.359 |
-| boitata | 3 | 265 | 1.281 |
-| galinha-de-ouro | 1 | 331 | 1.277 |
-| vitoria-regia | 1 | 291 | 1.204 |
-| tutu-maramba | 1 | 264 | 1.153 |
-| matinta | 2 | 233 | 1.146 |
-| cobra-norato | 2 | 222 | 1.114 |
-| porca-dos-sete-leitoes | 1 | 213 | 1.06 |
-| lobisomem | 2 | 194 | 1.037 |
-| mulher-de-branco | 2 | 191 | 1.029 |
-| urutau | 2 | 188 | 1.02 |
-| anhanga | 2 | 172 | 0.976 |
-| iara | 3 | 170 | 0.965 |
-| comadre-fulozinha | 1 | 152 | 0.948 |
-| ipupiara | 1 | 142 | 0.929 |
-| generico | 6 | 159 | 0.909 |
-| papa-figo | 1 | 131 | 0.909 |
-| uirapuru | 1 | 121 | 0.89 |
-| curupira | 4 | 151 | 0.889 |
-| onca-boi | 1 | 117 | 0.883 |
-| sino-da-lagoa | 1 | 111 | 0.871 |
-| cuca | 1 | 108 | 0.867 |
-| romaozinho | 1 | 105 | 0.86 |
-| caipora | 2 | 129 | 0.858 |
-| carro-de-boi | 1 | 102 | 0.855 |
-| corpo-seco | 1 | 89 | 0.83 |
-| minhocao | 1 | 85 | 0.824 |
-| rasga-mortalha | 1 | 77 | 0.808 |
-| caboclo-dagua | 1 | 67 | 0.79 |
-| tutu | 1 | 66 | 0.789 |
-| pe-de-garrafa | 1 | 65 | 0.787 |
-| boiuna | 1 | 60 | 0.778 |
-| capelobo | 2 | 100 | 0.777 |
-| mae-do-ouro | 1 | 58 | 0.775 |
-| pai-do-mato | 1 | 52 | 0.762 |
-| mapinguari | 1 | 46 | 0.751 |
-| barba-ruiva | 1 | 40 | 0.74 |
-| chibamba | 1 | 40 | 0.74 |
-| procissao-das-almas | 1 | 40 | 0.74 |
-| teiniagua | 1 | 36 | 0.732 |
-| mani-mandioca | 1 | 36 | 0.732 |
-| guarana | 1 | 36 | 0.732 |
-| alamoa | 1 | 35 | 0.732 |
-| jurupari | 1 | 33 | 0.728 |
-| batatao | 1 | 32 | 0.726 |
-| maria-caninana | 1 | 23 | 0.709 |
+| gorjala | 1 | 1032 | 2.0 |
+| ao-ao | 1 | 637 | 1.786 |
+| mula-sem-cabeca | 4 | 330 | 1.494 |
+| anhanga | 3 | 332 | 1.45 |
+| boto | 1 | 445 | 1.448 |
+| saci | 7 | 284 | 1.384 |
+| cabra-cabriola | 2 | 314 | 1.327 |
+| pirarucu | 2 | 306 | 1.307 |
+| bradador | 2 | 295 | 1.278 |
+| boitata | 3 | 265 | 1.238 |
+| vitoria-regia | 1 | 291 | 1.178 |
+| tutu-maramba | 1 | 264 | 1.129 |
+| cabeca-de-cuia | 2 | 238 | 1.128 |
+| matinta | 2 | 233 | 1.114 |
+| galinha-de-ouro | 1 | 232 | 1.075 |
+| porca-dos-sete-leitoes | 1 | 214 | 1.042 |
+| lobisomem | 2 | 194 | 1.011 |
+| urutau | 2 | 188 | 0.995 |
+| cobra-norato | 2 | 169 | 0.945 |
+| mulher-de-branco | 2 | 169 | 0.944 |
+| comadre-fulozinha | 1 | 152 | 0.934 |
+| ipupiara | 1 | 142 | 0.916 |
+| uirapuru | 1 | 121 | 0.88 |
+| generico | 6 | 159 | 0.877 |
+| onca-boi | 1 | 114 | 0.867 |
+| sino-da-lagoa | 1 | 111 | 0.862 |
+| cuca | 1 | 108 | 0.857 |
+| curupira | 4 | 148 | 0.855 |
+| romaozinho | 1 | 105 | 0.852 |
+| carro-de-boi | 1 | 102 | 0.846 |
+| iara | 3 | 136 | 0.83 |
+| caipora | 2 | 124 | 0.828 |
+| corpo-seco | 1 | 89 | 0.823 |
+| minhocao | 1 | 85 | 0.816 |
+| papa-figo | 1 | 81 | 0.808 |
+| rasga-mortalha | 1 | 77 | 0.802 |
+| pe-de-garrafa | 1 | 67 | 0.784 |
+| caboclo-dagua | 1 | 67 | 0.784 |
+| boiuna | 1 | 60 | 0.772 |
+| mae-do-ouro | 1 | 58 | 0.769 |
+| capelobo | 2 | 100 | 0.763 |
+| pai-do-mato | 1 | 52 | 0.758 |
+| tutu | 1 | 50 | 0.755 |
+| mapinguari | 1 | 46 | 0.747 |
+| chibamba | 1 | 40 | 0.737 |
+| procissao-das-almas | 1 | 40 | 0.737 |
+| barba-ruiva | 1 | 40 | 0.736 |
+| alamoa | 1 | 36 | 0.73 |
+| teiniagua | 1 | 36 | 0.729 |
+| mani-mandioca | 1 | 36 | 0.729 |
+| guarana | 1 | 36 | 0.729 |
+| jurupari | 1 | 33 | 0.725 |
+| batatao | 1 | 32 | 0.723 |
+| maria-caninana | 1 | 23 | 0.707 |
+| negro-dagua | 1 | 22 | 0.705 |
 
 ## Foco por formato
 
 | formato | videos | views/dia | peso |
 |---|---|---|---|
-| escolha | 81 | 181 | 1.0 |
+| escolha | 89 | 190 | 1.0 |
