@@ -1,0 +1,184 @@
+{
+  "id": "78c-cabra-cabriola-parte-2-ela-arranha-a-janela",
+  "ordem": 0,
+  "formato": "escolha",
+  "estilo": "sepia",
+  "motor": "2d",
+  "tema": "cabra-cabriola",
+  "continuacao_de": "78-cabra-cabriola-no-chiqueiro",
+  "titulo": "Parte 2: você respondeu baixinho e o irmão ficou quieto. Agora a cabra cabriola arranha a janela. A ou B?",
+  "titulo_youtube": "Cabra cabriola parte 2: ela parou de cantar e começou a arranhar a janela. A ou B",
+  "titulo_curto": "CABRA CABRIOLA: PARTE 2",
+  "thumb_texto": "ELA SABE",
+  "descricao": "Continuação do vídeo da cabra cabriola. Ninguém decidiu nos comentários, então você respondeu baixinho e o seu irmão ficou em silêncio. A cabra cabriola é um bicho do folclore brasileiro que assusta as crianças deixadas sozinhas. As versões variam por região. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: acender a lamparina e rezar. B: abrir a janela pra ver. Qual a sua escolha?",
+  "tags": [
+    "cabra cabriola",
+    "chiqueiro",
+    "parte 2",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "moca",
+    "f": [
+      "menino"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ninguém decidiu, então você respondeu baixinho, e o seu irmão ficou em silêncio."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Ninguém decidiu, então você respondeu baixinho, e o seu irmão ficou em silêncio.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "baixinho"
+      ],
+      "presentes": [
+        "prot"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A cabra parou de cantar. Agora ela arranha a janela, bem devagar."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "A cabra parou de cantar. Agora ela arranha a janela, bem devagar.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "arranha"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Ela sabe que a gente está aqui! Eu nem respirei!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Ela sabe que a gente está aqui! Eu nem respirei!",
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ],
+      "presentes": [
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Eu só sussurrei! Ela deve ter ouvido de morcego."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Eu só sussurrei! Ela deve ter ouvido de morcego.",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Contam que a cabriola tem medo de luz e de reza. Só que a lamparina está do outro lado da sala."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Contam que a cabriola tem medo de luz e de reza. Só que a lamparina está do outro lado da sala.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "lamparina"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Atravessar a sala no escuro ou abrir a janela pra ver o que é?"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Atravessar a sala no escuro ou abrir a janela pra ver o que é?",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A para acender a lamparina e rezar, ou B para abrir a janela pra ver. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Comenta A para acender a lamparina e rezar, ou B para abrir a janela pra ver. A mais votada vira o próximo vídeo.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "escolha"
+      ]
+    }
+  ]
+}

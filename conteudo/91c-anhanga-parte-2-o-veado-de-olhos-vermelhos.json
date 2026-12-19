@@ -1,0 +1,188 @@
+{
+  "id": "91c-anhanga-parte-2-o-veado-de-olhos-vermelhos",
+  "ordem": 0,
+  "formato": "escolha",
+  "estilo": "noir",
+  "motor": "2d",
+  "tema": "anhanga",
+  "continuacao_de": "91-anhanga-o-cacador-que-zombou",
+  "titulo": "Parte 2: você entrou na mata atrás do tio e achou ele parado, olhando um veado branco. A ou B?",
+  "titulo_youtube": "Anhangá parte 2: você achou o tio parado diante do veado branco de olhos vermelhos. A ou B",
+  "titulo_curto": "ANHANGÁ: PARTE 2",
+  "thumb_texto": "O VEADO BRANCO",
+  "descricao": "Continuação do vídeo do Anhangá. Ninguém decidiu nos comentários, então você entrou na mata e deixou recado pra chamarem gente. Na lenda, o Anhangá protege os animais da mata e faz o caçador andar em círculos. As versões variam por povo e por região. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: pedir perdão em voz alta. B: largar o laço de caça e sair de costas. Qual a sua escolha?",
+  "tags": [
+    "anhanga",
+    "veado branco",
+    "parte 2",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "menino",
+    "f": [
+      "caipira"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ninguém decidiu, então você deixou recado pra chamarem gente e entrou na mata."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "dia",
+      "fala": "Ninguém decidiu, então você deixou recado pra chamarem gente e entrou na mata.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "recado"
+      ],
+      "presentes": [
+        "prot"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Tio! O senhor está bem? Fala comigo!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Tio! O senhor está bem? Fala comigo!",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Corri atrás dele a noite toda. Quanto mais eu andava, mais a mata mudava de lugar."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Corri atrás dele a noite toda. Quanto mais eu andava, mais a mata mudava de lugar.",
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "mata"
+      ],
+      "presentes": [
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Dizem que o Anhangá protege os bichos e faz o caçador andar em círculos até aprender."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Dizem que o Anhangá protege os bichos e faz o caçador andar em círculos até aprender.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "círculos"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Ele está olhando pra mim agora. Parado. Esperando."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Ele está olhando pra mim agora. Parado. Esperando.",
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "esperando"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Contam que só sai quem pede perdão. Mas pedir perdão pra um veado?"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Contam que só sai quem pede perdão. Mas pedir perdão pra um veado?",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A para pedir perdão em voz alta, ou B para largar o laço de caça e sair de costas. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Comenta A para pedir perdão em voz alta, ou B para largar o laço de caça e sair de costas. A mais votada vira o próximo vídeo.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "escolha"
+      ]
+    }
+  ]
+}

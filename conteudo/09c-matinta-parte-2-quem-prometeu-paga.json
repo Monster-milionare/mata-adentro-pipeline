@@ -1,0 +1,192 @@
+{
+  "id": "09c-matinta-parte-2-quem-prometeu-paga",
+  "ordem": 0,
+  "formato": "escolha",
+  "estilo": "noir",
+  "motor": "2d",
+  "tema": "matinta",
+  "continuacao_de": "09-matinta-assobio-no-telhado",
+  "titulo": "Parte 2: você prometeu o tabaco e ficou quieta ao mesmo tempo. De manhã, alguém bateu na porta. A ou B?",
+  "titulo_youtube": "Matinta Perera parte 2: de manhã ela bateu na porta pra cobrar a promessa. A ou B",
+  "titulo_curto": "MATINTA: PARTE 2",
+  "thumb_texto": "ELA VEIO COBRAR",
+  "descricao": "Continuação do vídeo da Matinta Perera. Ninguém decidiu nos comentários, então você prometeu e ficou em silêncio. Na lenda, a Matinta Perera vira ave de assobio agudo e, de manhã, aparece como uma velha pedindo tabaco a quem prometeu. As versões variam por região. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: dar o tabaco. B: oferecer café e conversa. Qual a sua escolha?",
+  "tags": [
+    "matinta perera",
+    "tabaco",
+    "parte 2",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "ribeirinha",
+    "f": [
+      "matinta",
+      "menino"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ninguém votou, então você prometeu o tabaco e ficou quieta ao mesmo tempo. O assobio parou."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Ninguém votou, então você prometeu o tabaco e ficou quieta ao mesmo tempo. O assobio parou.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "prometeu"
+      ],
+      "presentes": [
+        "prot"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "De manhã, uma velha bate na porta, muito educada, e estica a mão."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "manha",
+      "fala": "De manhã, uma velha bate na porta, muito educada, e estica a mão.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "velha"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Bom dia, minha filha. Ontem você prometeu. Eu vim buscar."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "manha",
+      "fala": "Bom dia, minha filha. Ontem você prometeu. Eu vim buscar.",
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "prometeu"
+      ],
+      "presentes": [
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Eu prometi de medo! Eu nem tenho tabaco em casa."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "manha",
+      "fala": "Eu prometi de medo! Eu nem tenho tabaco em casa.",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f1",
+          "texto": "Mãe, os pés dela não encostam no chão!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "manha",
+      "fala": "Mãe, os pés dela não encostam no chão!",
+      "cams": [
+        "f1",
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "pés"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Contam que a Matinta aceita troca: um pouco de fumo, uma xícara de café, ou um favor."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "manha",
+      "fala": "Contam que a Matinta aceita troca: um pouco de fumo, uma xícara de café, ou um favor.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "troca"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A para dar o tabaco, ou B para oferecer café e conversa. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "manha",
+      "fala": "Comenta A para dar o tabaco, ou B para oferecer café e conversa. A mais votada vira o próximo vídeo.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "escolha"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "46c-boi-da-cara-preta-parte-2-o-boi-entrou",
+  "ordem": 0,
+  "formato": "escolha",
+  "estilo": "sepia",
+  "motor": "2d",
+  "tema": "boi-da-cara-preta",
+  "continuacao_de": "46-boi-da-cara-preta-no-quintal",
+  "titulo": "Parte 2: você cantou de olhos fechados e acendeu a luz. O Boi da Cara Preta entrou no quintal. A ou B?",
+  "titulo_youtube": "Boi da Cara Preta parte 2: você cantou e acendeu a luz, e o boi entrou no quintal. A ou B",
+  "titulo_curto": "BOI DA CARA PRETA: PARTE 2",
+  "thumb_texto": "ELE ENTROU",
+  "descricao": "Continuação do vídeo do Boi da Cara Preta. Ninguém decidiu nos comentários, então você fez os dois. O Boi da Cara Preta é o bicho da cantiga de ninar brasileira, que leva quem não dorme. As versões variam por região. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: tentar dormir de olhos fechados. B: sair e oferecer água ao boi. Qual a sua escolha?",
+  "tags": [
+    "boi da cara preta",
+    "cantiga de ninar",
+    "parte 2",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "moca",
+    "f": [
+      "caipira"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ninguém decidiu, então você fez os dois: cantou de olhos fechados e acendeu a luz."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Ninguém decidiu, então você fez os dois: cantou de olhos fechados e acendeu a luz.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "os dois"
+      ],
+      "presentes": [
+        "prot"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O boi não foi embora. Ele entrou no quintal e parou bem embaixo da sua janela."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "O boi não foi embora. Ele entrou no quintal e parou bem embaixo da sua janela.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "entrou"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Eu cantei a cantiga inteira e ele continua aqui!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Eu cantei a cantiga inteira e ele continua aqui!",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Cantiga é pra dormir, moça. Ele só vai embora quando alguém dorme de verdade."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Cantiga é pra dormir, moça. Ele só vai embora quando alguém dorme de verdade.",
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "dorme"
+      ],
+      "presentes": [
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Dizem que o boi só leva quem fica acordado de medo. Quem cochila, ele deixa em paz."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Dizem que o boi só leva quem fica acordado de medo. Quem cochila, ele deixa em paz.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "cochila"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Dormir com um boi preto me olhando? Impossível!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Dormir com um boi preto me olhando? Impossível!",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A para tentar dormir de olhos fechados, ou B para sair e oferecer água ao boi. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Comenta A para tentar dormir de olhos fechados, ou B para sair e oferecer água ao boi. A mais votada vira o próximo vídeo.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "escolha"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "59c-homem-do-saco-parte-2-o-saco-chamou-seu-nome",
+  "ordem": 0,
+  "formato": "escolha",
+  "estilo": "sepia",
+  "motor": "2d",
+  "tema": "homem-do-saco",
+  "continuacao_de": "59-homem-do-saco-na-porteira",
+  "titulo": "Parte 2: você correu pra casa e espiou da janela. O saco do velho chamou o seu nome. A ou B?",
+  "titulo_youtube": "Homem do saco parte 2: você espiou da janela e o saco chamou o seu nome. A ou B",
+  "titulo_curto": "HOMEM DO SACO: PARTE 2",
+  "thumb_texto": "O SACO FALOU",
+  "descricao": "Continuação do vídeo do homem do saco. Ninguém decidiu nos comentários, então você correu pra casa e depois voltou pra espiar da janela. O homem do saco é uma figura do folclore brasileiro, usada para avisar as crianças a não ficarem na rua depois que escurece. As versões variam. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: ir até a porteira devagar. B: acender o lampião e chamar a mãe. Qual a sua escolha?",
+  "tags": [
+    "homem do saco",
+    "porteira",
+    "parte 2",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "menino",
+    "f": [
+      "caipira"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ninguém decidiu, então você correu pra casa e depois voltou pra espiar da janela."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "entardecer",
+      "fala": "Ninguém decidiu, então você correu pra casa e depois voltou pra espiar da janela.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "espiar"
+      ],
+      "presentes": [
+        "prot"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O velho esperou na porteira. E o saco, no chão, continuava se mexendo."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "O velho esperou na porteira. E o saco, no chão, continuava se mexendo.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "saco"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Hoje não é a sua vez, menino. Quem está em casa, eu deixo em paz."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Hoje não é a sua vez, menino. Quem está em casa, eu deixo em paz.",
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "vez"
+      ],
+      "presentes": [
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Então por que o saco está chamando o meu nome?"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Então por que o saco está chamando o meu nome?",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O velho abre o saco só um pouquinho. Lá dentro brilha uma luz, e uma voz chama por você."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "O velho abre o saco só um pouquinho. Lá dentro brilha uma luz, e uma voz chama por você.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "luz"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Se eu for lá, eu descubro. Se eu ficar, eu nunca vou saber."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Se eu for lá, eu descubro. Se eu ficar, eu nunca vou saber.",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A para ir até a porteira devagar, ou B para acender o lampião e chamar a mãe. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Comenta A para ir até a porteira devagar, ou B para acender o lampião e chamar a mãe. A mais votada vira o próximo vídeo.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "escolha"
+      ]
+    }
+  ]
+}

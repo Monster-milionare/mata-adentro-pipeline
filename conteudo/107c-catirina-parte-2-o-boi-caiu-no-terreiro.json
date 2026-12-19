@@ -1,0 +1,185 @@
+{
+  "id": "107c-catirina-parte-2-o-boi-caiu-no-terreiro",
+  "ordem": 0,
+  "formato": "escolha",
+  "estilo": "epico",
+  "motor": "2d",
+  "tema": "bumba-meu-boi",
+  "continuacao_de": "107-catirina-quer-a-lingua-do-boi",
+  "titulo": "Parte 2: Francisco só foi ver o boi de longe. Aí o boi caiu no meio do terreiro. Pajé ou doutor? A ou B?",
+  "titulo_youtube": "Bumba meu boi parte 2: o boi caiu no terreiro. Chamar o pajé ou o doutor? A ou B",
+  "titulo_curto": "BUMBA MEU BOI: PARTE 2",
+  "thumb_texto": "O BOI CAIU",
+  "descricao": "Continuação do vídeo da Catirina. Ninguém decidiu nos comentários, então o Francisco foi só olhar o boi de longe. Na tradição do Bumba meu Boi, dançada no Maranhão, o boi cai e é ressuscitado numa grande festa com pajé, doutor e muito tambor. As versões variam. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: chamar o pajé. B: chamar o doutor. Qual a sua escolha?",
+  "tags": [
+    "bumba meu boi",
+    "catirina",
+    "parte 2",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "caipira",
+    "f": [
+      "moca"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ninguém decidiu, então o Francisco foi só olhar o boi de longe. E o boi caiu no meio do terreiro."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Ninguém decidiu, então o Francisco foi só olhar o boi de longe. E o boi caiu no meio do terreiro.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "caiu"
+      ],
+      "presentes": [
+        "prot"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "O boi do patrão caiu! Francisco, o que você fez?"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "O boi do patrão caiu! Francisco, o que você fez?",
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "patrão"
+      ],
+      "presentes": [
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Eu nem encostei nele! Ele deitou sozinho e não levanta mais."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Eu nem encostei nele! Ele deitou sozinho e não levanta mais.",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na tradição, o patrão manda chamar quem cura: o pajé, com as rezas, ou o doutor, com os remédios."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Na tradição, o patrão manda chamar quem cura: o pajé, com as rezas, ou o doutor, com os remédios.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "cura"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Se o boi levantar, eu perdoo o desejo e ainda danço a noite toda!"
+        }
+      ],
+      "emocao": "feliz",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Se o boi levantar, eu perdoo o desejo e ainda danço a noite toda!",
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Se ele não levantar, eu perco o emprego e a casa."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Se ele não levantar, eu perco o emprego e a casa.",
+      "cams": [
+        "eu-frente",
+        "ampla"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A para chamar o pajé, ou B para chamar o doutor. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "roca",
+      "hora": "noite",
+      "fala": "Comenta A para chamar o pajé, ou B para chamar o doutor. A mais votada vira o próximo vídeo.",
+      "cams": [
+        "ampla",
+        "eu-frente"
+      ],
+      "destaques": [
+        "escolha"
+      ]
+    }
+  ]
+}
