@@ -1,40 +1,40 @@
-# Placar do Mata Adentro - 20/12/2026 06:10 UTC
+# Placar do Mata Adentro - 21/12/2026 07:10 UTC
 
-Fonte das views: api-chave. Videos medidos (20h+ no ar): 115. Media geral: 206.0 views/dia (janela de 4 dias).
+Fonte das views: api-chave. Videos medidos (20h+ no ar): 121. Media geral: 206.2 views/dia (janela de 4 dias).
 
 
 ## Estilos de edicao
 
 | nome | videos | views/dia | peso |
 |---|---|---|---|
-| epico | 29 | 256.9 | 1.231 |
-| sepia | 18 | 199.2 | 0.97 |
-| neon | 23 | 196.5 | 0.958 |
-| aquarela | 16 | 190.7 | 0.934 |
-| noir | 29 | 175.2 | 0.86 |
+| noir | 32 | 220.7 | 1.066 |
+| epico | 30 | 215.3 | 1.042 |
+| neon | 24 | 209.5 | 1.015 |
+| sepia | 18 | 198.5 | 0.966 |
+| aquarela | 17 | 166.3 | 0.827 |
 
 ## Formatos
 
 | nome | videos | views/dia | peso |
 |---|---|---|---|
-| escolha | 115 | 206.0 | 1.0 |
+| escolha | 121 | 206.2 | 1.0 |
 
 ## Ultimos videos
 
 | video | estilo | formato | views |
 |---|---|---|---|
-| Toda manhã aparece um boi machucado no curral e pegadas | epico | escolha | 298 |
-| O presente de Natal sumiu de baixo da árvore. No lugar, | neon | escolha | 709 |
-| Três cabras amanheceram com dois furinhos no pescoço. V | noir | escolha | 936 |
-| No meio da noite, alguma coisa puxou o seu cobertor. De | aquarela | escolha | 66 |
-| Uma mariposa preta enorme entrou pela janela. A vó diz  | noir | escolha | 1063 |
-| Na mata, uma voz fina pede mingau. Se não tiver, dizem  | epico | escolha | 1052 |
-| Seu irmão caçula é o sétimo filho e faz 13 anos hoje. E | epico | escolha | 1091 |
-| O arco-íris nasceu bem no meio da roça. Dizem que quem  | aquarela | escolha | 359 |
-| Catirina está grávida e tem um desejo: a língua do boi  | epico | escolha | 1858 |
-| Véspera de Natal. O Saci bateu na porta e quer cear com | neon | escolha | 418 |
-| O acauã cantou no seu telhado ao meio-dia. Dizem que é  | aquarela | escolha | 791 |
-| Ontem você feriu o lobisomem no braço. Hoje o seu padri | noir | escolha | 861 |
-| No pampa, um boi de chifres de ouro e olhos de fogo pas | epico | escolha | 468 |
-| Trovoada forte. A vó manda cobrir todos os espelhos da  | noir | escolha | 182 |
-| Um velho com um saco nas costas para na porteira e cham | sepia | escolha | 919 |
+| Parte 2: você respondeu baixinho e o irmão ficou quieto | sepia | escolha | 523 |
+| Parte 2: você correu pra casa e espiou da janela. O sac | sepia | escolha | 918 |
+| Parte 2: você cantou de olhos fechados e acendeu a luz. | sepia | escolha | 184 |
+| Parte 2: vocês mandaram dizer não pra Catirina. Mas de  | epico | escolha | 201 |
+| Parte 2: Francisco só foi ver o boi de longe. Aí o boi  | epico | escolha | 401 |
+| Parte 2: você prometeu o tabaco e ficou quieta ao mesmo | noir | escolha | 796 |
+| Toda manhã aparece um boi machucado no curral e pegadas | epico | escolha | 718 |
+| O presente de Natal sumiu de baixo da árvore. No lugar, | neon | escolha | 989 |
+| Três cabras amanheceram com dois furinhos no pescoço. V | noir | escolha | 1004 |
+| No meio da noite, alguma coisa puxou o seu cobertor. De | aquarela | escolha | 75 |
+| Uma mariposa preta enorme entrou pela janela. A vó diz  | noir | escolha | 1140 |
+| Na mata, uma voz fina pede mingau. Se não tiver, dizem  | epico | escolha | 1081 |
+| Seu irmão caçula é o sétimo filho e faz 13 anos hoje. E | epico | escolha | 1099 |
+| O arco-íris nasceu bem no meio da roça. Dizem que quem  | aquarela | escolha | 538 |
+| Catirina está grávida e tem um desejo: a língua do boi  | epico | escolha | 1882 |
