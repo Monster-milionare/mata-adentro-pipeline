@@ -1,0 +1,191 @@
+{
+  "id": "130-chupa-cabra-rastro-na-mata",
+  "ordem": 1,
+  "formato": "escolha",
+  "estilo": "noir",
+  "motor": "2d",
+  "tema": "chupa-cabra",
+  "titulo": "O bode da vovó amanheceu com dois furinhos no pescoço. O rastro entra na mata. Seguir ou esperar o dia? A ou B?",
+  "titulo_youtube": "Chupa-cabra: o rastro entra na mata e a vovó pediu pra não seguir. Seguir ou esperar o dia? A ou B",
+  "titulo_curto": "CHUPA-CABRA NA MATA",
+  "thumb_texto": "O RASTRO ENTRA NA MATA",
+  "descricao": "Chupa-cabra: o bode da vovó amanheceu com dois furinhos no pescoço, e o rastro entra na mata. O Chupa-cabra é uma lenda que ficou famosa nos anos 90, quando apareceram animais de criação misteriosamente sem sangue. Muita gente explica com cães e predadores comuns, e as versões variam de lugar pra lugar. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: seguir o rastro até a mata. B: esperar o dia clarear. Ou escreve a sua ideia! Qual a sua escolha?",
+  "tags": [
+    "chupa cabra",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "misterio",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "ribeirinha",
+    "f": [
+      "vovo"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O bode da vovó amanheceu com dois furinhos no pescoço. E o rastro entra na mata."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "manha",
+      "fala": "O bode da vovó amanheceu com dois furinhos no pescoço. E o rastro entra na mata.",
+      "destaques": [
+        "dois furinhos"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Não vai atrás, minha filha. Quem segue esse rastro só volta de manhã."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "manha",
+      "fala": "Não vai atrás, minha filha. Quem segue esse rastro só volta de manhã.",
+      "destaques": [
+        "rastro"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Vovó, e se ele pegar o bode do vizinho? Eu preciso ver o que é!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "Vovó, e se ele pegar o bode do vizinho? Eu preciso ver o que é!",
+      "destaques": [
+        "ver"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "À noite, ela foi mesmo assim. Dizem que o bicho anda curvado, tem espinhos nas costas e olhos vermelhos."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "À noite, ela foi mesmo assim. Dizem que o bicho anda curvado, tem espinhos nas costas e olhos vermelhos.",
+      "destaques": [
+        "olhos vermelhos"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Aquele brilho vermelho entre as árvores! Tá me olhando!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Aquele brilho vermelho entre as árvores! Tá me olhando!",
+      "destaques": [
+        "brilho vermelho"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Muita gente diz que é só um bicho comum. Mas ninguém explicou os dois furinhos."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Muita gente diz que é só um bicho comum. Mas ninguém explicou os dois furinhos.",
+      "destaques": [
+        "furinhos"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A para seguir o rastro, ou B para esperar o dia clarear. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Comenta A para seguir o rastro, ou B para esperar o dia clarear. A mais votada vira o próximo vídeo.",
+      "destaques": [
+        "escolha"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}

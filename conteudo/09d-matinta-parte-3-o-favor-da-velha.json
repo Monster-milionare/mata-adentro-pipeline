@@ -1,0 +1,193 @@
+{
+  "id": "09d-matinta-parte-3-o-favor-da-velha",
+  "ordem": 0,
+  "formato": "escolha",
+  "estilo": "noir",
+  "motor": "2d",
+  "tema": "matinta",
+  "continuacao_de": "09c-matinta-parte-2-quem-prometeu-paga",
+  "titulo": "Parte 3: vocês mandaram servir o café e cumprir a promessa. Aí a velha pediu um favor. A ou B?",
+  "titulo_youtube": "Matinta Perera parte 3: vocês serviram o café, e a velha pediu um favor na beira do rio. A ou B",
+  "titulo_curto": "MATINTA: PARTE 3",
+  "thumb_texto": "O FAVOR DA VELHA",
+  "descricao": "Continuação do vídeo da Matinta Perera. Nos comentários, a ideia foi servir o café e cumprir a promessa. Valeu, Cgoculto, pela ideia! Na lenda, a Matinta Perera vira ave de assobio agudo e, de manhã, aparece como uma velha pedindo tabaco, café ou um favor a quem prometeu. As versões variam por região. Comenta A, B, ou escreve a sua própria ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: responder quando o rio chamar. B: tapar os ouvidos do menino e ir embora. Ou escreve a sua ideia!",
+  "tags": [
+    "matinta perera",
+    "parte 3",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "ribeirinha",
+    "f": [
+      "matinta",
+      "menino"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Vocês mandaram servir o café e cumprir a promessa. A ideia foi do Cgoculto, valeu!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "Vocês mandaram servir o café e cumprir a promessa. A ideia foi do Cgoculto, valeu!",
+      "destaques": [
+        "café"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Gostei de quem cumpre a palavra. Mas café bom a gente toma na beira do rio."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "Gostei de quem cumpre a palavra. Mas café bom a gente toma na beira do rio.",
+      "destaques": [
+        "beira do rio"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Na beira do rio, de manhã cedo? Tá bom. Promessa é promessa."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "Na beira do rio, de manhã cedo? Tá bom. Promessa é promessa.",
+      "destaques": [
+        "promessa"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A velha tomou três xícaras. A cada gole, o assobio dela ia ficando mais baixinho."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "A velha tomou três xícaras. A cada gole, o assobio dela ia ficando mais baixinho.",
+      "destaques": [
+        "assobio"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Pra pagar a promessa, eu quero um favor. Se o rio chamar seu nome, você sabe o que fazer?"
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "Pra pagar a promessa, eu quero um favor. Se o rio chamar seu nome, você sabe o que fazer?",
+      "destaques": [
+        "favor"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f1",
+          "texto": "Mãe, o rio acabou de falar meu nome. Eu ouvi!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "Mãe, o rio acabou de falar meu nome. Eu ouvi!",
+      "destaques": [
+        "meu nome"
+      ],
+      "cams": [
+        "f1",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: responder quando o rio chamar. B: tapar os ouvidos do menino e ir embora. Comenta A, B, ou escreve a sua própria ideia. A mais curtida vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "A: responder quando o rio chamar. B: tapar os ouvidos do menino e ir embora. Comenta A, B, ou escreve a sua própria ideia. A mais curtida vira o próximo vídeo.",
+      "destaques": [
+        "escolha"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}

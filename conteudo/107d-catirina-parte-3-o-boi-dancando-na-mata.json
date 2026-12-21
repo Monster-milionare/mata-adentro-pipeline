@@ -1,0 +1,194 @@
+{
+  "id": "107d-catirina-parte-3-o-boi-dancando-na-mata",
+  "ordem": 0,
+  "formato": "escolha",
+  "estilo": "epico",
+  "motor": "2d",
+  "tema": "bumba-meu-boi",
+  "continuacao_de": "107c-catirina-parte-2-o-boi-sumiu",
+  "titulo": "Parte 3: vocês mandaram procurar o boi na mata. E ele estava dançando sozinho. A ou B?",
+  "titulo_youtube": "Bumba meu boi parte 3: vocês procuraram o boi na mata e ele estava dançando sozinho. A ou B",
+  "titulo_curto": "BUMBA MEU BOI: PARTE 3",
+  "thumb_texto": "O BOI DANÇOU",
+  "descricao": "Continuação do vídeo do Bumba meu Boi. Nos comentários, a escolha foi A: procurar o boi na mata. Valeu, Bernardo, pelo voto! No Bumba meu Boi, festa forte no Maranhão nas noites de São João, o boi morre, ressuscita e volta pra dançar. As versões variam de região para região. Comenta A, B, ou escreve a sua própria ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: cantar a toada e levar o boi de volta. B: deixar o boi dançar e inventar uma desculpa. Ou escreve a sua ideia!",
+  "tags": [
+    "bumba meu boi",
+    "catirina",
+    "parte 3",
+    "maranhao",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "caipira",
+    "f": [
+      "moca"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Vocês escolheram A. Valeu, Bernardo, pelo voto! Francisco e Catirina entraram na mata atrás do boi."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "tarde",
+      "fala": "Vocês escolheram A. Valeu, Bernardo, pelo voto! Francisco e Catirina entraram na mata atrás do boi.",
+      "destaques": [
+        "mata"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Olha as pegadas! Elas entram mata adentro. Segura na minha mão, Catirina."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "tarde",
+      "fala": "Olha as pegadas! Elas entram mata adentro. Segura na minha mão, Catirina.",
+      "destaques": [
+        "pegadas"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Francisco, escuta! Tem tambor lá na frente. E tem gente dançando."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "Francisco, escuta! Tem tambor lá na frente. E tem gente dançando.",
+      "destaques": [
+        "tambor"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "No meio das árvores, o boi do patrão dançava sozinho, todo enfeitado de fitas coloridas."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "No meio das árvores, o boi do patrão dançava sozinho, todo enfeitado de fitas coloridas.",
+      "destaques": [
+        "dançava sozinho"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Ele tá vivo! Mas quem toca o tambor, se não tem ninguém aqui?"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "Ele tá vivo! Mas quem toca o tambor, se não tem ninguém aqui?",
+      "destaques": [
+        "vivo"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "No Bumba meu Boi, o boi sempre volta pra festa. Dizem que ele só obedece a quem canta a toada certa."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "No Bumba meu Boi, o boi sempre volta pra festa. Dizem que ele só obedece a quem canta a toada certa.",
+      "destaques": [
+        "toada"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: cantar a toada e levar o boi de volta. B: deixar o boi dançar e inventar uma desculpa pro patrão. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "A: cantar a toada e levar o boi de volta. B: deixar o boi dançar e inventar uma desculpa pro patrão. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo.",
+      "destaques": [
+        "escolha"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}

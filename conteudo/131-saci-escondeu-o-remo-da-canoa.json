@@ -1,0 +1,191 @@
+{
+  "id": "131-saci-escondeu-o-remo-da-canoa",
+  "ordem": 2,
+  "formato": "escolha",
+  "estilo": "noir",
+  "motor": "2d",
+  "tema": "saci",
+  "titulo": "O Saci escondeu o remo da canoa, e a gargalhada vem do barranco. Rapadura ou rio? A ou B?",
+  "titulo_youtube": "O Saci escondeu o remo da canoa: dar rapadura ou fugir pro meio do rio? A ou B",
+  "titulo_curto": "SACI E O REMO",
+  "thumb_texto": "CADÊ O REMO?",
+  "descricao": "O Saci escondeu o remo da canoa, e a gargalhada vem do barranco. O Saci é um dos personagens mais conhecidos do folclore brasileiro: um moleque de uma perna só, de gorro vermelho, que adora fazer travessuras. Dizem que ele não atravessa água corrente. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: oferecer uma rapadura pro Saci devolver o remo. B: empurrar a canoa com a mão até o meio do rio. Ou escreve a sua ideia!",
+  "tags": [
+    "saci",
+    "saci perere",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "pescador",
+    "f": [
+      "saci"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "De manhã cedo, o remo da canoa sumiu. E uma gargalhada vem lá do barranco."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "De manhã cedo, o remo da canoa sumiu. E uma gargalhada vem lá do barranco.",
+      "destaques": [
+        "remo"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Esse riso eu conheço! Saci, devolve meu remo, que eu preciso pescar!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "Esse riso eu conheço! Saci, devolve meu remo, que eu preciso pescar!",
+      "destaques": [
+        "Saci"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Só devolvo se você me alcançar. Mas só com uma perna, hein?"
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "Só devolvo se você me alcançar. Mas só com uma perna, hein?",
+      "destaques": [
+        "alcançar"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Dizem que o Saci não atravessa água corrente. Por isso ele sempre fica na margem."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "Dizem que o Saci não atravessa água corrente. Por isso ele sempre fica na margem.",
+      "destaques": [
+        "água corrente"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Então se eu empurrar a canoa até o meio do rio, ele não me alcança!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "Então se eu empurrar a canoa até o meio do rio, ele não me alcança!",
+      "destaques": [
+        "meio do rio"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Ah é? E quem vai pescar sem remo, depois? O remo fica comigo!"
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "Ah é? E quem vai pescar sem remo, depois? O remo fica comigo!",
+      "destaques": [
+        "sem remo"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: oferecer uma rapadura pro Saci devolver o remo. B: empurrar a canoa até o meio do rio. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "manha",
+      "fala": "A: oferecer uma rapadura pro Saci devolver o remo. B: empurrar a canoa até o meio do rio. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo.",
+      "destaques": [
+        "escolha"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}
