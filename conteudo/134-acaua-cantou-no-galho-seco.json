@@ -1,0 +1,191 @@
+{
+  "id": "134-acaua-cantou-no-galho-seco",
+  "ordem": 3,
+  "formato": "escolha",
+  "estilo": "sepia",
+  "motor": "2d",
+  "tema": "acaua",
+  "titulo": "Acauã: o pássaro cantou o próprio nome no galho seco e o rio já está mais baixo. Avisar a vila ou pescar mesmo assim? A ou B?",
+  "titulo_youtube": "Acauã cantou no galho seco: o rio já baixou. Avisar a vila ou pescar mesmo assim? A ou B",
+  "titulo_curto": "ACAUÃ CANTOU",
+  "thumb_texto": "O RIO BAIXOU?",
+  "descricao": "No fim da tarde, a acauã pousou no galho seco e cantou o próprio nome. A acauã é um falcão que come cobras e aparece em muitas histórias do sertão: dizem que o canto dela anuncia seca e notícia ruim. É só uma crença popular, e as versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: avisar a vila e guardar água no pote hoje. B: ignorar o aviso e ir pescar no escuro. Ou escreve a sua ideia!",
+  "tags": [
+    "acauã",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "sertão",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "pescador",
+    "f": [
+      "ribeirinha"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "No fim da tarde, um pássaro pousou no galho seco perto do barranco e cantou o próprio nome: acauã, acauã."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "No fim da tarde, um pássaro pousou no galho seco perto do barranco e cantou o próprio nome: acauã, acauã.",
+      "destaques": [
+        "acauã"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Era só o que me faltava! Justo hoje que eu ia pescar o jantar de domingo."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "Era só o que me faltava! Justo hoje que eu ia pescar o jantar de domingo.",
+      "destaques": [
+        "jantar"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Meu pai dizia que acauã cantando perto de casa é aviso. Ou de seca, ou de visita chata."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "Meu pai dizia que acauã cantando perto de casa é aviso. Ou de seca, ou de visita chata.",
+      "destaques": [
+        "aviso"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "No sertão, dizem que o canto da acauã anuncia seca e notícia ruim. Mas o bicho é só um falcão que caça cobras."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "No sertão, dizem que o canto da acauã anuncia seca e notícia ruim. Mas o bicho é só um falcão que caça cobras.",
+      "destaques": [
+        "falcão"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Então é um falcão caçador de cobras que virou carteiro de mau agouro? Que injusto!"
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "Então é um falcão caçador de cobras que virou carteiro de mau agouro? Que injusto!",
+      "destaques": [
+        "injusto"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Injusto ou não, ela cantou três vezes. E o rio já está mais baixo que ontem."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "Injusto ou não, ela cantou três vezes. E o rio já está mais baixo que ontem.",
+      "destaques": [
+        "rio mais baixo"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: avisar a vila e guardar água no pote hoje. B: ignorar o aviso e ir pescar no escuro. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "A: avisar a vila e guardar água no pote hoje. B: ignorar o aviso e ir pescar no escuro. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo.",
+      "destaques": [
+        "escolha"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "133-comadre-fulozinha-assobio-na-trilha",
+  "ordem": 3,
+  "formato": "escolha",
+  "estilo": "noir",
+  "motor": "2d",
+  "tema": "comadre-fulozinha",
+  "titulo": "Comadre Fulozinha: um assobio respondeu ao dele na trilha, e ele não tinha assobiado. Pedir licença ou assobiar de volta? A ou B?",
+  "titulo_youtube": "Comadre Fulozinha: o assobio na trilha não era dele. Pedir licença ou assobiar de volta? A ou B",
+  "titulo_curto": "COMADRE FULOZINHA",
+  "thumb_texto": "QUEM ASSOBIOU?",
+  "descricao": "Na trilha da mata, um assobio fininho respondeu duas vezes, e o catador de lenha nem tinha assobiado. A Comadre Fulozinha é uma figura do folclore do Nordeste: dizem que é uma menina de cabelo comprido que protege os bichos e a mata. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: pedir licença em voz alta e deixar um agrado na raiz da árvore. B: assobiar de volta pra ver quem responde. Ou escreve a sua ideia!",
+  "tags": [
+    "comadre fulozinha",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "nordeste",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "caipira",
+    "f": [
+      "menino"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na trilha da mata, no fim da tarde, um assobio fininho soou duas vezes. E o catador de lenha nem tinha assobiado."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "Na trilha da mata, no fim da tarde, um assobio fininho soou duas vezes. E o catador de lenha nem tinha assobiado.",
+      "destaques": [
+        "assobio"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Quem tá aí? Eu só vim catar lenha, juro!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "Quem tá aí? Eu só vim catar lenha, juro!",
+      "destaques": [
+        "lenha"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Tio, é a Comadre Fulozinha! Ela cuida dos bichos da mata e não gosta de quem quebra galho à toa."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "Tio, é a Comadre Fulozinha! Ela cuida dos bichos da mata e não gosta de quem quebra galho à toa.",
+      "destaques": [
+        "Comadre Fulozinha"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Contam que a Comadre Fulozinha é uma menina de cabelo comprido, protetora dos bichos. Quem desrespeita a mata, dizem, anda em círculos sem achar a saída."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "Contam que a Comadre Fulozinha é uma menina de cabelo comprido, protetora dos bichos. Quem desrespeita a mata, dizem, anda em círculos sem achar a saída.",
+      "destaques": [
+        "protetora"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Eu já passei nessa mesma árvore três vezes! Será que ela tá me rodando?"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "Eu já passei nessa mesma árvore três vezes! Será que ela tá me rodando?",
+      "destaques": [
+        "três vezes"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Tio, o povo diz que ela gosta de pedir licença e de um agradinho. Mas ninguém combinou o preço."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "Tio, o povo diz que ela gosta de pedir licença e de um agradinho. Mas ninguém combinou o preço.",
+      "destaques": [
+        "licença"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: pedir licença em voz alta e deixar um agrado na raiz da árvore. B: assobiar de volta pra ver quem responde. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "A: pedir licença em voz alta e deixar um agrado na raiz da árvore. B: assobiar de volta pra ver quem responde. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo.",
+      "destaques": [
+        "escolha"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}

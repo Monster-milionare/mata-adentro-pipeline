@@ -1,0 +1,191 @@
+{
+  "id": "132-boi-da-cara-preta-cantiga-embaixo-da-casa",
+  "ordem": 3,
+  "formato": "escolha",
+  "estilo": "noir",
+  "motor": "2d",
+  "tema": "boi-da-cara-preta",
+  "titulo": "Boi da Cara Preta: a cantiga começou embaixo da casa da vovó. Cantar junto ou apagar a lamparina? A ou B?",
+  "titulo_youtube": "Boi da Cara Preta: a cantiga veio de baixo da casa da vovó. Cantar junto ou fingir que dorme? A ou B",
+  "titulo_curto": "BOI DA CARA PRETA",
+  "thumb_texto": "QUEM CANTA AÍ?",
+  "descricao": "A cantiga do Boi da Cara Preta começou de noite, e a voz vinha de baixo da casa de palafita da vovó. O Boi da Cara Preta é um dos bichos mais conhecidos do folclore brasileiro: dizem que ele aparece na cantiga pra fazer criança dormir cedo. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: cantar a cantiga até o fim, bem alto. B: apagar a lamparina e fingir que dorme. Ou escreve a sua ideia!",
+  "tags": [
+    "boi da cara preta",
+    "cantiga",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "moca",
+    "f": [
+      "vovo"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na casa de palafita da vovó, de noite, alguém começou a cantar a cantiga do Boi da Cara Preta. Só que a voz vinha de baixo do assoalho."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Na casa de palafita da vovó, de noite, alguém começou a cantar a cantiga do Boi da Cara Preta. Só que a voz vinha de baixo do assoalho.",
+      "destaques": [
+        "cantiga"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Vó, essa cantiga é pra assustar criança! E eu já tenho vinte anos!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Vó, essa cantiga é pra assustar criança! E eu já tenho vinte anos!",
+      "destaques": [
+        "vinte anos"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Pra boi não tem idade, minha filha. Ele só quer saber quem ainda tem medo de careta."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Pra boi não tem idade, minha filha. Ele só quer saber quem ainda tem medo de careta.",
+      "destaques": [
+        "medo de careta"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Dizem que o Boi da Cara Preta nasceu da cantiga pra criança dormir cedo. Mas a voz embaixo da casa, ninguém inventou."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Dizem que o Boi da Cara Preta nasceu da cantiga pra criança dormir cedo. Mas a voz embaixo da casa, ninguém inventou.",
+      "destaques": [
+        "voz embaixo"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Se eu cantar junto, será que ele vai embora? Ou será que ele aprende a letra?"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Se eu cantar junto, será que ele vai embora? Ou será que ele aprende a letra?",
+      "destaques": [
+        "aprende a letra"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Boi bom é boi que dorme, filha. Mas esse aí parece que está acordado de propósito."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Boi bom é boi que dorme, filha. Mas esse aí parece que está acordado de propósito.",
+      "destaques": [
+        "acordado"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: cantar a cantiga até o fim, bem alto. B: apagar a lamparina e fingir que dorme. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "A: cantar a cantiga até o fim, bem alto. B: apagar a lamparina e fingir que dorme. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo.",
+      "destaques": [
+        "escolha"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}
