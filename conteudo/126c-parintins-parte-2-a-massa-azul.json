@@ -1,0 +1,195 @@
+{
+  "id": "126c-parintins-parte-2-a-massa-azul",
+  "ordem": 0,
+  "continuacao_de": "InArHozFIPQ",
+  "formato": "escolha",
+  "estilo": "neon",
+  "motor": "2d",
+  "tema": "parintins",
+  "titulo": "Parintins parte 2: vocês escolheram o Caprichoso, e a moça virou da Massa Azul. Cumprimentar a prima de vermelho ou cantar mais alto? A ou B?",
+  "titulo_youtube": "Parintins parte 2: vocês escolheram o Caprichoso. Cumprimentar a prima de vermelho ou cantar mais alto? A ou B",
+  "titulo_curto": "PARINTINS PARTE 2",
+  "thumb_texto": "MASSA AZUL!",
+  "descricao": "Parte 2 de Parintins: vocês escolheram o Caprichoso, o boi azul com uma estrela na testa, e a moça entrou de vez na Massa Azul, a torcida do Caprichoso. O Festival Folclórico de Parintins acontece no fim de junho, no Amazonas, e a ilha inteira se divide entre o azul e o vermelho. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: ir cumprimentar a prima de vermelho. B: ficar firme no azul e cantar mais alto. Ou escreve a sua ideia!",
+  "tags": [
+    "parintins",
+    "caprichoso",
+    "garantido",
+    "boi bumba",
+    "amazonas",
+    "parte 2",
+    "folclore brasileiro",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "moca",
+    "f": [
+      "ribeirinha"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Vocês escolheram o Caprichoso! Num instante, a moça ganhou uma camisa azul, e a ilha inteira gritou: Massa Azul!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Vocês escolheram o Caprichoso! Num instante, a moça ganhou uma camisa azul, e a ilha inteira gritou: Massa Azul!",
+      "destaques": [
+        "Massa Azul"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Eu só vim ver o festival! Agora tenho uma estrela pintada na testa!"
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Eu só vim ver o festival! Agora tenho uma estrela pintada na testa!",
+      "destaques": [
+        "estrela"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Quem veste azul na arquibancada azul vira da família. Só não pode confundir a cor do sorvete."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Quem veste azul na arquibancada azul vira da família. Só não pode confundir a cor do sorvete.",
+      "destaques": [
+        "da família"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Contam que, quando um boi se apresenta, a torcida do outro lado fica em silêncio, por respeito. Dizem que é parte da graça do festival."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Contam que, quando um boi se apresenta, a torcida do outro lado fica em silêncio, por respeito. Dizem que é parte da graça do festival.",
+      "destaques": [
+        "silêncio"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Silêncio? Com esse tambor batendo no meu peito? Eu mal consigo respirar!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Silêncio? Com esse tambor batendo no meu peito? Eu mal consigo respirar!",
+      "destaques": [
+        "tambor"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Olha aquela moça de vermelho, lá do outro lado. É minha prima. Ela já te viu de azul e fez cara de traída."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Olha aquela moça de vermelho, lá do outro lado. É minha prima. Ela já te viu de azul e fez cara de traída.",
+      "destaques": [
+        "prima de vermelho"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: ir cumprimentar a prima de vermelho. B: ficar firme no azul e cantar mais alto. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "A: ir cumprimentar a prima de vermelho. B: ficar firme no azul e cantar mais alto. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo.",
+      "destaques": [
+        "escolha"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}
