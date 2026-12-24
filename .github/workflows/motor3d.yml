@@ -87,7 +87,7 @@ jobs:
       - run: pip install -q numpy pillow requests opencv-python-headless && python motor3d/montar.py "$NOME" q final.mp4
       - run: |
           git config user.name "mataadentro-bot"; git config user.email "actions@users.noreply.github.com"
-          git checkout --orphan previa3d; git rm -rfq --cached . ; mkdir -p p && mv final.mp4 "p/$NOME.mp4"; git add -f "p/$NOME.mp4"
+          git checkout --orphan previa3d; git rm -rfq --cached . ; mkdir -p p && mv final.mp4 "p/$NOME.mp4" && mv capa.jpg "p/$NOME.jpg" && mv creditos.txt "p/$NOME.txt"; git add -f p
           git commit -qm "previa 3d: $NOME"; git push -f origin previa3d
 
   publicar:
@@ -107,8 +107,8 @@ jobs:
           QUANDO: ${{ github.event.inputs.publicar_em }}
         run: |
           printf '%s' "$YOUTUBE_TOKEN_JSON" > token.json
-          git fetch -q origin previa3d && git show "origin/previa3d:p/$NOME.mp4" > final.mp4
-          set +e; python motor3d/publicar.py "$NOME" final.mp4 "$QUANDO"; COD=$?; rm -f token.json
+          git fetch -q origin previa3d && git show "origin/previa3d:p/$NOME.mp4" > final.mp4 && git show "origin/previa3d:p/$NOME.jpg" > capa.jpg && git show "origin/previa3d:p/$NOME.txt" > creditos.txt
+          set +e; python motor3d/publicar.py "$NOME" final.mp4 capa.jpg "$QUANDO"; COD=$?; rm -f token.json
           git config user.name "mataadentro-bot"; git config user.email "actions@users.noreply.github.com"
           git add -f state/publicados.json state/videos.json; git diff --cached --quiet || git commit -m "motor3d: publicado $NOME"
           for i in 1 2 3 4 5; do git push && break; git pull --rebase --autostash origin main; sleep 4; done
