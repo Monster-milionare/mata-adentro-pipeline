@@ -1,0 +1,186 @@
+{
+    "ordem": 6,
+    "formato": "escolha",
+    "estilo": "noir",
+    "motor": "2d",
+    "perfil": "generico",
+    "id": "151-bumba-meu-boi-o-boi-dancou-sozinho-no-rio",
+    "tema": "bumba-meu-boi",
+    "titulo": "Bumba meu Boi: na festa à beira do rio, o boi dançou sem ninguém dentro. Cantar junto ou sair de mansinho? A ou B?",
+    "titulo_youtube": "Bumba meu Boi dançando sozinho na festa do rio. Puxar o canto ou sair de mansinho? A ou B",
+    "titulo_curto": "BUMBA MEU BOI",
+    "thumb_texto": "SEM NINGUÉM DENTRO",
+    "descricao": "Na festa à beira do rio, o Bumba meu Boi começou a dançar sozinho, sem ninguém embaixo da fantasia. O Bumba meu Boi é uma das festas mais famosas do Brasil e conta a história de um boi que morre e ressuscita. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais votada vira o próximo vídeo.",
+    "comentario_fixado": "A: puxar o canto e dançar com o boi. B: apagar a fogueira e sair de mansinho. Ou escreve a sua ideia!",
+    "tags": [
+        "bumba meu boi",
+        "folclore brasileiro",
+        "lendas brasileiras",
+        "voce decide"
+    ],
+    "elenco": {
+        "prot": "exploradora",
+        "f": [
+            "guia"
+        ]
+    },
+    "cenas": [
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Na beira do rio, em plena noite de festa, o Bumba meu Boi começou a dançar sozinho. Sem ninguém dentro da fantasia."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "Na beira do rio, em plena noite de festa, o Bumba meu Boi começou a dançar sozinho. Sem ninguém dentro da fantasia.",
+            "destaques": [
+                "boi"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Isso é truque, né? Sempre tem alguém embaixo do boi!"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "Isso é truque, né? Sempre tem alguém embaixo do boi!",
+            "destaques": [
+                "truque"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla",
+                "f0"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Tinha. Mas faz uma hora que o Miguel foi buscar lenha e não voltou."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "Tinha. Mas faz uma hora que o Miguel foi buscar lenha e não voltou.",
+            "destaques": [
+                "lenha"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Então quem está dançando aí dentro?"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "Então quem está dançando aí dentro?",
+            "destaques": [
+                "dentro"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Dizem que o boi só descansa quando o povo puxa o refrão. Ele bate o pé até alguém cantar."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "Dizem que o boi só descansa quando o povo puxa o refrão. Ele bate o pé até alguém cantar.",
+            "destaques": [
+                "refrão"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "No folclore, o Bumba meu Boi conta a história de um boi que morre e ressuscita na festa. As versões variam de região para região. Hoje, o boi olhou direto para você."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "No folclore, o Bumba meu Boi conta a história de um boi que morre e ressuscita na festa. As versões variam de região para região. Hoje, o boi olhou direto para você.",
+            "destaques": [
+                "festa"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Comenta A para puxar o canto e dançar com o boi, ou B para apagar a fogueira e sair de mansinho. A mais votada vira o próximo vídeo."
+                }
+            ],
+            "emocao": "neutro",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "Comenta A para puxar o canto e dançar com o boi, ou B para apagar a fogueira e sair de mansinho. A mais votada vira o próximo vídeo.",
+            "destaques": [
+                "escolha"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        }
+    ]
+}

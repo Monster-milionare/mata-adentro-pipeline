@@ -1,0 +1,186 @@
+{
+    "ordem": 5,
+    "formato": "escolha",
+    "estilo": "noir",
+    "motor": "2d",
+    "perfil": "generico",
+    "id": "150-homem-do-saco-o-saco-que-respira-na-trilha",
+    "tema": "homem-do-saco",
+    "titulo": "Homem do Saco: voltando pela mata, o saco começou a respirar atrás de você. Abrir ou correr? A ou B?",
+    "titulo_youtube": "Homem do Saco: o saco respirando na trilha da mata. Abrir ou correr pro portão? A ou B",
+    "titulo_curto": "HOMEM DO SACO",
+    "thumb_texto": "O SACO RESPIRA",
+    "descricao": "No fim da tarde, na trilha da mata, o saco do Homem do Saco começou a respirar e a chamar pelo nome. O Homem do Saco é uma figura do folclore brasileiro, usada pra ensinar criança a não andar sozinha. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais votada vira o próximo vídeo.",
+    "comentario_fixado": "A: abrir o saco e olhar dentro. B: voltar correndo e trancar o portão. Ou escreve a sua ideia!",
+    "tags": [
+        "homem do saco",
+        "folclore brasileiro",
+        "lendas brasileiras",
+        "voce decide"
+    ],
+    "elenco": {
+        "prot": "moca",
+        "f": [
+            "vovo"
+        ]
+    },
+    "cenas": [
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Voltando pelo atalho da mata, no fim da tarde, você ouve um saco sendo arrastado atrás de você. E o saco respira."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "entardecer",
+            "fala": "Voltando pelo atalho da mata, no fim da tarde, você ouve um saco sendo arrastado atrás de você. E o saco respira.",
+            "destaques": [
+                "saco"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Vó, tem um saco arrastando na trilha! E ele está resmungando!"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "entardecer",
+            "fala": "Vó, tem um saco arrastando na trilha! E ele está resmungando!",
+            "destaques": [
+                "resmungando"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla",
+                "f0"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Calma, minha neta. O Homem do Saco só leva quem anda sozinho depois que escurece."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "entardecer",
+            "fala": "Calma, minha neta. O Homem do Saco só leva quem anda sozinho depois que escurece.",
+            "destaques": [
+                "sozinho"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Mas eu estou com a senhora! Por que ele está me chamando pelo nome?"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "entardecer",
+            "fala": "Mas eu estou com a senhora! Por que ele está me chamando pelo nome?",
+            "destaques": [
+                "nome"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Porque o saco é velho e conhece a vila inteira. Dizem que ele guarda a voz de todo mundo que já passou por aqui."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "entardecer",
+            "fala": "Porque o saco é velho e conhece a vila inteira. Dizem que ele guarda a voz de todo mundo que já passou por aqui.",
+            "destaques": [
+                "voz"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Segundo a lenda, o Homem do Saco é um velho que assusta criança que foge de casa. As versões variam de região para região. Mas o saco parou bem na frente de vocês."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "entardecer",
+            "fala": "Segundo a lenda, o Homem do Saco é um velho que assusta criança que foge de casa. As versões variam de região para região. Mas o saco parou bem na frente de vocês.",
+            "destaques": [
+                "lenda"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Comenta A para abrir o saco e olhar dentro, ou B para voltar correndo e trancar o portão. A mais votada vira o próximo vídeo."
+                }
+            ],
+            "emocao": "neutro",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "entardecer",
+            "fala": "Comenta A para abrir o saco e olhar dentro, ou B para voltar correndo e trancar o portão. A mais votada vira o próximo vídeo.",
+            "destaques": [
+                "escolha"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        }
+    ]
+}
