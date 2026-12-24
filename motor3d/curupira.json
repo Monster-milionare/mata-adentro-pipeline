@@ -4,7 +4,7 @@
  "tema": "curupira",
  "titulo": "Você nasceu como o Curupira",
  "titulo_youtube": "Você nasceu como o CURUPIRA 🔥 e alguém descobriu o seu truque",
- "voz": "pt-BR-MacerioMultilingualNeural", "tom": "-4Hz", "ritmo": "+14%",
+ "voz": "pt-BR-AntonioNeural", "tom": "-5Hz", "ritmo": "+15%",
  "falas": [
   {"id": "nasceu", "texto": "Você nasceu como o Curupira."},
   {"id": "pes", "texto": "Seu cabelo é fogo. E os seus pés são virados pra trás."},
