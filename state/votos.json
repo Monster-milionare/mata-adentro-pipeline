@@ -1,10 +1,15 @@
 {
- "atualizado": "2026-12-23T23:55-03:00",
+ "atualizado": "2026-12-24T16:14-03:00",
  "videos": {
   "tkM74BYaAds": {
    "titulo": "Parintins parte 2: vocês escolheram o Caprichoso. Cumprimentar a prima de vermelho ou cantar mais al",
    "placar": {},
    "ideias": [
+    {
+     "texto": "Eu vou continuar torcendo o Caprichoso 👍👍👍👍",
+     "peso": 1,
+     "autor": "Ítalosakamoto"
+    },
     {
      "texto": "E não consegue respirar tem pneumonia",
      "peso": 1,
@@ -21,12 +26,12 @@
      "autor": "Inácio Sérgio"
     }
    ],
-   "comentarios": 3,
+   "comentarios": 4,
    "mais_engajado": {
-    "nome": "Inácio Sérgio",
+    "nome": "Ítalosakamoto",
     "peso": 1
    },
-   "vencedor": "E não consegue respirar tem pneumonia"
+   "vencedor": "Eu vou continuar torcendo o Caprichoso 👍👍👍👍"
   },
   "F1acmHOIDRs": {
    "titulo": "Matinta Perera parte 2: de manhã ela bateu na porta pra cobrar a promessa. A ou B #shorts",
@@ -68,6 +73,19 @@
     "peso": 1
    },
    "vencedor": "B"
+  },
+  "eVH2mZ5I9VI": {
+   "titulo": "Comadre Fulozinha: o assobio na trilha não era dele. Pedir licença ou assobiar de volta? A ou B",
+   "placar": {
+    "A": 1
+   },
+   "ideias": [],
+   "comentarios": 1,
+   "mais_engajado": {
+    "nome": "Raul Rocha",
+    "peso": 1
+   },
+   "vencedor": "A"
   },
   "Ic1Tz46F-r4": {
    "titulo": "Bumba meu boi parte 2: Francisco disse não, mas o boi sumiu e todo mundo acha que foi ele. A ou B",
