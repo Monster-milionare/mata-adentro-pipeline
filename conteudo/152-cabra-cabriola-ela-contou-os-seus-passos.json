@@ -1,0 +1,186 @@
+{
+    "formato": "escolha",
+    "estilo": "noir",
+    "motor": "2d",
+    "perfil": "generico",
+    "ordem": 7,
+    "id": "152-cabra-cabriola-ela-contou-os-seus-passos",
+    "tema": "cabra-cabriola",
+    "titulo": "Cabra Cabriola: na beira do rio, ela começou a contar os seus passos. Contar junto ou fugir de canoa? A ou B?",
+    "titulo_youtube": "Cabra Cabriola contando os seus passos no rio. Contar junto ou remar pra casa? A ou B",
+    "titulo_curto": "CABRA CABRIOLA",
+    "thumb_texto": "ELA CONTA OS PASSOS",
+    "descricao": "Na beira do rio, no fim da tarde, a Cabra Cabriola apareceu e começou a contar os passos de quem demora. A Cabra Cabriola é uma figura do folclore brasileiro, usada pra assustar criança desobediente. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais votada vira o próximo vídeo.",
+    "comentario_fixado": "A: contar os passos junto com ela, até ela sumir. B: entrar na canoa e remar pra casa. Ou escreve a sua ideia!",
+    "tags": [
+        "cabra cabriola",
+        "folclore brasileiro",
+        "lendas brasileiras",
+        "voce decide"
+    ],
+    "elenco": {
+        "prot": "exploradora",
+        "f": [
+            "vovo"
+        ]
+    },
+    "cenas": [
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "No fim da tarde, na beira do rio, algo bate no barranco. É um balido, grosso demais para ser de cabra."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "entardecer",
+            "fala": "No fim da tarde, na beira do rio, algo bate no barranco. É um balido, grosso demais para ser de cabra.",
+            "destaques": [
+                "balido"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Vó, essa cabra tem chifre demais! E está olhando para mim!"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "entardecer",
+            "fala": "Vó, essa cabra tem chifre demais! E está olhando para mim!",
+            "destaques": [
+                "chifre"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla",
+                "f0"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "É a Cabra Cabriola. Ela só aparece pra quem volta tarde pra casa."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "entardecer",
+            "fala": "É a Cabra Cabriola. Ela só aparece pra quem volta tarde pra casa.",
+            "destaques": [
+                "tarde"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Mas o sol nem desceu! Ainda é de tarde!"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "entardecer",
+            "fala": "Mas o sol nem desceu! Ainda é de tarde!",
+            "destaques": [
+                "sol"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Pra ela, minha filha, tarde é qualquer hora depois do almoço. Dizem que ela conta os passos de quem demora."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "entardecer",
+            "fala": "Pra ela, minha filha, tarde é qualquer hora depois do almoço. Dizem que ela conta os passos de quem demora.",
+            "destaques": [
+                "passos"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Segundo a lenda, a Cabra Cabriola assusta criança desobediente. As versões variam de região para região. Hoje, ela contou os seus passos: vinte e sete."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "entardecer",
+            "fala": "Segundo a lenda, a Cabra Cabriola assusta criança desobediente. As versões variam de região para região. Hoje, ela contou os seus passos: vinte e sete.",
+            "destaques": [
+                "lenda"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Comenta A para contar os passos junto com ela até ela sumir, ou B para entrar na canoa e remar pra casa. A mais votada vira o próximo vídeo."
+                }
+            ],
+            "emocao": "neutro",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "entardecer",
+            "fala": "Comenta A para contar os passos junto com ela até ela sumir, ou B para entrar na canoa e remar pra casa. A mais votada vira o próximo vídeo.",
+            "destaques": [
+                "escolha"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        }
+    ]
+}

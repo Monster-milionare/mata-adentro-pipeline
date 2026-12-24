@@ -1,0 +1,187 @@
+{
+    "formato": "escolha",
+    "estilo": "noir",
+    "motor": "2d",
+    "perfil": "generico",
+    "ordem": 8,
+    "id": "153-pirarucu-a-sombra-embaixo-da-canoa",
+    "tema": "pirarucu",
+    "titulo": "Pirarucu: de manhã cedo, uma sombra gigante rodeou a canoa. Pedir licença ao rio ou jogar a rede? A ou B?",
+    "titulo_youtube": "Pirarucu-rei: a sombra do tamanho de uma porta embaixo da canoa. Pedir licença ou pescar? A ou B",
+    "titulo_curto": "PIRARUCU-REI",
+    "thumb_texto": "SOMBRA NO RIO",
+    "descricao": "De manhã cedo, no rio, uma sombra enorme deu a volta na canoa. O pirarucu é um dos maiores peixes de água doce do mundo, e a lenda diz que o mais velho guarda o rio. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais votada vira o próximo vídeo.",
+    "comentario_fixado": "A: soltar a rede e pedir licença ao rio. B: jogar a rede mais longe e arriscar. Ou escreve a sua ideia!",
+    "tags": [
+        "pirarucu",
+        "folclore brasileiro",
+        "lendas brasileiras",
+        "amazonia",
+        "voce decide"
+    ],
+    "elenco": {
+        "prot": "moca",
+        "f": [
+            "guia"
+        ]
+    },
+    "cenas": [
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "De manhã cedo, no rio, a canoa parou do nada. Embaixo dela, uma sombra do tamanho de uma porta."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "manha",
+            "fala": "De manhã cedo, no rio, a canoa parou do nada. Embaixo dela, uma sombra do tamanho de uma porta.",
+            "destaques": [
+                "sombra"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "O que é isso? A canoa está sendo empurrada!"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "manha",
+            "fala": "O que é isso? A canoa está sendo empurrada!",
+            "destaques": [
+                "empurrada"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla",
+                "f0"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "É o pirarucu-rei, o mais velho do rio. Dizem que ele sobe pra ver quem pesca demais."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "manha",
+            "fala": "É o pirarucu-rei, o mais velho do rio. Dizem que ele sobe pra ver quem pesca demais.",
+            "destaques": [
+                "pirarucu"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Mas eu só vim pegar o café da manhã!"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "manha",
+            "fala": "Mas eu só vim pegar o café da manhã!",
+            "destaques": [
+                "café"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Então ele já sabe o que vai ter no seu prato. Ele sabe sempre."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "manha",
+            "fala": "Então ele já sabe o que vai ter no seu prato. Ele sabe sempre.",
+            "destaques": [
+                "prato"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "O pirarucu é um dos maiores peixes de água doce do mundo, e a lenda diz que o mais velho guarda o rio. As versões variam de região para região. A sombra deu uma volta completa na canoa."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "manha",
+            "fala": "O pirarucu é um dos maiores peixes de água doce do mundo, e a lenda diz que o mais velho guarda o rio. As versões variam de região para região. A sombra deu uma volta completa na canoa.",
+            "destaques": [
+                "lenda"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Comenta A para soltar a rede e pedir licença ao rio, ou B para jogar a rede mais longe e arriscar. A mais votada vira o próximo vídeo."
+                }
+            ],
+            "emocao": "neutro",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "manha",
+            "fala": "Comenta A para soltar a rede e pedir licença ao rio, ou B para jogar a rede mais longe e arriscar. A mais votada vira o próximo vídeo.",
+            "destaques": [
+                "escolha"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        }
+    ]
+}

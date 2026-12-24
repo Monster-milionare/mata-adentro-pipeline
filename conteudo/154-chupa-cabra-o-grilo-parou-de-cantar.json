@@ -1,0 +1,186 @@
+{
+    "formato": "escolha",
+    "estilo": "noir",
+    "motor": "2d",
+    "perfil": "generico",
+    "ordem": 9,
+    "id": "154-chupa-cabra-o-grilo-parou-de-cantar",
+    "tema": "chupa-cabra",
+    "titulo": "Chupa-Cabra: na trilha, até o grilo parou de cantar. Seguir as pegadas ou ficar na barraca? A ou B?",
+    "titulo_youtube": "Chupa-Cabra: as pegadas na lama pararam na sua barraca. Seguir ou ficar quieto? A ou B",
+    "titulo_curto": "CHUPA-CABRA",
+    "thumb_texto": "ATÉ O GRILO CALOU",
+    "descricao": "À noite, na trilha da mata, a lanterna apagou e os bichos ficaram quietos. O Chupa-Cabra é uma lenda moderna, que surgiu nos anos noventa e se espalhou pela América Latina. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais votada vira o próximo vídeo.",
+    "comentario_fixado": "A: seguir as pegadas com a lanterna. B: apagar tudo e ficar quieto na barraca. Ou escreve a sua ideia!",
+    "tags": [
+        "chupa cabra",
+        "folclore brasileiro",
+        "lendas brasileiras",
+        "voce decide"
+    ],
+    "elenco": {
+        "prot": "exploradora",
+        "f": [
+            "guia"
+        ]
+    },
+    "cenas": [
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Na trilha da mata, à noite, a lanterna do grupo apagou. E os bichos ficaram quietos demais."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Na trilha da mata, à noite, a lanterna do grupo apagou. E os bichos ficaram quietos demais.",
+            "destaques": [
+                "quietos"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Guia, por que está tudo tão quieto?"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Guia, por que está tudo tão quieto?",
+            "destaques": [
+                "quieto"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla",
+                "f0"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Porque o Chupa-Cabra anda por aqui. Quando ele chega, até o grilo para de cantar."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Porque o Chupa-Cabra anda por aqui. Quando ele chega, até o grilo para de cantar.",
+            "destaques": [
+                "grilo"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Isso é lenda de cidade grande, não é?"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Isso é lenda de cidade grande, não é?",
+            "destaques": [
+                "lenda"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Começou nos anos noventa. Mas olha as pegadas na lama, bem na frente da sua bota."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Começou nos anos noventa. Mas olha as pegadas na lama, bem na frente da sua bota.",
+            "destaques": [
+                "pegadas"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "O Chupa-Cabra é uma lenda moderna, que surgiu nos anos noventa e se espalhou pela América Latina. As versões variam de região para região. Hoje, as pegadas pararam bem na frente da sua barraca."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "O Chupa-Cabra é uma lenda moderna, que surgiu nos anos noventa e se espalhou pela América Latina. As versões variam de região para região. Hoje, as pegadas pararam bem na frente da sua barraca.",
+            "destaques": [
+                "barraca"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Comenta A para seguir as pegadas com a lanterna, ou B para apagar tudo e ficar quieto na barraca. A mais votada vira o próximo vídeo."
+                }
+            ],
+            "emocao": "neutro",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Comenta A para seguir as pegadas com a lanterna, ou B para apagar tudo e ficar quieto na barraca. A mais votada vira o próximo vídeo.",
+            "destaques": [
+                "escolha"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        }
+    ]
+}

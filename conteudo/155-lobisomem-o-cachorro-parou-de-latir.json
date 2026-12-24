@@ -1,0 +1,186 @@
+{
+    "formato": "escolha",
+    "estilo": "noir",
+    "motor": "2d",
+    "perfil": "generico",
+    "ordem": 10,
+    "id": "155-lobisomem-o-cachorro-parou-de-latir",
+    "tema": "lobisomem",
+    "titulo": "Lobisomem: o cachorro da vovó parou de latir e encarou a mata. Chamar o Tonho ou trancar a porta? A ou B?",
+    "titulo_youtube": "Lobisomem: o cachorro da vovó parou de latir na lua cheia. Chamar o Tonho ou trancar a porta? A ou B",
+    "titulo_curto": "LOBISOMEM",
+    "thumb_texto": "O CACHORRO CALOU",
+    "descricao": "Na noite de lua cheia, o cachorro da vovó parou de latir e ficou encarando a mata. No folclore, o lobisomem é o sétimo filho de uma família e vira bicho nas noites de lua cheia. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais votada vira o próximo vídeo.",
+    "comentario_fixado": "A: acender a lamparina e chamar o Tonho. B: trancar a porta e esperar o dia. Ou escreve a sua ideia!",
+    "tags": [
+        "lobisomem",
+        "folclore brasileiro",
+        "lendas brasileiras",
+        "voce decide"
+    ],
+    "elenco": {
+        "prot": "moca",
+        "f": [
+            "vovo"
+        ]
+    },
+    "cenas": [
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Na noite de lua cheia, o cachorro da vovó parou de latir e ficou olhando para a mata, de rabo baixo."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Na noite de lua cheia, o cachorro da vovó parou de latir e ficou olhando para a mata, de rabo baixo.",
+            "destaques": [
+                "cachorro"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Vó, ele está com medo. Medo de quê?"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Vó, ele está com medo. Medo de quê?",
+            "destaques": [
+                "medo"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla",
+                "f0"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Do filho mais novo do compadre Tonho. Dizem que ele é o sétimo."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Do filho mais novo do compadre Tonho. Dizem que ele é o sétimo.",
+            "destaques": [
+                "sétimo"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Mas o Tonho está aqui na varanda, tomando café!"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Mas o Tonho está aqui na varanda, tomando café!",
+            "destaques": [
+                "varanda"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Então é o outro filho dele. O oitavo, que ninguém contou."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Então é o outro filho dele. O oitavo, que ninguém contou.",
+            "destaques": [
+                "oitavo"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "No folclore, o lobisomem é o sétimo filho de uma família e vira bicho nas noites de lua cheia. As versões variam de região para região. Hoje, o uivo veio do quintal."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "No folclore, o lobisomem é o sétimo filho de uma família e vira bicho nas noites de lua cheia. As versões variam de região para região. Hoje, o uivo veio do quintal.",
+            "destaques": [
+                "uivo"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Comenta A para acender a lamparina e chamar o Tonho, ou B para trancar a porta e esperar o dia. A mais votada vira o próximo vídeo."
+                }
+            ],
+            "emocao": "neutro",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Comenta A para acender a lamparina e chamar o Tonho, ou B para trancar a porta e esperar o dia. A mais votada vira o próximo vídeo.",
+            "destaques": [
+                "escolha"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        }
+    ]
+}
