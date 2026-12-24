@@ -4,19 +4,174 @@
  "tema": "curupira",
  "titulo": "Você nasceu como o Curupira",
  "titulo_youtube": "Você nasceu como o CURUPIRA 🔥 e alguém descobriu o seu truque",
- "voz": "pt-BR-AntonioNeural", "tom": "-5Hz", "ritmo": "+15%",
+ "voz": "pt-BR-AntonioNeural",
+ "tom": "-5Hz",
+ "ritmo": "+15%",
  "falas": [
-  {"id": "nasceu", "texto": "Você nasceu como o Curupira."},
-  {"id": "pes", "texto": "Seu cabelo é fogo. E os seus pés são virados pra trás."},
-  {"id": "defeito", "texto": "Parece defeito. Até o primeiro caçador entrar na sua mata."},
-  {"id": "pegadas", "texto": "Ele acha as suas pegadas e vai atrás. Só que pro lado errado."},
-  {"id": "assobio", "texto": "Você assobia de um lado. Depois, do outro. E pronto: ele está perdido."},
-  {"id": "regra", "texto": "Contam que quem respeita a mata, você deixa passar. Quem maltrata, nunca mais acha o caminho de casa."},
-  {"id": "menino", "texto": "Só que hoje entrou um menino. E ele está andando de costas, em cima das suas pegadas."},
-  {"id": "truque", "texto": "Ele descobriu o seu truque."},
-  {"id": "voto", "texto": "E agora? Você some, ou aparece pra ele?"}
+  {
+   "id": "nasceu",
+   "texto": "Você nasceu como o Curupira."
+  },
+  {
+   "id": "pes",
+   "texto": "Seu cabelo é fogo. E os seus pés são virados pra trás."
+  },
+  {
+   "id": "defeito",
+   "texto": "Parece defeito. Até o primeiro caçador entrar na sua mata."
+  },
+  {
+   "id": "pegadas",
+   "texto": "Ele acha as suas pegadas e vai atrás. Só que pro lado errado."
+  },
+  {
+   "id": "assobio",
+   "texto": "Você assobia de um lado. Depois, do outro. E pronto: ele está perdido."
+  },
+  {
+   "id": "regra",
+   "texto": "Contam que quem respeita a mata, você deixa passar. Quem maltrata, nunca mais acha o caminho de casa."
+  },
+  {
+   "id": "menino",
+   "texto": "Só que hoje entrou um menino. E ele está andando de costas, em cima das suas pegadas."
+  },
+  {
+   "id": "truque",
+   "texto": "Ele descobriu o seu truque."
+  },
+  {
+   "id": "voto",
+   "texto": "E agora? Você some, ou aparece pra ele?"
+  }
  ],
  "descricao": "E se você nascesse como o Curupira? Cabelo de fogo, pés virados pra trás e uma mata inteira pra proteger. Até o dia em que alguém descobre o seu truque.",
  "comentario_fixado": "Você SOME ou APARECE pra ele? Conta aqui. E qual criatura você quer ser no próximo?",
- "tags": ["curupira", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda do curupira"]
+ "tags": [
+  "curupira",
+  "folclore brasileiro",
+  "lendas brasileiras",
+  "animação 3d",
+  "voce nasceu como",
+  "lenda do curupira"
+ ],
+ "musica": "misterio",
+ "semente_musica": 11,
+ "pergunta": [
+  "VOCÊ...",
+  "SOME OU APARECE?"
+ ],
+ "capa": 34,
+ "capa_texto": [
+  [
+   "VOCÊ NASCEU COMO O",
+   [
+    255,
+    255,
+    255
+   ],
+   92
+  ],
+  [
+   "CURUPIRA",
+   [
+    255,
+    206,
+    40
+   ],
+   190
+  ]
+ ],
+ "sons": [
+  {
+   "som": "fogo",
+   "plano": "nasceu",
+   "mais": 0.1,
+   "vol": 0.22
+  },
+  {
+   "som": "fogo",
+   "plano": "cabelo",
+   "vol": 0.16
+  },
+  {
+   "som": "passos",
+   "plano": "pes",
+   "mais": 0.1,
+   "vol": 0.25
+  },
+  {
+   "som": "passos",
+   "plano": "entra",
+   "vol": 0.4
+  },
+  {
+   "som": "impacto",
+   "plano": "entra",
+   "mais": 0.05,
+   "vol": 0.3
+  },
+  {
+   "som": "passos",
+   "plano": "errado",
+   "vol": 0.28,
+   "pan": 0.75
+  },
+  {
+   "som": "assobio",
+   "plano": "galho",
+   "mais": 0.75,
+   "vol": 0.42,
+   "pan": 0.15
+  },
+  {
+   "som": "assobio",
+   "plano": "perdido",
+   "mais": 0.95,
+   "vol": 0.42,
+   "pan": 0.88
+  },
+  {
+   "som": "vento",
+   "plano": "perdido",
+   "mais": 1.2,
+   "vol": 0.3
+  },
+  {
+   "som": "vento",
+   "plano": "maltrata",
+   "mais": 0.4,
+   "vol": 0.35
+  },
+  {
+   "som": "impacto",
+   "plano": "maltrata",
+   "mais": 1.5,
+   "vol": 0.25
+  },
+  {
+   "som": "passos",
+   "plano": "menino",
+   "vol": 0.22
+  },
+  {
+   "som": "passos",
+   "plano": "costas",
+   "mais": 0.2,
+   "vol": 0.3
+  },
+  {
+   "som": "susto",
+   "plano": "truque",
+   "mais": 0.15,
+   "vol": 0.22
+  },
+  {
+   "som": "assobio",
+   "plano": "voto",
+   "mais": 3.55,
+   "vol": 0.3,
+   "pan": 0.3
+  }
+ ]
 }
