@@ -1,0 +1,191 @@
+{
+  "id": "139-curupira-pegadas-ao-contrario",
+  "ordem": 3,
+  "formato": "escolha",
+  "estilo": "sepia",
+  "motor": "2d",
+  "tema": "curupira",
+  "titulo": "Curupira: as pegadas na trilha apontam pra trás e vocês passaram três vezes pela mesma árvore. Oferecer fumo ou seguir as pegadas? A ou B?",
+  "titulo_youtube": "Pegadas ao contrário na trilha e vocês passaram 3 vezes pela mesma árvore. Agradar o Curupira ou seguir? A ou B",
+  "titulo_curto": "PEGADAS AO CONTRÁRIO",
+  "thumb_texto": "PRA ONDE ELE FOI?",
+  "descricao": "Na trilha, as pegadas apontavam para trás, e vocês passaram três vezes pela mesma árvore torta. Contam que o Curupira, guardião da floresta, tem os pés virados para trás para confundir caçadores e quem maltrata a mata. É só uma lenda, uma das mais antigas do Brasil, citada já no século 16. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: deixar um agrado no tronco e pedir licença pra passar. B: seguir as pegadas pra ver onde elas dão. Ou escreve a sua ideia!",
+  "tags": [
+    "curupira",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "floresta",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "guia",
+    "f": [
+      "exploradora"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na trilha, as pegadas na lama apontavam pra trás. E vocês já passaram três vezes pela mesma árvore torta."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "dia",
+      "fala": "Na trilha, as pegadas na lama apontavam pra trás. E vocês já passaram três vezes pela mesma árvore torta.",
+      "destaques": [
+        "pra trás"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Eu ando nessa mata há vinte anos. Nunca me perdi. Nunca!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "dia",
+      "fala": "Eu ando nessa mata há vinte anos. Nunca me perdi. Nunca!",
+      "destaques": [
+        "vinte anos"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Então por que essa árvore tem o meu lenço amarrado nela? Eu amarrei faz uma hora."
+        }
+      ],
+      "emocao": "tenso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "dia",
+      "fala": "Então por que essa árvore tem o meu lenço amarrado nela? Eu amarrei faz uma hora.",
+      "destaques": [
+        "lenço"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Contam que o Curupira tem os pés virados pra trás pra confundir quem entra na mata sem respeito. É uma lenda citada já no século 16."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "dia",
+      "fala": "Contam que o Curupira tem os pés virados pra trás pra confundir quem entra na mata sem respeito. É uma lenda citada já no século 16.",
+      "destaques": [
+        "Curupira"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Respeito eu tenho. O problema foi o seu lixo de bolacha ontem."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "dia",
+      "fala": "Respeito eu tenho. O problema foi o seu lixo de bolacha ontem.",
+      "destaques": [
+        "bolacha"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Tá, tá! Eu catei tudo! Fala pra ele que eu catei tudo!"
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "dia",
+      "fala": "Tá, tá! Eu catei tudo! Fala pra ele que eu catei tudo!",
+      "destaques": [
+        "catei"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: deixar um agrado no tronco e pedir licença pra passar. B: seguir as pegadas pra ver onde dão. Comenta A ou B!"
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "dia",
+      "fala": "A: deixar um agrado no tronco e pedir licença pra passar. B: seguir as pegadas pra ver onde dão. Comenta A ou B!",
+      "destaques": [
+        "A ou B"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}

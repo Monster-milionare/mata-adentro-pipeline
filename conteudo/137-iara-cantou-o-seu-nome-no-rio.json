@@ -1,0 +1,191 @@
+{
+  "id": "137-iara-cantou-o-seu-nome-no-rio",
+  "ordem": 3,
+  "formato": "escolha",
+  "estilo": "sepia",
+  "motor": "2d",
+  "tema": "iara",
+  "titulo": "Iara: no fim da tarde, uma voz cantou o seu nome lá do meio do rio. Tampar os ouvidos e voltar ou chegar mais perto? A ou B?",
+  "titulo_youtube": "Uma voz cantou o seu nome do meio do rio no fim da tarde. Tampar os ouvidos ou chegar perto? A ou B",
+  "titulo_curto": "A VOZ DO RIO",
+  "thumb_texto": "ELA SABE SEU NOME",
+  "descricao": "No fim da tarde, uma voz bonita cantou o seu nome lá do meio do rio. Na Amazônia, contam que a Iara, a mãe-d'água, canta para chamar quem passa na beira e levar para o fundo do rio. É só uma lenda, contada de várias formas pelo Brasil. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: tampar os ouvidos com cera e voltar pra canoa. B: chegar mais perto pra ver quem está cantando. Ou escreve a sua ideia!",
+  "tags": [
+    "iara",
+    "mae dagua",
+    "folclore brasileiro",
+    "lendas da amazonia",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "explorador",
+    "f": [
+      "guia"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "No fim da tarde, uma voz bonita cantou o seu nome lá do meio do rio. Bem devagar."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "No fim da tarde, uma voz bonita cantou o seu nome lá do meio do rio. Bem devagar.",
+      "destaques": [
+        "seu nome"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Quem é que sabe o meu nome aqui? Eu cheguei na vila ontem!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "Quem é que sabe o meu nome aqui? Eu cheguei na vila ontem!",
+      "destaques": [
+        "ontem"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Não responde, moço. Aqui ninguém responde voz que vem da água."
+        }
+      ],
+      "emocao": "tenso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "Não responde, moço. Aqui ninguém responde voz que vem da água.",
+      "destaques": [
+        "não responde"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na Amazônia, contam que a Iara canta para chamar quem passa na beira e levar para o fundo do rio."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "Na Amazônia, contam que a Iara canta para chamar quem passa na beira e levar para o fundo do rio.",
+      "destaques": [
+        "Iara"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Ela canta até bem. Desafina menos que o meu primo no karaokê."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "Ela canta até bem. Desafina menos que o meu primo no karaokê.",
+      "destaques": [
+        "karaokê"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Seu primo nunca puxou ninguém pro fundo. Bota cera no ouvido, agora!"
+        }
+      ],
+      "emocao": "tenso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "Seu primo nunca puxou ninguém pro fundo. Bota cera no ouvido, agora!",
+      "destaques": [
+        "cera"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: tampar os ouvidos com cera e voltar pra canoa. B: chegar mais perto pra ver quem canta. Comenta A ou B!"
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "entardecer",
+      "fala": "A: tampar os ouvidos com cera e voltar pra canoa. B: chegar mais perto pra ver quem canta. Comenta A ou B!",
+      "destaques": [
+        "A ou B"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}

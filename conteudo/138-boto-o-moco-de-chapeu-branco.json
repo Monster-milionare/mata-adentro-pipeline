@@ -1,0 +1,191 @@
+{
+  "id": "138-boto-o-moco-de-chapeu-branco",
+  "ordem": 3,
+  "formato": "escolha",
+  "estilo": "sepia",
+  "motor": "2d",
+  "tema": "boto",
+  "titulo": "Boto: na festa da vila, um moço de chapéu branco que ninguém conhece chamou sua prima pra dançar. Tirar o chapéu dele ou chamar a vó? A ou B?",
+  "titulo_youtube": "Moço de chapéu branco que ninguém conhece apareceu na festa da beira do rio. Tirar o chapéu ou chamar a vó? A ou B",
+  "titulo_curto": "O MOÇO DE CHAPÉU",
+  "thumb_texto": "QUEM É ELE?",
+  "descricao": "Na festa da beira do rio, chegou um moço de roupa branca e chapéu que nunca tira, e ninguém sabe de onde ele veio. Na Amazônia, contam que o boto-cor-de-rosa vira um rapaz bonito nas festas e usa chapéu para esconder o furo de respirar no alto da cabeça. É só uma lenda, e cada comunidade conta de um jeito. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: dar um jeito de tirar o chapéu dele. B: chamar a vó, que conhece todo mundo da beira do rio. Ou escreve a sua ideia!",
+  "tags": [
+    "boto",
+    "boto cor de rosa",
+    "folclore brasileiro",
+    "lendas da amazonia",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "moca",
+    "f": [
+      "vovo"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na festa da beira do rio, chegou um moço de roupa branca e chapéu. E ele não tira o chapéu nem pra dançar."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Na festa da beira do rio, chegou um moço de roupa branca e chapéu. E ele não tira o chapéu nem pra dançar.",
+      "destaques": [
+        "chapéu"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Vó, ele chamou a Cleide pra dançar. E ninguém sabe de que comunidade ele é!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Vó, ele chamou a Cleide pra dançar. E ninguém sabe de que comunidade ele é!",
+      "destaques": [
+        "comunidade"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Repara nos pés dele. Tá molhado até o joelho, e não choveu hoje."
+        }
+      ],
+      "emocao": "tenso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Repara nos pés dele. Tá molhado até o joelho, e não choveu hoje.",
+      "destaques": [
+        "molhado"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na Amazônia, contam que o boto vira um rapaz bonito nas festas e usa chapéu pra esconder o furo de respirar."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Na Amazônia, contam que o boto vira um rapaz bonito nas festas e usa chapéu pra esconder o furo de respirar.",
+      "destaques": [
+        "boto"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Então ele dança bem porque treina no rio? Faz sentido."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Então ele dança bem porque treina no rio? Faz sentido.",
+      "destaques": [
+        "treina"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Faz sentido é ele sumir antes do sol nascer. Sempre some."
+        }
+      ],
+      "emocao": "tenso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "Faz sentido é ele sumir antes do sol nascer. Sempre some.",
+      "destaques": [
+        "sumir"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: dar um jeito de tirar o chapéu dele. B: chamar a vó, que conhece todo mundo do rio. Comenta A ou B!"
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "rio",
+      "hora": "noite",
+      "fala": "A: dar um jeito de tirar o chapéu dele. B: chamar a vó, que conhece todo mundo do rio. Comenta A ou B!",
+      "destaques": [
+        "A ou B"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}

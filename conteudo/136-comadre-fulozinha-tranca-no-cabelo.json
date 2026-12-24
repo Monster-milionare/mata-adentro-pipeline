@@ -1,0 +1,191 @@
+{
+  "id": "136-comadre-fulozinha-tranca-no-cabelo",
+  "ordem": 3,
+  "formato": "escolha",
+  "estilo": "sepia",
+  "motor": "2d",
+  "tema": "comadre-fulozinha",
+  "titulo": "Comadre Fulozinha: você acordou com o cabelo todo trançado e ninguém da casa fez isso. Deixar mingau na mata ou cortar a trança? A ou B?",
+  "titulo_youtube": "Acordou com o cabelo trançado e ninguém fez isso. Deixar mingau pra Comadre Fulozinha ou cortar? A ou B",
+  "titulo_curto": "A TRANÇA MISTERIOSA",
+  "thumb_texto": "QUEM TRANÇOU?",
+  "descricao": "Você acordou com o cabelo trançado bem apertado, e ninguém da casa admite ter feito isso. No Nordeste, contam que a Comadre Fulozinha protege a mata, assobia na trilha e trança crina de cavalo e cabelo de quem ela gosta ou de quem esqueceu o agrado. É só uma crença popular, e as versões variam. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: deixar um pote de mingau na beira da mata. B: desfazer a trança e fingir que nada aconteceu. Ou escreve a sua ideia!",
+  "tags": [
+    "comadre fulozinha",
+    "folclore brasileiro",
+    "lendas do nordeste",
+    "mata",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "caipira",
+    "f": [
+      "ribeirinha"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "De manhã, você acordou com o cabelo trançado bem apertado. E ninguém da casa sabe trançar assim."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "manha",
+      "fala": "De manhã, você acordou com o cabelo trançado bem apertado. E ninguém da casa sabe trançar assim.",
+      "destaques": [
+        "trançado"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Quem foi que mexeu no meu cabelo enquanto eu dormia? Eu tenho cara de cavalo, por acaso?"
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "manha",
+      "fala": "Quem foi que mexeu no meu cabelo enquanto eu dormia? Eu tenho cara de cavalo, por acaso?",
+      "destaques": [
+        "cavalo"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Ontem você entrou na mata e não deixou nada pra Comadre, né? Eu ouvi o assobio."
+        }
+      ],
+      "emocao": "tenso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "manha",
+      "fala": "Ontem você entrou na mata e não deixou nada pra Comadre, né? Eu ouvi o assobio.",
+      "destaques": [
+        "assobio"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "No Nordeste, dizem que a Comadre Fulozinha guarda a mata e trança crina de cavalo e cabelo de quem esquece o agrado."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "manha",
+      "fala": "No Nordeste, dizem que a Comadre Fulozinha guarda a mata e trança crina de cavalo e cabelo de quem esquece o agrado.",
+      "destaques": [
+        "Comadre Fulozinha"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Agrado? Eu levei foi meu facão e minha fome!"
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "manha",
+      "fala": "Agrado? Eu levei foi meu facão e minha fome!",
+      "destaques": [
+        "facão"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Pois ela gosta de mingau com mel. E não gosta de quem desfaz a trança dela."
+        }
+      ],
+      "emocao": "tenso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "manha",
+      "fala": "Pois ela gosta de mingau com mel. E não gosta de quem desfaz a trança dela.",
+      "destaques": [
+        "mingau"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: deixar um pote de mingau na beira da mata. B: desfazer a trança e fingir que nada aconteceu. Comenta A ou B!"
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "manha",
+      "fala": "A: deixar um pote de mingau na beira da mata. B: desfazer a trança e fingir que nada aconteceu. Comenta A ou B!",
+      "destaques": [
+        "A ou B"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}

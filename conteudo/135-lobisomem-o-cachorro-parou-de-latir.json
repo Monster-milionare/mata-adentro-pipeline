@@ -1,0 +1,191 @@
+{
+  "id": "135-lobisomem-o-cachorro-parou-de-latir",
+  "ordem": 3,
+  "formato": "escolha",
+  "estilo": "sepia",
+  "motor": "2d",
+  "tema": "lobisomem",
+  "titulo": "Lobisomem: é sexta-feira, o cachorro parou de latir e tem um uivo na encruzilhada. Trancar a porteira ou ir ver o que é? A ou B?",
+  "titulo_youtube": "Sexta-feira, o cachorro parou de latir e algo uivou na encruzilhada. Trancar a porteira ou ir ver? A ou B",
+  "titulo_curto": "O UIVO DE SEXTA",
+  "thumb_texto": "QUEM UIVOU?",
+  "descricao": "Sexta-feira à noite, o cachorro da casa parou de latir de repente, e um uivo veio da encruzilhada. Dizem no interior que o sétimo filho homem vira lobisomem nas sextas-feiras e corre sete cemitérios antes do galo cantar. É só uma crença popular, e cada região conta de um jeito. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: trancar a porteira e deixar o cachorro dentro de casa. B: pegar a lamparina e ir ver a encruzilhada. Ou escreve a sua ideia!",
+  "tags": [
+    "lobisomem",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "sexta-feira",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "moca",
+    "f": [
+      "vovo"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Sexta-feira à noite, o cachorro da casa parou de latir de repente, no meio de um latido."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Sexta-feira à noite, o cachorro da casa parou de latir de repente, no meio de um latido.",
+      "destaques": [
+        "sexta-feira"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Vó, o Pipoca nunca fica quieto assim. Ele tá tremendo embaixo da mesa!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Vó, o Pipoca nunca fica quieto assim. Ele tá tremendo embaixo da mesa!",
+      "destaques": [
+        "tremendo"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Hoje é sexta, minha filha. E o filho dos Teixeira é o sétimo menino da casa."
+        }
+      ],
+      "emocao": "tenso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Hoje é sexta, minha filha. E o filho dos Teixeira é o sétimo menino da casa.",
+      "destaques": [
+        "sétimo"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Dizem que o sétimo filho homem vira lobisomem nas sextas e corre sete cemitérios antes do galo cantar."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Dizem que o sétimo filho homem vira lobisomem nas sextas e corre sete cemitérios antes do galo cantar.",
+      "destaques": [
+        "sete cemitérios"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Vó, o filho dos Teixeira tem medo de galinha. Imagina de cemitério."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Vó, o filho dos Teixeira tem medo de galinha. Imagina de cemitério.",
+      "destaques": [
+        "galinha"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Então quem é que tá uivando lá na encruzilhada, sabichona?"
+        }
+      ],
+      "emocao": "tenso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Então quem é que tá uivando lá na encruzilhada, sabichona?",
+      "destaques": [
+        "encruzilhada"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: trancar a porteira e deixar o cachorro dentro. B: pegar a lamparina e ir ver a encruzilhada. Comenta A ou B!"
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "A: trancar a porteira e deixar o cachorro dentro. B: pegar a lamparina e ir ver a encruzilhada. Comenta A ou B!",
+      "destaques": [
+        "A ou B"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}

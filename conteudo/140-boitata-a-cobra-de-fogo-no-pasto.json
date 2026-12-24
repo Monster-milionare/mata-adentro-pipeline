@@ -1,0 +1,191 @@
+{
+  "id": "140-boitata-a-cobra-de-fogo-no-pasto",
+  "ordem": 3,
+  "formato": "escolha",
+  "estilo": "sepia",
+  "motor": "2d",
+  "tema": "boitata",
+  "titulo": "Boitatá: uma luz comprida correu pelo pasto e parou bem na frente da cerca. Ficar parado de olho fechado ou correr pra casa? A ou B?",
+  "titulo_youtube": "Uma luz comprida de fogo correu pelo pasto e parou na cerca. Ficar parado ou correr pra casa? A ou B",
+  "titulo_curto": "A LUZ NO PASTO",
+  "thumb_texto": "FOGO QUE ANDA?",
+  "descricao": "À noite, uma luz comprida, azul e laranja, correu pelo pasto e parou na frente da cerca. No Sul e em outras regiões, contam que o Boitatá é uma cobra de fogo que protege os campos de quem põe fogo no mato. Uma explicação antiga é o fogo-fátuo, um brilho causado por gases de matéria em decomposição. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: ficar parado e fechar os olhos até a luz ir embora. B: correr pra casa sem olhar pra trás. Ou escreve a sua ideia!",
+  "tags": [
+    "boitata",
+    "cobra de fogo",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "vovo",
+    "f": [
+      "moca"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "À noite, uma luz comprida, azul e laranja, correu pelo pasto. E parou bem na frente da cerca."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "À noite, uma luz comprida, azul e laranja, correu pelo pasto. E parou bem na frente da cerca.",
+      "destaques": [
+        "luz comprida"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Fica quieta, menina. Não aponta a lanterna pra ela, não."
+        }
+      ],
+      "emocao": "tenso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Fica quieta, menina. Não aponta a lanterna pra ela, não.",
+      "destaques": [
+        "lanterna"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Vó, aquilo tem olho! Dois olhos de brasa olhando pra gente!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Vó, aquilo tem olho! Dois olhos de brasa olhando pra gente!",
+      "destaques": [
+        "olhos de brasa"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Contam que o Boitatá é uma cobra de fogo que protege os campos de quem queima o mato. Muita gente diz que é fogo-fátuo."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Contam que o Boitatá é uma cobra de fogo que protege os campos de quem queima o mato. Muita gente diz que é fogo-fátuo.",
+      "destaques": [
+        "Boitatá"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Vó, o vizinho queimou o lixo ontem. Será que ela veio cobrar dele?"
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Vó, o vizinho queimou o lixo ontem. Será que ela veio cobrar dele?",
+      "destaques": [
+        "vizinho"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Pode ser. Mas quem tá aqui na cerca somos nós duas."
+        }
+      ],
+      "emocao": "tenso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Pode ser. Mas quem tá aqui na cerca somos nós duas.",
+      "destaques": [
+        "cerca"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: ficar parado e fechar os olhos até a luz ir embora. B: correr pra casa sem olhar pra trás. Comenta A ou B!"
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "A: ficar parado e fechar os olhos até a luz ir embora. B: correr pra casa sem olhar pra trás. Comenta A ou B!",
+      "destaques": [
+        "A ou B"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}
