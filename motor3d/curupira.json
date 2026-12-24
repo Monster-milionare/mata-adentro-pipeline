@@ -1,0 +1,22 @@
+{
+ "id": "3d-01-voce-nasceu-como-o-curupira",
+ "cena": "curupira",
+ "tema": "curupira",
+ "titulo": "Você nasceu como o Curupira",
+ "titulo_youtube": "Você nasceu como o CURUPIRA 🔥 e alguém descobriu o seu truque",
+ "voz": "pt-BR-MacerioMultilingualNeural", "tom": "-4Hz", "ritmo": "+14%",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como o Curupira."},
+  {"id": "pes", "texto": "Seu cabelo é fogo. E os seus pés são virados pra trás."},
+  {"id": "defeito", "texto": "Parece defeito. Até o primeiro caçador entrar na sua mata."},
+  {"id": "pegadas", "texto": "Ele acha as suas pegadas e vai atrás. Só que pro lado errado."},
+  {"id": "assobio", "texto": "Você assobia de um lado. Depois, do outro. E pronto: ele está perdido."},
+  {"id": "regra", "texto": "Contam que quem respeita a mata, você deixa passar. Quem maltrata, nunca mais acha o caminho de casa."},
+  {"id": "menino", "texto": "Só que hoje entrou um menino. E ele está andando de costas, em cima das suas pegadas."},
+  {"id": "truque", "texto": "Ele descobriu o seu truque."},
+  {"id": "voto", "texto": "E agora? Você some, ou aparece pra ele?"}
+ ],
+ "descricao": "E se você nascesse como o Curupira? Cabelo de fogo, pés virados pra trás e uma mata inteira pra proteger. Até o dia em que alguém descobre o seu truque.",
+ "comentario_fixado": "Você SOME ou APARECE pra ele? Conta aqui. E qual criatura você quer ser no próximo?",
+ "tags": ["curupira", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda do curupira"]
+}
