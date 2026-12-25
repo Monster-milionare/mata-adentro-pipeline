@@ -47,6 +47,11 @@ jobs:
               echo "$(date +%H:%M) agenda de hoje ainda nao feita ($ag): disparando Programar o dia"
               gh workflow run programar_dia.yml && ult_prog=$agora
             fi
+            # fabrica 3D: 2 episodios por noite (01h-08h), com 5 h de folga entre eles por causa do limite do plano Claude
+            if [ "$h" -ge 1 ] && [ "$h" -le 8 ] && [ "$(python3 motor3d/fila.py)" = "precisa=true" ]; then
+              ult=$(gh run list --workflow fabrica3d.yml --limit 1 --json createdAt -q '.[0].createdAt // "2000-01-01T00:00:00Z"'); ult=$(date -d "$ult" +%s)
+              if [ $((agora - ult)) -gt 18000 ]; then echo "$(date +%H:%M) disparando a fabrica 3D"; gh workflow run fabrica3d.yml; fi
+            fi
             if [ $((agora - ult_pub)) -gt 2100 ] && [ "$(rodando publicar.yml)" = "0" ] && [ "$(na_fila publicar.yml)" = "0" ]; then
               dec=$(python3 meta_dia.py 2>&1 | tail -1); echo "$(date +%H:%M) $dec"
               if echo "$dec" | grep -q "publicar=True"; then gh workflow run publicar.yml && ult_pub=$agora; fi

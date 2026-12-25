@@ -18,7 +18,38 @@ env:
   TZ: America/Sao_Paulo
 
 jobs:
+  tresd:          # episodios 3D prontos (release prontos3d) entram antes, nos 2 melhores horarios
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Agendar os episodios 3D de hoje
+        env:
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          printf '%s' "$YOUTUBE_TOKEN_JSON" > token.json
+          set +e; python motor3d/agendar.py; COD=$?; rm -f token.json
+          git config user.name "canal-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -f state/agenda.json state/publicados.json state/videos.json
+          git diff --cached --quiet || git commit -m "chore: episodios 3D agendados"
+          for i in 1 2 3 4 5; do
+            if git push; then break; fi
+            git pull --rebase --autostash origin main || { python3 state_merge.py && GIT_EDITOR=true git rebase --continue; } || git rebase --abort
+            sleep 5
+          done
+          exit $COD
+
   plano:
+    needs: tresd
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
@@ -27,6 +58,8 @@ jobs:
       longo: ${{ steps.p.outputs.longo }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -49,7 +82,7 @@ jobs:
 
   shorts:
     needs: plano
-    if: needs.plano.outputs.tem_shorts == 'true'
+    if: ${{ !cancelled() && needs.plano.result == 'success' && needs.plano.outputs.tem_shorts == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     strategy:
@@ -95,7 +128,7 @@ jobs:
 
   longo:
     needs: plano
-    if: needs.plano.outputs.longo != ''
+    if: ${{ !cancelled() && needs.plano.result == 'success' && needs.plano.outputs.longo != '' }}
     runs-on: ubuntu-latest
     steps:
       - name: Disparar o render do longo (ele sobe agendado pela agenda do dia)

@@ -1,0 +1,133 @@
+name: Fabrica 3D (cria, renderiza e guarda um episodio)
+
+# Quem dispara de madrugada e o relogio.yml. Claude Code escreve o episodio; o resto e codigo nosso.
+# O job "criar" so le o repositorio; quem grava e o "guardar", que nao executa nada escrito pelo Claude.
+on:
+  workflow_dispatch:
+    inputs:
+      nome:
+        description: "Episodio que JA existe em motor3d/ (vazio = o Claude cria um novo)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fabrica3d
+  cancel-in-progress: false
+
+env:
+  TZ: America/Sao_Paulo
+
+jobs:
+  criar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    outputs:
+      nome: ${{ steps.c.outputs.nome }}
+      partes: ${{ steps.c.outputs.partes }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libxkbcommon0 libsm6 libxi6 libxxf86vm1 libxfixes3 libgl1 libegl1 libxrender1 >/dev/null
+      - run: pip install -q bpy==5.3.1 "edge-tts>=7" numpy opencv-python-headless
+      - name: Claude Code escreve o episodio
+        if: github.event.inputs.nome == ''
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then echo "::warning::Falta o secret CLAUDE_CODE_OAUTH_TOKEN - nada criado"; exit 0; fi
+          npm install -g --silent @anthropic-ai/claude-code
+          claude -p "Crie um episodio novo da serie seguindo motor3d/GUIA.md do comeco ao fim. Trabalhe sozinho, sem perguntas. Seja economico: nao releia arquivos e nao explique o que fez." \
+            --model "${{ vars.MODELO_FABRICA || 'sonnet' }}" --max-turns 70 --permission-mode acceptEdits --output-format json \
+            --allowedTools "Read" "Write" "Edit" "Glob" "Grep" "Bash(python motor3d/voz.py:*)" "Bash(python motor3d/previa.py:*)" "Bash(python motor3d/validar.py:*)" > uso.json
+          COD=$?; python3 -c "import json;d=json.load(open('uso.json'));print({k:d.get(k) for k in ('subtype','num_turns','duration_ms','total_cost_usd','usage')})" || true
+          exit $COD
+      - name: Conferir e dividir o render
+        id: c
+        env:
+          PEDIDO: ${{ github.event.inputs.nome }}
+        run: |
+          N="$PEDIDO"; [ -z "$N" ] && [ -f motor3d/fila_nome.txt ] && N=$(tr -d '[:space:]' < motor3d/fila_nome.txt)
+          if [ -z "$N" ]; then echo "nada a fazer"; exit 0; fi
+          echo "$N" | grep -qE '^[a-z0-9_]+$' || { echo "nome invalido"; exit 1; }
+          [ -f "motor3d/saida/$N/voz.wav" ] || python motor3d/voz.py "$N"
+          python motor3d/validar.py "$N"
+          P=$(python motor3d/plano.py "$N" 18); echo "$P" >> "$GITHUB_OUTPUT"; echo "nome=$N" >> "$GITHUB_OUTPUT"
+          mkdir -p ep/saida && cp "motor3d/$N.json" "motor3d/cena_$(python3 -c "import json;print(json.load(open('motor3d/$N.json'))['cena'])").py" ep/ && cp -r "motor3d/saida/$N" ep/saida/
+      - uses: actions/upload-artifact@v4
+        if: steps.c.outputs.nome != ''
+        with: {name: ep, path: ep, retention-days: 7}
+
+  quadros:
+    needs: criar
+    if: needs.criar.outputs.nome != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        parte: ${{ fromJson(needs.criar.outputs.partes) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with: {name: ep, path: motor3d}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libxkbcommon0 libsm6 libxi6 libxxf86vm1 libxfixes3 libgl1 libegl1 libxrender1 >/dev/null
+      - run: pip install -q bpy==5.3.1
+      - run: python motor3d/render.py "${{ needs.criar.outputs.nome }}" quadros=${{ matrix.parte }} o=q/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: q-${{ matrix.parte }}
+          path: q/*.jpg
+          retention-days: 3
+
+  montar:
+    needs: [criar, quadros]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NOME: ${{ needs.criar.outputs.nome }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/download-artifact@v4
+        with: {name: ep, path: motor3d}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "q-*", path: q, merge-multiple: true}
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: pip install -q numpy pillow requests opencv-python-headless && python motor3d/montar.py "$NOME" q final.mp4
+      - run: mkdir f && mv final.mp4 "f/$NOME.mp4" && mv capa.jpg "f/$NOME.jpg" && mv creditos.txt "f/$NOME.txt"
+      - uses: actions/upload-artifact@v4
+        with: {name: final, path: f, retention-days: 7}
+
+  guardar:
+    needs: [criar, montar]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      NOME: ${{ needs.criar.outputs.nome }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/download-artifact@v4
+        with: {name: ep, path: motor3d}
+      - uses: actions/download-artifact@v4
+        with: {name: final, path: f}
+      - run: |
+          git config user.name "mataadentro-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -f motor3d && git commit -m "fabrica3d: $NOME" || true
+          for i in 1 2 3 4 5; do git push && break; git pull --rebase --autostash origin main; sleep 4; done
+          gh release view prontos3d >/dev/null 2>&1 || gh release create prontos3d --title "Episodios 3D prontos" --notes "Fila da fabrica 3D"
+          gh release upload prontos3d f/* --clobber
