@@ -1,5 +1,5 @@
 """python montar.py <nome> <pasta de quadros> <saida.mp4>: legendas, efeitos, musica e voz -> 1080x1920"""
-import importlib, json, os, subprocess, sys, wave
+import json, os, subprocess, sys, wave
 from pathlib import Path
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -21,8 +21,7 @@ def grilos(dur, rng):
     for f, r, fa, p in ((4300, 2.1, 0, .2), (4750, 1.7, .4, .8), (3900, 1.35, .7, .5)):
         c = ((t * r + fa) % 1 < .32) * (.5 + .5 * np.sin(2 * np.pi * 31 * t)); x = np.sin(2 * np.pi * f * t) * c * .035; y[:, 0] += x * (1 - p); y[:, 1] += x * p
     v = np.convolve(rng.standard_normal(n), np.ones(90) / 90, "same") * .05 * (1 + .5 * np.sin(2 * np.pi * .13 * t)); return y + v[:, None]
-def _planos():          # sem Blender aqui: planos() so usa T
-    src = (B / f"cena_{R['cena']}.py").read_text(encoding='utf-8'); g = {}; exec(src[src.index('def planos'):src.index('def nasceu')], g); return {n: (a, b) for n, a, b in g['planos'](T)}
+def _planos(): return {n: (x, y) for n, x, y in json.loads((D / "planos.json").read_text(encoding="utf-8"))}
 def som():
     import sfx
     rng = np.random.default_rng(5); mix = np.zeros((int((total + 3) * SR), 2)); g = grilos(total, rng); mix[:len(g)] += g

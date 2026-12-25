@@ -1,0 +1,22 @@
+{
+ "id": "3d-02-voce-nasceu-como-o-boitata", "cena": "boitata", "tema": "boitata",
+ "titulo": "Você nasceu como o Boitatá",
+ "titulo_youtube": "Você nasceu como o BOITATÁ 🐍🔥 e ninguém pode te encarar",
+ "voz": "pt-BR-AntonioNeural", "tom": "-5Hz", "ritmo": "+16%",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como o Boitatá."},
+  {"id": "olhos", "texto": "Contam que, na noite mais longa do mundo, você comeu os olhos dos bichos. E a luz deles ficou dentro de você."},
+  {"id": "regra", "texto": "Por isso você é de fogo. E quem te encara, fica cego."},
+  {"id": "fogo", "texto": "Hoje, um homem botou fogo no seu campo."},
+  {"id": "come", "texto": "Você engole o fogo inteiro. E ele sai correndo."},
+  {"id": "menina", "texto": "Só que na fumaça ficou uma menina. Parada. De olhos fechados."},
+  {"id": "treme", "texto": "Ela conhece a regra. Mas está tremendo. E vai abrir um olho."},
+  {"id": "voto", "texto": "E agora? Você apaga a sua luz, ou foge antes?"}
+ ],
+ "descricao": "E se você nascesse como o Boitatá? Uma cobra de fogo que guarda os campos contra quem queima o mato. O problema é que ninguém pode olhar pra você. Nem quem você quer salvar.",
+ "comentario_fixado": "Você APAGA a sua luz ou FOGE antes? Conta aqui. E qual criatura você quer ser no próximo?",
+ "tags": ["boitatá", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda do boitatá", "cobra de fogo"],
+ "musica": "misterio", "semente_musica": 23, "pergunta": ["VOCÊ...", "APAGA OU FOGE?"],
+ "capa_texto": [["VOCÊ NASCEU COMO O", [255,255,255], 92], ["BOITATÁ", [255,206,40], 190]], "capa": 24,
+ "sons": [{"som":"fogo","plano":"nasceu","vol":0.28},{"som":"rugido","plano":"nasceu","mais":0.2,"vol":0.12},{"som":"vento","plano":"noite","vol":0.35},{"som":"impacto","plano":"luz","mais":0.1,"vol":0.25},{"som":"fogo","plano":"corre_campo","vol":0.28},{"som":"susto","plano":"cego","mais":0.3,"vol":0.2},{"som":"passos","plano":"tocha","vol":0.2},{"som":"fogo","plano":"tocha","mais":0.6,"vol":0.32},{"som":"rugido","plano":"engole","mais":0.1,"vol":0.25},{"som":"fogo","plano":"engole","vol":0.35},{"som":"passos","plano":"foge","vol":0.4},{"som":"vento","plano":"menina","vol":0.4},{"som":"tambor","plano":"treme","mais":0.2,"vol":0.3},{"som":"fogo","plano":"voto","vol":0.2}]
+}
