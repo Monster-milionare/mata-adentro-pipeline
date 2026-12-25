@@ -5,6 +5,7 @@ from pathlib import Path
 B = Path(__file__).resolve().parent; sys.path.insert(0, str(B.parent))
 import publish, upload
 nome, video, capa = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3]); quando = (sys.argv[4] if len(sys.argv) > 4 else "").strip() or None
+capa = (B / f"{nome}_capa.jpg") if (B / f"{nome}_capa.jpg").exists() else capa
 c = json.loads((B / f"{nome}.json").read_text(encoding="utf-8")); c["formato"] = "nasceu3d"
 if any(d["id"] == c["id"] for d in publish._ler(publish.PUB, [])): raise SystemExit("ja publicado: " + c["id"])
 cr = Path("creditos.txt"); cr = cr.read_text(encoding="utf-8").strip() if cr.exists() else ""
