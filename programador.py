@@ -34,7 +34,18 @@ def _ler(p, d):
         return d
 
 
-def horas_do_dia(d: date, qtd: int = 6) -> list:   # 06/12: 6 por dia
+def indices_3d(d: date, horas: list, qtd: int = 2) -> list:
+    """Quais slots do dia sao dos episodios 3D (motor3d/): os 2 melhores horarios aprendidos, fora o da manha."""
+    try:
+        import horarios
+        tab = horarios.tabela(d, horarios.observacoes(horarios._ler(horarios.STATE / "videos.json", []), horarios._ler(horarios.STATE / "views.json", {}), horarios._ler(horarios.STATE / "pesos.json", {})))
+        nota = lambda i: tab[horas[i][0]]["ucb"] if horas[i][0] in tab else 0
+    except Exception:
+        nota = lambda i: i
+    return sorted(sorted(range(1, len(horas)), key=nota, reverse=True)[:qtd])
+
+
+def horas_do_dia(d: date, qtd: int = 4) -> list:   # 24/12: 4 por dia = 2 em 3D + 2 em 2D
     """[(h, m)]: 07h00 fixo (trajeto) + as melhores horas aprendidas a partir das 11h, com 2h+ de espaco."""
     ranking = []
     try:
