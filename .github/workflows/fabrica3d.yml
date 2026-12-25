@@ -41,10 +41,19 @@ jobs:
         run: |
           if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then echo "::warning::Falta o secret CLAUDE_CODE_OAUTH_TOKEN - nada criado"; exit 0; fi
           npm install -g --silent @anthropic-ai/claude-code
+          set +e; claude --version
           claude -p "Crie um episodio novo da serie seguindo motor3d/GUIA.md do comeco ao fim. Trabalhe sozinho, sem perguntas. Seja economico: nao releia arquivos e nao explique o que fez." \
             --model "${{ vars.MODELO_FABRICA || 'sonnet' }}" --max-turns 70 --permission-mode acceptEdits --output-format json \
             --allowedTools "Read" "Write" "Edit" "Glob" "Grep" "Bash(python motor3d/voz.py:*)" "Bash(python motor3d/previa.py:*)" "Bash(python motor3d/validar.py:*)" > uso.json
-          COD=$?; python3 -c "import json;d=json.load(open('uso.json'));print({k:d.get(k) for k in ('subtype','num_turns','duration_ms','total_cost_usd','usage')})" || true
+          COD=$?; echo "saida do claude: $COD"
+          python3 - <<'PY'
+          import json
+          t = open('uso.json').read()
+          try:
+              d = json.loads(t); d = d[-1] if isinstance(d, list) else d
+              print({k: d.get(k) for k in ('subtype', 'is_error', 'api_error_status', 'num_turns', 'duration_ms', 'total_cost_usd', 'usage', 'permission_denials')}); print('resultado:', str(d.get('result'))[:600])
+          except Exception: print('sem json:', t[:600])
+          PY
           exit $COD
       - name: Conferir e dividir o render
         id: c
