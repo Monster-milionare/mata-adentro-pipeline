@@ -1,0 +1,193 @@
+{
+  "id": "133c-comadre-fulozinha-parte-2-as-pegadas-miudas",
+  "ordem": 0,
+  "formato": "escolha",
+  "estilo": "noir",
+  "motor": "2d",
+  "tema": "comadre-fulozinha",
+  "continuacao_de": "133-comadre-fulozinha-assobio-na-trilha",
+  "titulo": "Parte 2: vocês mandaram pedir licença. A rapadura sumiu, e ficaram pegadas miúdas. A ou B?",
+  "titulo_youtube": "Comadre Fulozinha parte 2: vocês mandaram pedir licença e ela deixou pegadas. A ou B",
+  "titulo_curto": "FULOZINHA: PARTE 2",
+  "thumb_texto": "PEGADAS MIÚDAS",
+  "descricao": "Continuação do vídeo da Comadre Fulozinha. Nos comentários o voto foi pedir licença e deixar um agrado na raiz da árvore. A Comadre Fulozinha é uma figura do folclore do Nordeste: dizem que é uma menina de cabelo comprido que protege os bichos e a mata. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais curtida vira o próximo vídeo.",
+  "comentario_fixado": "A: seguir as pegadas miúdas mata adentro. B: pegar a lenha e voltar pra casa. Ou escreve a sua ideia!",
+  "tags": [
+    "comadre fulozinha",
+    "parte 2",
+    "folclore brasileiro",
+    "lendas brasileiras",
+    "nordeste",
+    "voce decide"
+  ],
+  "elenco": {
+    "prot": "caipira",
+    "f": [
+      "menino"
+    ]
+  },
+  "perfil": "generico",
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Vocês escolheram A: pedir licença. O catador de lenha tirou o chapéu e falou baixinho, olhando pra mata."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "Vocês escolheram A: pedir licença. O catador de lenha tirou o chapéu e falou baixinho, olhando pra mata.",
+      "destaques": [
+        "licença"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Com licença, dona Comadre! Deixei um pedaço de rapadura aqui na raiz. É de coração, viu?"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "entardecer",
+      "fala": "Com licença, dona Comadre! Deixei um pedaço de rapadura aqui na raiz. É de coração, viu?",
+      "destaques": [
+        "rapadura"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A trilha parou de girar. A rapadura sumiu num piscar de olhos, e no chão ficaram pegadinhas miúdas, miúdas."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "A trilha parou de girar. A rapadura sumiu num piscar de olhos, e no chão ficaram pegadinhas miúdas, miúdas.",
+      "destaques": [
+        "pegadas"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Tio, ela aceitou o agrado! Mas olha: as pegadas apontam mata adentro. Acho que ela quer mostrar alguma coisa."
+        }
+      ],
+      "emocao": "engracado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Tio, ela aceitou o agrado! Mas olha: as pegadas apontam mata adentro. Acho que ela quer mostrar alguma coisa.",
+      "destaques": [
+        "aceitou"
+      ],
+      "cams": [
+        "f0",
+        "ampla",
+        "eu-frente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Mostrar o quê? Eu só queria a lenha! Mas rapadura já foi, agora a gente é convidado, né?"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Mostrar o quê? Eu só queria a lenha! Mas rapadura já foi, agora a gente é convidado, né?",
+      "destaques": [
+        "convidado"
+      ],
+      "cams": [
+        "eu-frente",
+        "ampla",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Contam que a Comadre Fulozinha retribui quem pede licença, e mostra o caminho dos bichos. As versões variam de região para região."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "Contam que a Comadre Fulozinha retribui quem pede licença, e mostra o caminho dos bichos. As versões variam de região para região.",
+      "destaques": [
+        "retribui"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: seguir as pegadas miúdas mata adentro. B: pegar a lenha e voltar pra casa. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "mata",
+      "hora": "noite",
+      "fala": "A: seguir as pegadas miúdas mata adentro. B: pegar a lenha e voltar pra casa. Comenta A, B, ou escreve a sua ideia. A mais curtida vira o próximo vídeo.",
+      "destaques": [
+        "escolha"
+      ],
+      "cams": [
+        "ampla",
+        "eu-frente",
+        "f0"
+      ]
+    }
+  ]
+}
