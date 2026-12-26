@@ -1,0 +1,23 @@
+{
+ "id": "3d-03-voce-nasceu-como-a-iara", "cena": "iara", "tema": "iara",
+ "titulo": "Você nasceu como a Iara",
+ "titulo_youtube": "Você nasceu como a IARA 🌊 e ele não escuta o seu canto",
+ "voz": "pt-BR-FranciscaNeural", "tom": "+0Hz", "ritmo": "+14%",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como a Iara."},
+  {"id": "peixe", "texto": "Metade moça, metade peixe. E contam que, quando você canta, a pessoa esquece até o próprio nome."},
+  {"id": "regra", "texto": "Quem ouve, mergulha atrás de você."},
+  {"id": "canoa", "texto": "Numa tarde, um pescador entra no seu rio. Você canta."},
+  {"id": "nada", "texto": "Ele nem levanta a cabeça."},
+  {"id": "alto", "texto": "Você canta mais alto. Nada. Ele não escuta."},
+  {"id": "queda", "texto": "E por isso também não escuta a cachoeira logo à frente."},
+  {"id": "rosto", "texto": "Sua voz não serve. Só o seu rosto. Mas, segundo a lenda, quem vê você nunca mais quer ir embora."},
+  {"id": "voto", "texto": "Um: você aparece. Dois: fica escondida e torce. Qual é o seu número?"}
+ ],
+ "descricao": "E se você nascesse como a Iara? O canto que ninguém resiste encontra um pescador que não pode ouvir. E a cachoeira está chegando.",
+ "comentario_fixado": "UM ou DOIS? Conta aqui o seu número. E qual criatura você quer ser no próximo?",
+ "tags": ["iara", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda da iara", "mãe d'água"],
+ "musica": "misterio", "semente_musica": 37, "pergunta": ["QUAL NÚMERO?", "UM OU DOIS?"],
+ "capa_texto": [["VOCÊ NASCEU COMO A", [255,255,255], 92], ["IARA", [255,206,40], 190]], "capa": 24,
+ "sons": [{"som":"vento","plano":"nasceu","vol":0.2},{"som":"impacto","plano":"mergulho","vol":0.25},{"som":"vento","plano":"canoa","vol":0.25},{"som":"assobio","plano":"canta","mais":0.1,"vol":0.15},{"som":"susto","plano":"surdo","vol":0.15},{"som":"vento","plano":"queda","vol":0.45},{"som":"tambor","plano":"queda","mais":0.3,"vol":0.3},{"som":"impacto","plano":"um","vol":0.2},{"som":"tambor","plano":"qual","vol":0.3}]
+}
