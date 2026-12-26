@@ -36,7 +36,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           fim=$(( $(date +%s) + 345*60 ))
-          ult_pub=0; ult_prog=0
+          ult_pub=0; ult_prog=0; ult_ig=""
           rodando() { gh run list --workflow "$1" --status in_progress --limit 1 --json databaseId -q 'length' 2>/dev/null; }
           na_fila() { gh run list --workflow "$1" --status queued --limit 1 --json databaseId -q 'length' 2>/dev/null; }
           while [ "$(date +%s)" -lt "$fim" ]; do
@@ -51,6 +51,10 @@ jobs:
             if [ "$h" -ge 1 ] && [ "$h" -le 8 ] && [ "$(python3 motor3d/fila.py)" = "precisa=true" ]; then
               ult=$(gh run list --workflow fabrica3d.yml --limit 1 --json createdAt -q '.[0].createdAt // "2000-01-01T00:00:00Z"'); ult=$(date -d "$ult" +%s)
               if [ $((agora - ult)) -gt 18000 ]; then echo "$(date +%H:%M) disparando a fabrica 3D"; gh workflow run fabrica3d.yml; fi
+            fi
+            # Instagram: 1 episodio 3D as 12h e outro as 19h (o script confere a conta, entao chamar 2 vezes nao repete post)
+            if { [ "$h" -eq 12 ] || [ "$h" -eq 19 ]; } && [ "$ult_ig" != "$hoje-$h" ]; then
+              gh workflow run instagram3d.yml && ult_ig="$hoje-$h"
             fi
             if [ $((agora - ult_pub)) -gt 2100 ] && [ "$(rodando publicar.yml)" = "0" ] && [ "$(na_fila publicar.yml)" = "0" ]; then
               dec=$(python3 meta_dia.py 2>&1 | tail -1); echo "$(date +%H:%M) $dec"

@@ -65,8 +65,7 @@ jobs:
         if: steps.d.outputs.publicar == 'true'
         env:
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          # sem as chaves do Instagram de proposito: la so vao os episodios 3D (instagram3d.yml)
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: |
           printf '%s' "$YOUTUBE_TOKEN_JSON" > token.json
