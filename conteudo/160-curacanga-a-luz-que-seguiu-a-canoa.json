@@ -1,0 +1,188 @@
+{
+    "formato": "escolha",
+    "estilo": "noir",
+    "motor": "2d",
+    "perfil": "generico",
+    "ordem": 9,
+    "id": "160-curacanga-a-luz-que-seguiu-a-canoa",
+    "tema": "curacanga",
+    "titulo": "Curacanga: uma luz vermelha seguiu a canoa no rio, à noite. Ficar quieto ou remar sem olhar pra trás? A ou B?",
+    "titulo_youtube": "Curacanga: a cabeça de fogo seguiu a canoa no rio. Ficar quieto ou remar sem olhar pra trás? A ou B",
+    "titulo_curto": "CURACANGA",
+    "thumb_texto": "LUZ NO RIO",
+    "descricao": "À noite, voltando de canoa com o irmão, uma luz vermelha começou a seguir os dois pelo rio. A Curacanga é uma lenda da Amazônia: uma cabeça de fogo que voa pela noite. As versões variam de lugar para lugar. Comenta A, B, ou escreve a sua ideia: a mais votada vira o próximo vídeo.",
+    "comentario_fixado": "A: ficar quieto e deixar a luz passar. B: remar até a margem sem olhar pra trás. Ou escreve a sua ideia!",
+    "tags": [
+        "curacanga",
+        "cabeça de fogo",
+        "folclore brasileiro",
+        "lendas brasileiras",
+        "amazonia",
+        "voce decide"
+    ],
+    "elenco": {
+        "prot": "ribeirinha",
+        "f": [
+            "menino"
+        ]
+    },
+    "cenas": [
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "À noite, voltando de canoa com o irmão, a ribeirinha viu uma luz vermelha parada sobre o rio. Quando a canoa andou, a luz andou junto."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "À noite, voltando de canoa com o irmão, a ribeirinha viu uma luz vermelha parada sobre o rio. Quando a canoa andou, a luz andou junto.",
+            "destaques": [
+                "luz vermelha"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Irmão, para de remar! Aquilo não é lanterna. É uma cabeça de fogo!"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "Irmão, para de remar! Aquilo não é lanterna. É uma cabeça de fogo!",
+            "destaques": [
+                "cabeça de fogo"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla",
+                "f0"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Se for a Curacanga, a vó dizia que ela segue quem sai de noite sem avisar ninguém."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "Se for a Curacanga, a vó dizia que ela segue quem sai de noite sem avisar ninguém.",
+            "destaques": [
+                "Curacanga"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Eu avisei! Deixei até recado com o vizinho!"
+                }
+            ],
+            "emocao": "engracado",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "Eu avisei! Deixei até recado com o vizinho!",
+            "destaques": [
+                "avisei"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Então ela quer outra coisa. Olha, a luz parou bem em cima do nosso remo."
+                }
+            ],
+            "emocao": "preocupado",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "Então ela quer outra coisa. Olha, a luz parou bem em cima do nosso remo.",
+            "destaques": [
+                "remo"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "A Curacanga é uma lenda da Amazônia: uma cabeça de fogo que voa pela noite. As versões variam de lugar para lugar. A luz desceu até a água e ficou piscando."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "A Curacanga é uma lenda da Amazônia: uma cabeça de fogo que voa pela noite. As versões variam de lugar para lugar. A luz desceu até a água e ficou piscando.",
+            "destaques": [
+                "lenda"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Comenta A para ficar quieto e deixar a luz passar, ou B para remar até a margem sem olhar pra trás. A mais votada vira o próximo vídeo."
+                }
+            ],
+            "emocao": "neutro",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "rio",
+            "hora": "noite",
+            "fala": "Comenta A para ficar quieto e deixar a luz passar, ou B para remar até a margem sem olhar pra trás. A mais votada vira o próximo vídeo.",
+            "destaques": [
+                "escolha"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        }
+    ]
+}

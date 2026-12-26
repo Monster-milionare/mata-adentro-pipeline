@@ -1,0 +1,187 @@
+{
+    "formato": "escolha",
+    "estilo": "aquarela",
+    "motor": "2d",
+    "perfil": "generico",
+    "ordem": 10,
+    "id": "161-boi-da-cara-preta-a-cantiga-na-trilha",
+    "tema": "boi-da-cara-preta",
+    "titulo": "Boi da Cara Preta: a cantiga de ninar veio da trilha, chamando o nome do menino. Fazer careta ou cantar baixinho? A ou B?",
+    "titulo_youtube": "Boi da Cara Preta: a cantiga chamou o nome do meu filho na trilha. Fazer careta ou cantar? A ou B",
+    "titulo_curto": "BOI DA CARA PRETA",
+    "thumb_texto": "A CANTIGA CHAMOU",
+    "descricao": "De noite, na trilha atrás de casa, uma cantiga de ninar começou a chamar o nome do menino. O Boi da Cara Preta é uma lenda antiga, usada para assustar criança que não dorme. As versões variam de região para região. Comenta A, B, ou escreve a sua ideia: a mais votada vira o próximo vídeo.",
+    "comentario_fixado": "A: o menino faz careta feia pro boi. B: o pai canta a cantiga de volta, bem baixinho. Ou escreve a sua ideia!",
+    "tags": [
+        "boi da cara preta",
+        "cantiga",
+        "folclore brasileiro",
+        "lendas brasileiras",
+        "voce decide"
+    ],
+    "elenco": {
+        "prot": "caipira",
+        "f": [
+            "menino"
+        ]
+    },
+    "cenas": [
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "De noite, na trilha atrás de casa, o pai ouviu uma cantiga de ninar vindo do meio da mata. A voz chamava o nome do filho dele."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "De noite, na trilha atrás de casa, o pai ouviu uma cantiga de ninar vindo do meio da mata. A voz chamava o nome do filho dele.",
+            "destaques": [
+                "cantiga"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Menino, essa cantiga é pra você dormir! Quem está cantando aí na mata?"
+                }
+            ],
+            "emocao": "surpreso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Menino, essa cantiga é pra você dormir! Quem está cantando aí na mata?",
+            "destaques": [
+                "quem está cantando"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla",
+                "f0"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Pai, ele só canta pra quem tem medo de careta. E eu estou com muito medo!"
+                }
+            ],
+            "emocao": "preocupado",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Pai, ele só canta pra quem tem medo de careta. E eu estou com muito medo!",
+            "destaques": [
+                "medo de careta"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "prot",
+                    "texto": "Careta? Você nem faz careta pra tirar retrato!"
+                }
+            ],
+            "emocao": "engracado",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Careta? Você nem faz careta pra tirar retrato!",
+            "destaques": [
+                "careta"
+            ],
+            "cams": [
+                "eu-frente",
+                "ampla"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "f0",
+                    "texto": "Pai, a cantiga está chegando mais perto. E o boi parece que sabe o meu nome."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Pai, a cantiga está chegando mais perto. E o boi parece que sabe o meu nome.",
+            "destaques": [
+                "meu nome"
+            ],
+            "cams": [
+                "f0",
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "O Boi da Cara Preta é uma lenda antiga, usada para assustar criança que não dorme. As versões variam de região para região. Entre as folhas, dois olhos brilharam."
+                }
+            ],
+            "emocao": "misterioso",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "O Boi da Cara Preta é uma lenda antiga, usada para assustar criança que não dorme. As versões variam de região para região. Entre as folhas, dois olhos brilharam.",
+            "destaques": [
+                "lenda"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        },
+        {
+            "falas": [
+                {
+                    "quem": "narrador",
+                    "texto": "Comenta A para o menino fazer uma careta feia pro boi, ou B para o pai cantar a cantiga de volta, bem baixinho. A mais votada vira o próximo vídeo."
+                }
+            ],
+            "emocao": "neutro",
+            "visuais": [
+                "cinematic scene"
+            ],
+            "amb": "mata",
+            "hora": "noite",
+            "fala": "Comenta A para o menino fazer uma careta feia pro boi, ou B para o pai cantar a cantiga de volta, bem baixinho. A mais votada vira o próximo vídeo.",
+            "destaques": [
+                "escolha"
+            ],
+            "cams": [
+                "ampla",
+                "eu-frente"
+            ]
+        }
+    ]
+}
