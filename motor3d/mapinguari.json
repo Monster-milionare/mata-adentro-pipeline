@@ -1,0 +1,23 @@
+{
+ "id": "3d-04-voce-nasceu-como-o-mapinguari", "cena": "mapinguari", "tema": "mapinguari",
+ "titulo": "Você nasceu como o Mapinguari",
+ "titulo_youtube": "Você nasceu como o MAPINGUARI 👁️ e ela acha que você é um boi",
+ "voz": "pt-BR-AntonioNeural", "tom": "-7Hz", "ritmo": "+15%",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como o Mapinguari."},
+  {"id": "corpo", "texto": "Gigante, peludo, de um olho só. E contam que a sua outra boca fica na barriga."},
+  {"id": "cheiro", "texto": "Seu cheiro é tão forte que a mata inteira foge."},
+  {"id": "velha", "texto": "Até que uma velhinha entra no seu território. Sem óculos."},
+  {"id": "ruge", "texto": "Você solta o pior rugido. Ela sorri."},
+  {"id": "abraco", "texto": "Te abraça e diz: Tonho, meu boi, até que enfim!"},
+  {"id": "nariz", "texto": "E ela também não sente cheiro."},
+  {"id": "rio", "texto": "A casa dela fica depois do rio. E você, segundo a lenda, tem pavor de água."},
+  {"id": "voto", "texto": "Ela já está na ponte, chamando o Tonho. A madeira estala. Escreva o que o Tonho faz agora."}
+ ],
+ "descricao": "E se você nascesse como o Mapinguari? Um gigante que espanta a mata inteira, até encontrar uma velhinha sem óculos que jura que você é o boi dela.",
+ "comentario_fixado": "A ponte estalou. O que o TONHO faz agora? Termine a história aqui. E qual criatura você quer ser no próximo?",
+ "tags": ["mapinguari", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda do mapinguari", "lendas da amazônia"],
+ "musica": "misterio", "semente_musica": 53, "pergunta": ["E AGORA, TONHO?", "TERMINE A HISTÓRIA"],
+ "capa_texto": [["VOCÊ NASCEU COMO O", [255,255,255], 92], ["MAPINGUARI", [255,206,40], 150]], "capa": 24,
+ "sons": [{"som":"rugido","plano":"nasceu","mais":0.2,"vol":0.12},{"som":"passos","plano":"foge","vol":0.35},{"som":"vento","plano":"velha","vol":0.2},{"som":"rugido","plano":"ruge","mais":0.1,"vol":0.28},{"som":"impacto","plano":"abraco","vol":0.2},{"som":"vento","plano":"rio","vol":0.3},{"som":"susto","plano":"pavor","vol":0.18},{"som":"tambor","plano":"estala","vol":0.3},{"som":"impacto","plano":"estala","mais":0.1,"vol":0.25}]
+}
