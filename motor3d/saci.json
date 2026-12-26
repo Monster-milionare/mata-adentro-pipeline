@@ -1,0 +1,23 @@
+{
+ "id": "3d-05-voce-nasceu-como-o-saci", "cena": "saci", "tema": "saci",
+ "titulo": "Você nasceu como o Saci",
+ "titulo_youtube": "Você nasceu como o SACI 🌪️ e um velhinho pegou o seu gorro",
+ "voz": "pt-BR-AntonioNeural", "tom": "+2Hz", "ritmo": "+15%",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como o Saci."},
+  {"id": "broto", "texto": "Uma perna só, um gorro vermelho. E contam que você nasceu dentro de um bambu."},
+  {"id": "vento", "texto": "Você anda de redemoinho e dá nó em crina de cavalo."},
+  {"id": "regra", "texto": "Mas quem pega o seu gorro, manda em você."},
+  {"id": "peneira", "texto": "Hoje, um velhinho jogou uma peneira no seu redemoinho. E levou o gorro."},
+  {"id": "pedido", "texto": "Você espera ele pedir ouro. Ele pede outra coisa."},
+  {"id": "cafe", "texto": "Fica pro café? Faz um ano que ninguém senta aqui."},
+  {"id": "dorme", "texto": "Aí ele cochila. O gorro está bem na sua frente. A porta está aberta."},
+  {"id": "voto", "texto": "O café ainda está quente. Quando esfriar, onde você vai estar?"}
+ ],
+ "descricao": "E se você nascesse como o Saci? Um redemoinho, um gorro vermelho e um velhinho que pegou você na peneira. Só que o pedido dele não é ouro.",
+ "comentario_fixado": "Quando o café esfriar, ONDE você vai estar? Conta aqui. E qual criatura você quer ser no próximo?",
+ "tags": ["saci", "saci pererê", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda do saci"],
+ "musica": "misterio", "semente_musica": 67, "pergunta": ["O CAFÉ ESFRIA...", "ONDE VOCÊ ESTÁ?"],
+ "capa_texto": [["VOCÊ NASCEU COMO O", [255,255,255], 92], ["SACI", [255,206,40], 190]], "capa": 24,
+ "sons": [{"som":"vento","plano":"nasceu","vol":0.25},{"som":"impacto","plano":"bambu","vol":0.2},{"som":"vento","plano":"redemoinho","vol":0.45},{"som":"assobio","plano":"crina","vol":0.2},{"som":"susto","plano":"regra","vol":0.15},{"som":"impacto","plano":"peneira","mais":0.4,"vol":0.3},{"som":"tambor","plano":"ouro","vol":0.2},{"som":"vento","plano":"dorme","vol":0.15},{"som":"tambor","plano":"voto","vol":0.3}]
+}
