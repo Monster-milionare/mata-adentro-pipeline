@@ -1,4 +1,4 @@
-"""Posta o mesmo video vertical como Reel no Instagram (@planobdahistoria).
+"""Posta o mesmo video vertical como Reel no Instagram (@mataaadentro).
 Precisa dos secrets IG_ACCESS_TOKEN e IG_USER_ID; sem eles, so o YouTube roda."""
 import os
 import subprocess
@@ -17,18 +17,19 @@ def _erro(resp) -> str:
         return f"HTTP {resp.status_code}: {resp.text[:200]}"
 
 
-def _normalizar(video: Path) -> Path:
+def _normalizar(video: Path, leve: bool = False) -> Path:
     """Re-encoda num perfil conservador que o Instagram aceita sempre.
 
     Alguns arquivos do motor de render eram recusados no upload (erro
     ProcessingFailedError); o mesmo video, re-encodado assim, passa."""
-    saida = video.with_name(video.stem + "_ig.mp4")
+    saida = video.with_name(video.stem + ("_ig_leve.mp4" if leve else "_ig.mp4"))
+    taxa, buf, crf = ("3500k", "7M", "25") if leve else ("8M", "16M", "23")
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(video),
-           "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-level", "4.1",
-           "-crf", "23", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p",
+           "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "main" if leve else "high", "-level", "4.0" if leve else "4.1",
+           "-crf", crf, "-maxrate", taxa, "-bufsize", buf, "-pix_fmt", "yuv420p",
            "-r", "30", "-g", "60",
-           "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2",
-           "-movflags", "+faststart", str(saida)]
+           "-c:a", "aac", "-b:a", "128k", "-ar", "48000" if leve else "44100", "-ac", "2",
+           "-movflags", "+faststart", *(["-use_editlist", "0"] if leve else []), str(saida)]
     try:
         r = subprocess.run(cmd, capture_output=True, timeout=600)
         if r.returncode == 0 and saida.exists() and saida.stat().st_size > 50_000:
@@ -39,11 +40,11 @@ def _normalizar(video: Path) -> Path:
     return video
 
 
-def _enviar(token: str, ig_id: str, video: Path, legenda: str) -> str:
+def _enviar(token: str, ig_id: str, video: Path, legenda: str, capa_url: str | None = None) -> str:
     """Cria o container, envia o video e espera o processamento. Devolve o id do container."""
     r = requests.post(f"{GRAPH}/{ig_id}/media", data={
         "media_type": "REELS", "upload_type": "resumable", "caption": legenda,
-        "share_to_feed": "true", "access_token": token}, timeout=60)
+        "share_to_feed": "true", "access_token": token, **({"cover_url": capa_url} if capa_url else {})}, timeout=60)
     if r.status_code != 200:
         raise RuntimeError(f"criar container falhou: {_erro(r)}")
     dados = r.json()
@@ -74,7 +75,7 @@ def _enviar(token: str, ig_id: str, video: Path, legenda: str) -> str:
     return container
 
 
-def postar_reel(token: str, ig_id: str, video: Path, legenda: str) -> str:
+def postar_reel(token: str, ig_id: str, video: Path, legenda: str, capa_url: str | None = None) -> str:
     """Devolve o id da midia publicada ou levanta RuntimeError.
 
     O envio (container + upload + processamento) tenta ate 5 vezes, sempre com
@@ -82,8 +83,13 @@ def postar_reel(token: str, ig_id: str, video: Path, legenda: str) -> str:
     arquivo = _normalizar(video)
     ultimo = None
     for tentativa in range(1, 6):
+        if tentativa == 3:      # a Meta recusa mais os arquivos longos/pesados: da 3a vez em diante vai uma versao leve
+            leve = _normalizar(video, leve=True)
+            if leve != video:
+                arquivo = leve
+                print("[instagram] tentando com a versao leve do video", flush=True)
         try:
-            container = _enviar(token, ig_id, arquivo, legenda)
+            container = _enviar(token, ig_id, arquivo, legenda, capa_url if tentativa < 4 else None)   # se a capa for o problema, as 2 ultimas vao sem ela
             break
         except RuntimeError as exc:
             ultimo = exc
