@@ -2,10 +2,22 @@
  "data": "2026-12-26",
  "shorts": [
   {
+   "slot": 0,
+   "id": "133c-comadre-fulozinha-parte-2-as-pegadas-miudas",
+   "motor": "2d",
+   "publicar_em": "2026-12-26T10:00:00Z"
+  },
+  {
    "slot": 1,
    "id": "3d-03-voce-nasceu-como-a-iara",
    "motor": "3d",
    "publicar_em": "2026-12-26T17:10:00Z"
+  },
+  {
+   "slot": 2,
+   "id": "105-bernuncia-na-festa-do-boi",
+   "motor": "2d",
+   "publicar_em": "2026-12-26T19:05:00Z"
   },
   {
    "slot": 3,
@@ -14,5 +26,6 @@
    "publicar_em": "2026-12-26T22:15:00Z"
   }
  ],
- "longo": null
+ "longo": null,
+ "gerado_em": "2026-12-26T08:03:18+00:00"
 }
