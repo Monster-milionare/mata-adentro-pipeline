@@ -1,31 +1,18 @@
 {
- "data": "2026-12-25",
+ "data": "2026-12-26",
  "shorts": [
   {
-   "slot": 0,
-   "id": "136-comadre-fulozinha-tranca-no-cabelo",
-   "motor": "2d",
-   "publicar_em": "2026-12-25T10:00:00Z"
-  },
-  {
    "slot": 1,
-   "id": "153-pirarucu-a-sombra-embaixo-da-canoa",
-   "motor": "2d",
-   "publicar_em": "2026-12-25T17:10:00Z"
-  },
-  {
-   "slot": 2,
-   "id": "3d-02-voce-nasceu-como-o-boitata",
+   "id": "3d-03-voce-nasceu-como-a-iara",
    "motor": "3d",
-   "publicar_em": "2026-12-25T20:05:00Z"
+   "publicar_em": "2026-12-26T17:10:00Z"
   },
   {
    "slot": 3,
-   "id": "135-lobisomem-o-cachorro-parou-de-latir",
-   "motor": "2d",
-   "publicar_em": "2026-12-25T22:15:00Z"
+   "id": "3d-04-voce-nasceu-como-o-mapinguari",
+   "motor": "3d",
+   "publicar_em": "2026-12-26T22:15:00Z"
   }
  ],
- "longo": null,
- "gerado_em": "2026-12-25T19:57:28+00:00"
+ "longo": null
 }

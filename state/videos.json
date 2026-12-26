@@ -1238,5 +1238,21 @@
   "estilo": "noir",
   "formato": "escolha",
   "publicado_em": "2026-12-25T17:10:00Z"
+ },
+ {
+  "video_id": "bwaeGBVB18E",
+  "item_id": "3d-03-voce-nasceu-como-a-iara",
+  "titulo": "Você nasceu como a Iara",
+  "estilo": "3d",
+  "formato": "nasceu3d",
+  "publicado_em": "2026-12-26T17:10:00Z"
+ },
+ {
+  "video_id": "8hwWcnqYb8U",
+  "item_id": "3d-04-voce-nasceu-como-o-mapinguari",
+  "titulo": "Você nasceu como o Mapinguari",
+  "estilo": "3d",
+  "formato": "nasceu3d",
+  "publicado_em": "2026-12-26T22:15:00Z"
  }
 ]
