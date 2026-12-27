@@ -1270,5 +1270,21 @@
   "estilo": "noir",
   "formato": "escolha",
   "publicado_em": "2026-12-26T10:00:00Z"
+ },
+ {
+  "video_id": "zS8KiGUbRpE",
+  "item_id": "3d-05-voce-nasceu-como-o-saci",
+  "titulo": "Você nasceu como o Saci",
+  "estilo": "3d",
+  "formato": "nasceu3d",
+  "publicado_em": "2026-12-27T19:05:00Z"
+ },
+ {
+  "video_id": "OQDh9JBWJJg",
+  "item_id": "3d-06-voce-nasceu-como-a-matinta",
+  "titulo": "Você nasceu como a Matinta Pereira",
+  "estilo": "3d",
+  "formato": "nasceu3d",
+  "publicado_em": "2026-12-27T22:15:00Z"
  }
 ]
