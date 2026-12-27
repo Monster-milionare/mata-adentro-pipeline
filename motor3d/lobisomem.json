@@ -1,0 +1,22 @@
+{
+ "id": "3d-07-voce-nasceu-como-o-lobisomem", "cena": "lobisomem", "tema": "lobisomem",
+ "titulo": "Você nasceu como o Lobisomem",
+ "titulo_youtube": "Você nasceu como o LOBISOMEM 🐺 e o galo perdeu a voz",
+ "voz": "pt-BR-AntonioNeural", "tom": "-3Hz", "ritmo": "+15%",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como o Lobisomem."},
+  {"id": "sina", "texto": "Contam que é a sina do sétimo filho, depois de seis irmãs. Primeiro, crescem as orelhas."},
+  {"id": "corre", "texto": "Na sexta de lua cheia, você corre sete encruzilhadas. Só volta a ser gente quando o galo canta."},
+  {"id": "irma", "texto": "Hoje, sua irmã caçula foi atrás. Você rosna. Ela joga um graveto."},
+  {"id": "busca", "texto": "E você busca. Três vezes."},
+  {"id": "galo", "texto": "Aí o sol aparece, o galo abre o bico, e nada. Ele está rouco."},
+  {"id": "mae", "texto": "Sua mãe abre a porta com uma tigela e pergunta: de quem é esse cachorro?"},
+  {"id": "voto", "texto": "Seu rabo já respondeu. E o resto de você, vai fingir até quando?"}
+ ],
+ "descricao": "E se você nascesse como o Lobisomem? Sete encruzilhadas, uma irmã caçula com um graveto e um galo que resolveu ficar rouco bem na hora.",
+ "comentario_fixado": "Até QUANDO você finge ser o cachorro da casa? Conta aqui. E qual criatura você quer ser no próximo?",
+ "tags": ["lobisomem", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda do lobisomem", "lua cheia"],
+ "musica": "misterio", "semente_musica": 91, "pergunta": ["CACHORRO?", "ATÉ QUANDO?"],
+ "capa_texto": [["VOCÊ NASCEU COMO O", [255,255,255], 92], ["LOBISOMEM", [255,206,40], 160]], "capa": 24,
+ "sons": [{"som":"rugido","plano":"nasceu","mais":0.2,"vol":0.12},{"som":"vento","plano":"setimo","vol":0.2},{"som":"susto","plano":"orelhas","vol":0.15},{"som":"passos","plano":"corre","vol":0.4},{"som":"vento","plano":"corre","vol":0.3},{"som":"passos","plano":"irma","vol":0.25},{"som":"rugido","plano":"rosna","vol":0.18},{"som":"passos","plano":"busca","vol":0.35},{"som":"susto","plano":"rouco","vol":0.18},{"som":"impacto","plano":"mae","vol":0.22},{"som":"tambor","plano":"voto","vol":0.3}]
+}
