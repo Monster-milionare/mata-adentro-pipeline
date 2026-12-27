@@ -1,0 +1,24 @@
+{
+ "id": "3d-06-voce-nasceu-como-a-matinta", "cena": "matinta", "tema": "matinta",
+ "titulo": "Você nasceu como a Matinta Pereira",
+ "titulo_youtube": "Você nasceu como a MATINTA PEREIRA 🦉 e ele quer o seu lugar",
+ "voz": "pt-BR-FranciscaNeural", "tom": "-4Hz", "ritmo": "+15%",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como a Matinta Pereira."},
+  {"id": "passaro", "texto": "De noite, você vira pássaro e assobia em cima dos telhados."},
+  {"id": "regra", "texto": "Contam que, se alguém promete um presente, de manhã você vem buscar."},
+  {"id": "rapaz", "texto": "Hoje, um rapaz gritou da janela: passa amanhã!"},
+  {"id": "bate", "texto": "Você bate na porta, de xale e bengala."},
+  {"id": "bolo", "texto": "Ele já esperava, com um bolo. Sem medo nenhum."},
+  {"id": "quer", "texto": "Antes de você abrir a boca, ele diz: eu quero!"},
+  {"id": "dono", "texto": "Segundo a lenda, é assim que a sina muda de dono."},
+  {"id": "asas", "texto": "Ele quer asas. Não sabe que nunca mais vai dormir."},
+  {"id": "voto", "texto": "A sua liberdade cabe em duas palavras: então toma. Você diz?"}
+ ],
+ "descricao": "E se você nascesse como a Matinta Pereira? Um assobio no telhado, uma promessa gritada da janela e um rapaz que quer ficar com o seu lugar.",
+ "comentario_fixado": "Você DIZ ou CALA? Conta aqui. E qual criatura você quer ser no próximo?",
+ "tags": ["matinta pereira", "matinta perera", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lendas da amazônia"],
+ "musica": "misterio", "semente_musica": 79, "pergunta": ["ENTÃO TOMA?", "VOCÊ DIZ?"],
+ "capa_texto": [["VOCÊ NASCEU COMO A", [255,255,255], 92], ["MATINTA", [255,206,40], 190]], "capa": 24,
+ "sons": [{"som":"assobio","plano":"nasceu","mais":0.2,"vol":0.3},{"som":"vento","plano":"telhado","vol":0.3},{"som":"assobio","plano":"telhado","mais":1.2,"vol":0.35},{"som":"susto","plano":"grita","vol":0.15},{"som":"passos","plano":"manha","vol":0.25},{"som":"impacto","plano":"bate","mais":0.3,"vol":0.25},{"som":"impacto","plano":"quer","vol":0.2},{"som":"vento","plano":"asas","vol":0.35},{"som":"assobio","plano":"sono","vol":0.2},{"som":"tambor","plano":"voto","vol":0.3}]
+}
