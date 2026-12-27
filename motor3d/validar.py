@@ -14,6 +14,10 @@ if re.search(r"[\u2013\u2014#*@]|http", txt): E.append("fala com simbolo proibid
 feitos = [json.loads(p.read_text(encoding="utf-8")) for p in B.glob("*.json") if p.stem != nome and p.name != "fila.json"]
 if R["id"] in {x.get("id") for x in feitos}: E.append("id repetido")
 if R["tema"] in {x.get("tema") for x in feitos}: E.append("tema ja usado: " + R["tema"])
+if int(re.sub(r"\D", "", R["id"].split("-")[1]) or 0) >= 8:
+    pg = R.get("pergunta") or ["", ""]; ult = R["falas"][-1]["texto"]
+    if not (len(pg) == 2 and pg[0].startswith("A: ") and pg[1].startswith("B: ") and max(map(len, pg)) <= 17): E.append('pergunta tem que ser ["A: ...", "B: ..."], ate 14 letras cada')
+    if not re.search(r"\bA ou B\b", ult): E.append('a ultima fala tem que apresentar as saidas e terminar com "Comenta A ou B."')
 T = json.loads((B / "saida" / nome / "tempos.json").read_text(encoding="utf-8"))
 if not 24 <= T["total"] <= 52: E.append(f"duracao {T['total']}s (use 24 a 52)")
 r = subprocess.run([sys.executable, str(B / "plano.py"), nome, "4"], capture_output=True, text=True)

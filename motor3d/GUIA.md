@@ -10,6 +10,8 @@ Não altere nenhum outro arquivo. Peças novas vão dentro da sua cena.
 ## Roteiro
 - 65 a 105 palavras, frases curtas, segunda pessoa. 1ª fala: "Você nasceu como ...".
 - Conte uma HISTÓRIA com começo, virada e escolha: (1) quem você é, com o detalhe mais estranho da lenda; (2) uma regra ou poder; (3) alguém entra no seu território; (4) uma virada que o público não espera; (5) uma escolha difícil em aberto, contada de um jeito diferente dos episódios anteriores. NÃO repita a trama, o final, o elenco nem o cenário dos outros `motor3d/*.json`: leia todos antes.
+- O FINAL PEDE VOTO (os episódios de pergunta aberta tiveram muita view e nenhum comentário). A última fala apresenta DUAS saídas curtas, tentadoras e com consequência, chamadas de A e B, e termina pedindo a letra. Ex.: "A: você apaga a sua luz. B: você foge antes. Comenta A ou B." As duas têm que dividir o público: nada de resposta óbvia. A trama e o dilema continuam sendo novos em cada episódio.
+- `pergunta` = `["A: APAGA", "B: FOGE"]` (até 14 letras cada, maiúsculas). `comentario_fixado` começa com "A ou B?" e repete as duas saídas numa frase curta.
 - Lenda é lenda: "contam que", "segundo a lenda". Nada inventado como fato.
 - Proibido: sangue, morte mostrada, armas em uso, terror pesado, sexo, política, religião, humilhação, marcas, personagens de filme ou desenho, copiar outros canais. Personagens sempre originais.
 - Sem travessão, emoji, hashtag ou @ nas falas. `titulo_youtube` até 80 letras.

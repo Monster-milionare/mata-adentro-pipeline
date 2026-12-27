@@ -81,7 +81,12 @@ def cartaz(linhas):
     im = Image.new("RGBA", (W, 420)); d = ImageDraw.Draw(im); y = 10
     for t, cor, s in linhas: ft = ImageFont.truetype(FONTE, s); d.text(((W - ft.getlength(t)) / 2, y), t, font=ft, fill=cor, stroke_width=11, stroke_fill=(12, 10, 18)); y += int(s * 1.28)
     return np.asarray(im)
-FIM = cartaz([(R["pergunta"][0], (255, 255, 255), 74), (R["pergunta"][1], (255, 206, 40), 112)]) if R.get("pergunta") else None
+VOTO = bool(R.get("pergunta")) and R["pergunta"][0].startswith("A: ")   # final com voto: as duas saidas ficam na tela desde o comeco da ultima fala
+def corpo(t, m):
+    while m > 60 and ImageFont.truetype(FONTE, m).getlength(t) > W * .86: m -= 4
+    return m
+FIM = None if not R.get("pergunta") else cartaz([(R["pergunta"][0], (255, 206, 40), corpo(R["pergunta"][0], 112)), (R["pergunta"][1], (120, 225, 255), corpo(R["pergunta"][1], 112)), ("COMENTA A LETRA", (255, 255, 255), 60)] if VOTO else [(R["pergunta"][0], (255, 255, 255), 74), (R["pergunta"][1], (255, 206, 40), 112)])
+T_FIM = T["falas"][-1]["palavras"][0][1] if VOTO else T["falas"][-1]["palavras"][-1][2] - .15
 yy, xx = np.mgrid[0:H, 0:W]; vin = np.clip(1.06 - .42 * (((xx - W / 2) / (W * .75)) ** 2 + ((yy - H / 2) / (H * .72)) ** 2), .5, 1); vin = (vin * 255).astype(np.uint8)[:, :, None].repeat(3, 2)
 p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", "audio.wav", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(saida)], stdin=subprocess.PIPE)
 falta = 0; ult = None
@@ -91,7 +96,7 @@ for i in range(N):
     ult = im; fr = cv2.cvtColor(cv2.resize(im, (W, H), interpolation=cv2.INTER_LANCZOS4), cv2.COLOR_BGR2RGB); fr = cv2.multiply(fr, vin, scale=1 / 255); t = i / FPS
     for a, b, bl in BL:
         if a <= t < b: k = max([j for j, x in enumerate(bl) if x[1] - .03 <= t] or [0]); colar(fr, sprite(bl, k), 1330, min(1, (t - a) / .06 + .4))
-    if FIM is not None and t > T["falas"][-1]["palavras"][-1][2] - .15: colar(fr, FIM, 230, min(1, (t - T["falas"][-1]["palavras"][-1][2] + .15) / .2))
+    if FIM is not None and t > T_FIM: colar(fr, FIM, 200 if VOTO else 230, min(1, (t - T_FIM) / .2))
     p.stdin.write(fr.tobytes())
 p.stdin.close(); p.wait(); print("quadros:", N, "faltando:", falta)
 if falta > 6: raise SystemExit("faltam quadros demais")
