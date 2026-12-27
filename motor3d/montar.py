@@ -76,7 +76,8 @@ def colar(fr, a, y, op=1):
     h = a.shape[0]; al = a[:, :, 3]; ys = np.where(al.any(1))[0]; xs = np.where(al.any(0))[0]
     if not len(ys): return
     a = a[ys[0]:ys[-1] + 1, xs[0]:xs[-1] + 1]; R_ = fr[y + ys[0]:y + ys[-1] + 1, xs[0]:xs[-1] + 1]; al = a[:, :, 3:].astype(np.uint16) * int(op * 256) >> 8; R_[:] = ((R_ * (255 - al) + a[:, :, :3] * al) // 255).astype(np.uint8)
-BL = blocos()
+from cor import Cor
+BL = blocos(); COR = Cor(W, H, R.get("clima", "padrao"))   # comando 12: correcao de cor
 def cartaz(linhas):
     im = Image.new("RGBA", (W, 420)); d = ImageDraw.Draw(im); y = 10
     for t, cor, s in linhas: ft = ImageFont.truetype(FONTE, s); d.text(((W - ft.getlength(t)) / 2, y), t, font=ft, fill=cor, stroke_width=11, stroke_fill=(12, 10, 18)); y += int(s * 1.28)
@@ -87,7 +88,6 @@ def corpo(t, m):
     return m
 FIM = None if not R.get("pergunta") else cartaz([(R["pergunta"][0], (255, 206, 40), corpo(R["pergunta"][0], 112)), (R["pergunta"][1], (120, 225, 255), corpo(R["pergunta"][1], 112)), ("COMENTA A LETRA", (255, 255, 255), 60)] if VOTO else [(R["pergunta"][0], (255, 255, 255), 74), (R["pergunta"][1], (255, 206, 40), 112)])
 T_FIM = T["falas"][-1]["palavras"][0][1] if VOTO else T["falas"][-1]["palavras"][-1][2] - .15
-yy, xx = np.mgrid[0:H, 0:W]; vin = np.clip(1.06 - .42 * (((xx - W / 2) / (W * .75)) ** 2 + ((yy - H / 2) / (H * .72)) ** 2), .5, 1); vin = (vin * 255).astype(np.uint8)[:, :, None].repeat(3, 2)
 p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", "audio.wav", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(saida)], stdin=subprocess.PIPE)
 falta = 0; ult = None
 for i in range(N):
