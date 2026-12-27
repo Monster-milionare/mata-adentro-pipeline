@@ -25,6 +25,16 @@ Não altere nenhum outro arquivo. Peças novas vão dentro da sua cena.
 - Leve: 3 a 5 luzes por plano, sem volume, sem vidro. Emissão entre 0,3 e 1,5 (acima disso a cor lava). Nome de material é cache: para cor nova use nome novo.
 - A legenda ocupa a altura de 66% a 76% da tela: não ponha ali o que importa.
 
+## Os 12 comandos de cinema (obrigatórios em TODO episódio)
+O kit já faz sozinho em qualquer cena: ruído procedural, relevo, rugosidade e sombra de contato em todo `mat()`, luz por dentro da pele e das folhas, sombras macias, poeira no ar, desfoque de movimento e correção de cor. `mata()` já traz céu em degradê e raios de luz. O que VOCÊ precisa dirigir (assinaturas em `cinema.py`):
+- Céu: `ceu("dia"|"manha"|"tarde"|"noite")` em cena aberta que não use `mata`/`campo` (já inclui o sol e a sombra comprida). Use hora do dia diferente em pelo menos 2 cenas.
+- Reflexo: pelo menos 1 plano do episódio com espelho: `corre = agua(loc, tam)` (rio, lago; chame `corre(t)`), `poca(x, y, altura(x, y) + .03, r)` no caminho do personagem ou `piso_molhado()`.
+- Partículas com sentido: `anda = particulas("brasa"|"polen"|"neve"|"chuva"|"faisca", n, area)` e `anda(t)`. Perto de fogo, sempre brasa.
+- Luz volumétrica: `facho(de, para, r0, r1, cor, forca)` em lanterna, janela, porta aberta ou lua. Pelo menos 1 por episódio.
+- Folha, asa, tecido fino: `mat(..., luz_dentro=.35)`.
+- Movimento: ação rápida (corrida, salto, vento) borra sozinha; então use velocidade de verdade.
+- `"clima"` no JSON escolhe a cor de cinema: `noite`, `tarde`, `frio`, `claro` ou `padrao`.
+
 ## Passo a passo
 1. Leia os roteiros prontos, escolha uma criatura de `motor3d/ideias.txt` que ainda não tenha sido usada e escreva o JSON.
 2. `python motor3d/voz.py <nome>` (gera a narração e os tempos reais).

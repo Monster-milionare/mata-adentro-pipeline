@@ -3,6 +3,8 @@ A animacao e uma funcao do tempo: cada cena devolve anim(t, u) e o render chama 
 import math, random
 import bpy, bmesh
 from mathutils import Vector, noise
+import cinema
+from cinema import *
 
 sin, cos, pi = math.sin, math.cos, math.pi
 NEVOA = {"cor": (.02, .05, .09), "k": .05}
@@ -11,7 +13,7 @@ _malhas, _mats = {}, {}
 
 def limpar():
     bpy.ops.wm.read_factory_settings(use_empty=True)
-    _malhas.clear(); _mats.clear()
+    _malhas.clear(); _mats.clear(); cinema.limpar_marcas()
 
 
 def suave(a, b, x):
@@ -36,12 +38,12 @@ def _nevoa(nt, saida):
     l.new(m3.outputs[0], x.inputs[0]); l.new(saida, x.inputs[1]); l.new(e.outputs[0], x.inputs[2]); l.new(x.outputs[0], out.inputs[0])
 
 
-def mat(nome, cor, rug=.6, emis=0, bump=0, escala=8, cor2=None, sss=0, estica=None, nevoa=True, spec=.4):
+def mat(nome, cor, rug=.6, emis=0, bump=0, escala=8, cor2=None, sss=0, estica=None, nevoa=True, spec=.4, luz_dentro=0, liso=False):
     if nome in _mats: return _mats[nome]
     m = bpy.data.materials.new(nome); m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links
     b = next(x for x in n if x.type == "BSDF_PRINCIPLED"); I = b.inputs
     I["Base Color"].default_value = (*cor, 1); I["Roughness"].default_value = rug; I["Specular IOR Level"].default_value = spec
-    if sss: I["Subsurface Weight"].default_value = sss; I["Subsurface Radius"].default_value = (.2, .08, .04)
+    if sss: I["Subsurface Weight"].default_value = sss; I["Subsurface Radius"].default_value = (.2, .08, .04); I["Subsurface Scale"].default_value = .22
     if emis: I["Emission Color"].default_value = (*cor, 1); I["Emission Strength"].default_value = emis
     if bump or cor2:
         tc = n.new("ShaderNodeTexCoord"); mp = n.new("ShaderNodeMapping"); t = n.new("ShaderNodeTexNoise")
@@ -54,7 +56,10 @@ def mat(nome, cor, rug=.6, emis=0, bump=0, escala=8, cor2=None, sss=0, estica=No
         if cor2:
             r = n.new("ShaderNodeValToRGB"); e = r.color_ramp.elements; e[0].color = (*cor, 1); e[1].color = (*cor2, 1); e[0].position = .36; e[1].position = .66
             l.new(t.outputs[0], r.inputs[0]); l.new(r.outputs[0], I["Base Color"])
-    if nevoa: _nevoa(m.node_tree, b.outputs[0])
+    if not liso and emis < 1: cinema.acabamento(m, b, escala, rug, bump, .5 if sss else 1)      # comandos 1 a 4 em todo material
+    sai = cinema.translucido(m, b, cor2 or cor, luz_dentro) if luz_dentro else b.outputs[0]     # comando 8
+    if nevoa: _nevoa(m.node_tree, sai)
+    elif luz_dentro: l.new(sai, next(x for x in n if x.type == "OUTPUT_MATERIAL").inputs[0])
     _mats[nome] = m; return m
 
 
@@ -167,7 +172,7 @@ class Gente:
     def __init__(s, loc=(0, 0, 0), giro=0, esc=1, pele=(.36, .17, .085), roupa=(.05, .2, .36), calca=(.09, .07, .05), cabeca=1, pe=-1, descalco=True,
                  iris=(.09, .035, .012), brilho=0, corpo=1, nome="g", manga=True, sobr=(.018, .011, .008)):
         s.nome = nome; s.raiz = vazio(loc); s.raiz.rotation_euler = (0, 0, giro); s.raiz.scale = (esc,) * 3; s.giro = giro
-        s.pele = mat(nome + "pele", pele, .5, sss=.1); s.pano = mat(nome + "pano", roupa, .9, bump=.35, escala=30); s.calca = mat(nome + "calca", calca, .9, bump=.35, escala=30)
+        s.pele = mat(nome + "pele", pele, .46, sss=.28); s.pano = mat(nome + "pano", roupa, .9, bump=.35, escala=30); s.calca = mat(nome + "calca", calca, .9, bump=.35, escala=30)
         P = s.pele; g = corpo
         s.corpo = vazio((0, 0, .5), s.raiz)
         tubo(s.pano, [(0, 0, -.06), (0, 0, .12), (0, 0, .3), (0, 0, .47)], [.17 * g, .205 * g, .195 * g, .12], s.corpo, 10)
@@ -316,7 +321,7 @@ def arvore(x, y, r=.35, alt=9, rnd=random, cipo=True):
 
 
 def moita(x, y, esc=1, rnd=random, cor="v1"):
-    m = mat("fol" + cor, *{"v1": ((.03, .12, .03), .5), "v2": ((.07, .19, .03), .5), "v3": ((.02, .1, .08), .45)}[cor], cor2={"v1": (.07, .22, .05), "v2": (.17, .33, .06), "v3": (.05, .21, .14)}[cor], escala=4)
+    m = mat("fol" + cor, *{"v1": ((.03, .12, .03), .5), "v2": ((.07, .19, .03), .5), "v3": ((.02, .1, .08), .45)}[cor], cor2={"v1": (.07, .22, .05), "v2": (.17, .33, .06), "v3": (.05, .21, .14)}[cor], escala=4, luz_dentro=.35)
     z = altura(x, y) - .03; k = rnd.randint(9, 13)
     for i in range(k):
         s = esc * rnd.uniform(.6, 1.1); folha(m, (x, y, z), (s * rnd.uniform(.8, 1.5), s, s * rnd.uniform(1, 1.8)), (rnd.uniform(.05, .6), 0, i / k * 2 * pi + rnd.uniform(-.3, .3)))
@@ -325,7 +330,7 @@ def moita(x, y, esc=1, rnd=random, cor="v1"):
 def mata(semente, livres, nev=((.02, .05, .09), .05), arv=26, moi=60, raio=11, ceu=(.012, .03, .06), forca=1.5, sombra=0):
     """livres: [(x0,y0,x1,y1,raio)] corredores sem arvore (personagens e camera)."""
     rnd = random.Random(semente); chao()
-    w = bpy.data.worlds.new("w"); bpy.context.scene.world = w; w.use_nodes = True; bg = next(q for q in w.node_tree.nodes if q.type == "BACKGROUND"); bg.inputs[0].default_value = (*mix(ceu, nev[0], .5), 1); bg.inputs[1].default_value = forca
+    w = bpy.data.worlds.new("w"); bpy.context.scene.world = w; w.use_nodes = True; bg = next(q for q in w.node_tree.nodes if q.type == "BACKGROUND"); cinema.degrade(tuple(1.25 * c for c in mix(ceu, nev[0], .5)), tuple(.35 * c for c in ceu), forca); m_ = max(nev[0]) or 1; raios(tuple(c / m_ for c in nev[0]), min(.36, .13 + .9 * m_), semente=semente)
     def dist(x, y):
         d = 99
         for a, b, c, e, r in livres:

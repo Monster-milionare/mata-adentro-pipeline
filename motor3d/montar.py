@@ -93,11 +93,11 @@ falta = 0; ult = None
 for i in range(N):
     im = cv2.imread(str(pasta / f"{i:05d}.jpg"))
     if im is None: falta += 1; im = ult
-    ult = im; fr = cv2.cvtColor(cv2.resize(im, (W, H), interpolation=cv2.INTER_LANCZOS4), cv2.COLOR_BGR2RGB); fr = cv2.multiply(fr, vin, scale=1 / 255); t = i / FPS
+    ult = im; fr = cv2.cvtColor(cv2.resize(im, (W, H), interpolation=cv2.INTER_LANCZOS4), cv2.COLOR_BGR2RGB); fr = COR(fr); t = i / FPS
     for a, b, bl in BL:
         if a <= t < b: k = max([j for j, x in enumerate(bl) if x[1] - .03 <= t] or [0]); colar(fr, sprite(bl, k), 1330, min(1, (t - a) / .06 + .4))
     if FIM is not None and t > T_FIM: colar(fr, FIM, 200 if VOTO else 230, min(1, (t - T_FIM) / .2))
     p.stdin.write(fr.tobytes())
 p.stdin.close(); p.wait(); print("quadros:", N, "faltando:", falta)
 if falta > 6: raise SystemExit("faltam quadros demais")
-q = cv2.imread(str(pasta / f"{R.get('capa', 34):05d}.jpg")); fr = cv2.cvtColor(cv2.resize(q, (W, H), interpolation=cv2.INTER_LANCZOS4), cv2.COLOR_BGR2RGB); colar(fr, cartaz([(a, tuple(b), c) for a, b, c in R["capa_texto"]]), 1270); Image.fromarray(fr).save("capa.jpg", quality=90)
+q = cv2.imread(str(pasta / f"{R.get('capa', 34):05d}.jpg")); fr = COR(cv2.cvtColor(cv2.resize(q, (W, H), interpolation=cv2.INTER_LANCZOS4), cv2.COLOR_BGR2RGB)); colar(fr, cartaz([(a, tuple(b), c) for a, b, c in R["capa_texto"]]), 1270); Image.fromarray(fr).save("capa.jpg", quality=90)

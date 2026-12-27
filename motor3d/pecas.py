@@ -78,7 +78,7 @@ class Labareda:
 
 def campo(semente, livre=1.0, nev=((.02, .045, .085), .035), forca=1.4, estrelas=True, tufos=620, morros=True):
     r = random.Random(semente); NEVOA.update(cor=nev[0], k=nev[1]); chao((.07, .05, .02), (.05, .1, .025)); w = bpy.data.worlds.new("w"); bpy.context.scene.world = w; w.use_nodes = True
-    bg = next(q for q in w.node_tree.nodes if q.type == "BACKGROUND"); bg.inputs[0].default_value = (*nev[0], 1); bg.inputs[1].default_value = forca
+    bg = next(q for q in w.node_tree.nodes if q.type == "BACKGROUND"); cinema.degrade(tuple(min(1, 1.3 * c) for c in nev[0]), tuple(.45 * c for c in nev[0]), forca)
     g1 = mat("capim", (.06, .1, .02), .7, cor2=(.16, .19, .04), escala=5); g2 = mat("capim2", (.13, .11, .035), .7, cor2=(.26, .2, .07), escala=5)
     for i in range(tufos):
         x, y = r.uniform(-4.5, 4.5), r.uniform(-3.4, 8); d = abs(x) - livre * (1 if y < 1.5 else .5)
