@@ -2,6 +2,18 @@
  "data": "2026-12-27",
  "shorts": [
   {
+   "slot": 0,
+   "id": "152-cabra-cabriola-ela-contou-os-seus-passos",
+   "motor": "2d",
+   "publicar_em": "2026-12-27T10:00:00Z"
+  },
+  {
+   "slot": 1,
+   "id": "161-boi-da-cara-preta-a-cantiga-na-trilha",
+   "motor": "2d",
+   "publicar_em": "2026-12-27T17:10:00Z"
+  },
+  {
    "slot": 2,
    "id": "3d-05-voce-nasceu-como-o-saci",
    "motor": "3d",
@@ -14,5 +26,6 @@
    "publicar_em": "2026-12-27T22:15:00Z"
   }
  ],
- "longo": null
+ "longo": null,
+ "gerado_em": "2026-12-27T08:09:58+00:00"
 }
