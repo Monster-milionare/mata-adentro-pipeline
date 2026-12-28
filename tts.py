@@ -208,6 +208,9 @@ def synthesize_sentences(text: str, out_dir: Path, cta: bool = False, voz: str |
     cta=True marca o(s) segmento(s) como pedido de like/inscrição (render.py
     anima o botão de like/inscrição e o mascote aponta pra ele)."""
     out_dir.mkdir(parents=True, exist_ok=True)
+    ia = None
+    if voz and voz.startswith("ia:"):     # "ia:<nome>|<voz antiga>"
+        ia, _, voz = voz[3:].partition("|")
     sentences = _split_sentences(text)
     segments = []
     for i, sentence in enumerate(sentences):
@@ -227,7 +230,13 @@ def synthesize_sentences(text: str, out_dir: Path, cta: bool = False, voz: str |
         elif tom:   # voz de personagem: tom fixo (com uma variacao minima) em vez de sortear
             base = int(tom.replace("Hz", ""))
             pitch = f"{base + (4 if energica else 0):+d}Hz"
-        words = _synth_com_fallback(sentence, audio_path, rate, pitch, voz)
+        words = None
+        if ia:                            # voz propria do personagem (vozes_ia/); se nao ficar clara, cai na voz antiga
+            import voz_ia
+            words = voz_ia.falar(_limpar_para_voz(sentence), ia, audio_path, None, energica)
+            words = [tuple(w) for w in words] if words else None
+        if words is None:
+            words = _synth_com_fallback(sentence, audio_path, rate, pitch, voz)
         duration = _probe_duration(audio_path)
         if words:   # o edge-tts deixa ~0,3-0,6 s de silencio no fim de cada frase: corta logo depois da ultima palavra
             duration = min(duration, max(w[2] for w in words) + 0.12)

@@ -38,6 +38,9 @@ MASCULINAS = [("pt-BR-AntonioNeural", "+0Hz"), ("pt-BR-MacerioMultilingualNeural
               ("pt-BR-MacerioMultilingualNeural", "-5Hz"), ("pt-BR-AntonioNeural", "+7Hz")]
 FEMININAS = [("pt-BR-FranciscaNeural", "+0Hz"), ("pt-BR-ThalitaMultilingualNeural", "+3Hz"), ("pt-BR-FranciscaNeural", "+6Hz"),
              ("pt-BR-ThalitaMultilingualNeural", "-4Hz")]
+# voz propria (vozes_ia/<nome>.wav) de cada papel; papel com arquivo do mesmo nome nao precisa estar aqui
+PROPRIAS = {"guia": "pescador", "exploradora": "moca", "curupira": "saci", "matinta": "vovo", "boitata": "criatura", "boiuna": "criatura", "boto": "explorador",
+            "crianca": "menino", "cidadao": "explorador", "cidadao2": "caipira", "cidada": "ribeirinha"}
 PORTUGUESES = set()       # todos com sotaque brasileiro
 
 
@@ -88,6 +91,22 @@ class Elenco:
         return (v[0], _hz(v[1], 6)), idx + 1
 
     def voz(self, quem: str, cena: dict):
+        """-> (voz, tom). Com a voz propria do canal: "ia:<nome>|<voz antiga de reserva>"."""
+        v, tom = self._voz_antiga(quem, cena)
+        try:
+            import voz_ia
+            if quem in ("", "narrador", None):
+                nome = "narradora_ma" if any(x in v for x in ("Francisca", "Thalita")) else "narrador_ma"
+            else:
+                papel = papel_de(quem, cena, self.elenco).replace("-traje", "")
+                nome = PROPRIAS.get(papel) or (papel if voz_ia.tem(papel) else None)
+            if voz_ia.tem(nome):
+                return f"ia:{nome}|{v}", tom
+        except Exception as exc:
+            print(f"[vozes] voz propria indisponivel: {str(exc)[:80]}", flush=True)
+        return v, tom
+
+    def _voz_antiga(self, quem: str, cena: dict):
         """-> (voz, tom_Hz) para quem fala nessa cena."""
         if quem in ("", "narrador", None):
             return self.narrador
