@@ -2,7 +2,8 @@
 import asyncio, json, subprocess, sys
 from pathlib import Path
 import edge_tts
-B = Path(__file__).resolve().parent
+B = Path(__file__).resolve().parent; sys.path.insert(0, str(B.parent))
+import voz_ia
 nome = sys.argv[1]
 R = json.loads((B / f"{nome}.json").read_text(encoding="utf-8"))
 S = B / "saida" / nome; S.mkdir(parents=True, exist_ok=True)
@@ -25,7 +26,7 @@ async def fala(txt, arq, voz):
 def gravar(voz):      # a MESMA voz no video inteiro
     t, falas, ent = 0.15, [], []
     for i, f in enumerate(R["falas"]):
-        a = S / f"f{i}.mp3"; p = asyncio.run(fala(f["texto"], a, voz))
+        a = S / f"f{i}.mp3"; p = voz_ia.falar(f["texto"], voz[3:], a) if voz.startswith("ia:") else asyncio.run(fala(f["texto"], a, voz))
         if not p: return None
         fim = max(x[2] for x in p) + 0.10
         falas.append({"id": f["id"], "texto": f["texto"], "ini": round(t, 3), "fim": round(t + fim, 3), "palavras": [[w, round(t + x, 3), round(t + y, 3)] for w, x, y in p]})
@@ -33,7 +34,9 @@ def gravar(voz):      # a MESMA voz no video inteiro
     return t, falas, ent
 
 
-for voz in dict.fromkeys([R["voz"], "pt-BR-AntonioNeural", "pt-BR-FranciscaNeural", "pt-BR-ThalitaMultilingualNeural"]):
+# voz propria do canal (vozes_ia/): contador ou contadora, conforme o genero da voz escolhida no roteiro; as do edge-tts ficam de reserva
+PROPRIA = "narradora_ma" if any(x in R["voz"] for x in ("Francisca", "Thalita")) else "narrador_ma"
+for voz in dict.fromkeys([*(["ia:" + PROPRIA] if voz_ia.tem(PROPRIA) else []), R["voz"], "pt-BR-AntonioNeural", "pt-BR-FranciscaNeural", "pt-BR-ThalitaMultilingualNeural"]):
     g = gravar(voz)
     if g: print("voz:", voz); break
 else: raise SystemExit("sem voz")
