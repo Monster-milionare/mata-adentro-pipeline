@@ -35,7 +35,9 @@ def _ler(p, d):
 
 
 def indices_3d(d: date, horas: list, qtd: int = 2) -> list:
-    """Quais slots do dia sao dos episodios 3D (motor3d/): os 2 melhores horarios aprendidos, fora o da manha."""
+    """Quais slots do dia sao dos episodios 3D (motor3d/): os 2 melhores horarios aprendidos, fora o da manha. Com SO_3D, todos."""
+    if getattr(config, "SO_3D", False):
+        return list(range(len(horas)))
     try:
         import horarios
         tab = horarios.tabela(d, horarios.observacoes(horarios._ler(horarios.STATE / "videos.json", []), horarios._ler(horarios.STATE / "views.json", {}), horarios._ler(horarios.STATE / "pesos.json", {})))
@@ -45,7 +47,7 @@ def indices_3d(d: date, horas: list, qtd: int = 2) -> list:
     return sorted(sorted(range(1, len(horas)), key=nota, reverse=True)[:qtd])
 
 
-def horas_do_dia(d: date, qtd: int = 4) -> list:   # 24/12: 4 por dia = 2 em 3D + 2 em 2D
+def horas_do_dia(d: date, qtd: int = getattr(config, "SHORTS_POR_DIA", 4)) -> list:
     """[(h, m)]: 07h00 fixo (trajeto) + as melhores horas aprendidas a partir das 11h, com 2h+ de espaco."""
     ranking = []
     try:
@@ -56,11 +58,12 @@ def horas_do_dia(d: date, qtd: int = 4) -> list:   # 24/12: 4 por dia = 2 em 3D 
         ranking = sorted((h for h in tab if h >= 11), key=lambda h: (round(tab[h]["ucb"], 3), -((h * 7 + d.toordinal()) % 5)), reverse=True)
     except Exception as exc:
         print(f"[programador] horarios.py falhou ({str(exc)[:80]}): usando 12h/18h/20h")
-    escolhidas = [MANHA[0]]
+    so3d = getattr(config, "SO_3D", False)
+    escolhidas = [] if so3d else [MANHA[0]]       # so 3D: as melhores horas aprendidas (11h+), com 3h de espaco
     for h in ranking + [12, 18, 20, 22, 15]:
         if len(escolhidas) == qtd:
             break
-        if all(abs(h - x) >= 2 for x in escolhidas):
+        if all(abs(h - x) >= (3 if so3d else 2) for x in escolhidas):
             escolhidas.append(h)
     escolhidas = sorted(escolhidas)[:qtd]
     return [(h, MANHA[1] if h == MANHA[0] else MINUTOS[i % len(MINUTOS)]) for i, h in enumerate(escolhidas)]
@@ -69,6 +72,8 @@ def horas_do_dia(d: date, qtd: int = 4) -> list:   # 24/12: 4 por dia = 2 em 3D 
 def _fila_valida():
     import coerencia
     import publish
+    if getattr(config, "SO_3D", False):
+        return []                      # os roteiros 2D ficam guardados; quem agenda o 3D e o motor3d/agendar.py
     ok = []
     for c in publish.pendentes():
         r = coerencia.validar(c)
@@ -123,7 +128,9 @@ def planejar(d: date, gravar: bool = True) -> dict:
         ag["shorts"] = [s for s in ag["shorts"] if s.get("slot") != i] + [item]
         novos.append(item)
     # longo
-    if not ag.get("longo") or ag["longo"]["id"] not in pubs:
+    if getattr(config, "SO_3D", False):
+        ag["longo"] = None
+    elif not ag.get("longo") or ag["longo"]["id"] not in pubs:
         try:
             import horarios
             hl = horarios.horario_longo(d)

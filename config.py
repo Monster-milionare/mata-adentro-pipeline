@@ -40,3 +40,7 @@ SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
 SMTP_USER = os.getenv("SMTP_USER")
 SMTP_PASSWORD = os.getenv("SMTP_PASSWORD")
 NOTIFY_TO_EMAIL = os.getenv("NOTIFY_TO_EMAIL")
+
+# 28/12/2026 (Andre): o 3D faz 4x mais views por dia que o 2D (722 x 172). So 3D daqui pra frente; os roteiros 2D ficam guardados em conteudo/.
+SO_3D = True
+SHORTS_POR_DIA = 3

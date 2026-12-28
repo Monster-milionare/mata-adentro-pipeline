@@ -45,6 +45,8 @@ def eh_short(vid_id: str) -> bool:
 
 def decidir(agora=None):
     agora = (agora or datetime.now(timezone.utc)).astimezone(BRT)
+    if "SO_3D = True" in (BASE / "config.py").read_text(encoding="utf-8"):
+        return False, "so 3D: quem publica e o Programar o dia"
     pubs = _ler(BASE / "state" / "publicados.json", [])
     hoje, ultimo = 0, None
     for d in pubs:
