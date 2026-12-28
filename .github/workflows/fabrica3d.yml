@@ -38,6 +38,7 @@ jobs:
         if: github.event.inputs.nome == ''
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          SEM_VOZ_IA: "1"      # enquanto escreve, usa a voz rapida so pra medir; a voz propria entra no passo seguinte
         run: |
           if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then echo "::warning::Falta o secret CLAUDE_CODE_OAUTH_TOKEN - nada criado"; exit 0; fi
           npm install -g --silent @anthropic-ai/claude-code
@@ -55,6 +56,9 @@ jobs:
           except Exception: print('sem json:', t[:600])
           PY
           exit $COD
+      - name: Vozes proprias (se falhar, a voz antiga entra no lugar)
+        continue-on-error: true
+        run: sudo apt-get install -y -qq sox >/dev/null; pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q qwen-tts==0.1.1 soundfile faster-whisper
       - name: Conferir e dividir o render
         id: c
         env:
@@ -63,7 +67,7 @@ jobs:
           N="$PEDIDO"; [ -z "$N" ] && [ -f motor3d/fila_nome.txt ] && N=$(tr -d '[:space:]' < motor3d/fila_nome.txt)
           if [ -z "$N" ]; then echo "nada a fazer"; exit 0; fi
           echo "$N" | grep -qE '^[a-z0-9_]+$' || { echo "nome invalido"; exit 1; }
-          [ -f "motor3d/saida/$N/voz.wav" ] || python motor3d/voz.py "$N"
+          python motor3d/voz.py "$N" || [ -f "motor3d/saida/$N/voz.wav" ]
           python motor3d/validar.py "$N"
           P=$(python motor3d/plano.py "$N" 18); echo "$P" >> "$GITHUB_OUTPUT"; echo "nome=$N" >> "$GITHUB_OUTPUT"
           mkdir -p ep/saida && cp "motor3d/$N.json" "motor3d/cena_$(python3 -c "import json;print(json.load(open('motor3d/$N.json'))['cena'])").py" ep/ && cp -r "motor3d/saida/$N" ep/saida/
