@@ -1,31 +1,18 @@
 {
- "data": "2026-12-27",
+ "data": "2026-12-28",
  "shorts": [
   {
-   "slot": 0,
-   "id": "152-cabra-cabriola-ela-contou-os-seus-passos",
-   "motor": "2d",
-   "publicar_em": "2026-12-27T10:00:00Z"
-  },
-  {
-   "slot": 1,
-   "id": "161-boi-da-cara-preta-a-cantiga-na-trilha",
-   "motor": "2d",
-   "publicar_em": "2026-12-27T17:10:00Z"
-  },
-  {
    "slot": 2,
-   "id": "3d-05-voce-nasceu-como-o-saci",
+   "id": "3d-07-voce-nasceu-como-o-lobisomem",
    "motor": "3d",
-   "publicar_em": "2026-12-27T19:05:00Z"
+   "publicar_em": "2026-12-28T22:05:00Z"
   },
   {
    "slot": 3,
-   "id": "3d-06-voce-nasceu-como-a-matinta",
+   "id": "3d-08-voce-nasceu-como-a-pisadeira",
    "motor": "3d",
-   "publicar_em": "2026-12-27T22:15:00Z"
+   "publicar_em": "2026-12-29T00:15:00Z"
   }
  ],
- "longo": null,
- "gerado_em": "2026-12-27T18:57:25+00:00"
+ "longo": null
 }

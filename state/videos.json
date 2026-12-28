@@ -1302,5 +1302,21 @@
   "estilo": "aquarela",
   "formato": "escolha",
   "publicado_em": "2026-12-27T17:10:00Z"
+ },
+ {
+  "video_id": "uviVaT8xvyY",
+  "item_id": "3d-07-voce-nasceu-como-o-lobisomem",
+  "titulo": "Você nasceu como o Lobisomem",
+  "estilo": "3d",
+  "formato": "nasceu3d",
+  "publicado_em": "2026-12-28T22:05:00Z"
+ },
+ {
+  "video_id": "nQ4nptX9nkU",
+  "item_id": "3d-08-voce-nasceu-como-a-pisadeira",
+  "titulo": "Você nasceu como a Pisadeira",
+  "estilo": "3d",
+  "formato": "nasceu3d",
+  "publicado_em": "2026-12-29T00:15:00Z"
  }
 ]
