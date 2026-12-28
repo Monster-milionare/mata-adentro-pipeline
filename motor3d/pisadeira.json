@@ -1,0 +1,21 @@
+{
+ "id": "3d-08-voce-nasceu-como-a-pisadeira", "cena": "pisadeira", "tema": "pisadeira",
+ "titulo": "Você nasceu como a Pisadeira",
+ "titulo_youtube": "Você nasceu como a PISADEIRA 🌙 e ele pediu pra ser acordado",
+ "voz": "pt-BR-FranciscaNeural", "tom": "-3Hz", "ritmo": "+15%", "clima": "noite",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como a Pisadeira."},
+  {"id": "corpo", "texto": "Magra, de unhas enormes e queixo pontudo. Contam que você mora nos telhados."},
+  {"id": "regra", "texto": "Quem janta demais e dorme de barriga pra cima, você pisa no peito."},
+  {"id": "janta", "texto": "Hoje, um rapaz comeu três pratos de feijoada. E deitou olhando pro teto."},
+  {"id": "bilhete", "texto": "Do lado da cama tem um bilhete: dona Pisadeira, tenho prova às sete. Me acorda."},
+  {"id": "alarme", "texto": "O despertador toca. O galo grita. Ele nem se mexe."},
+  {"id": "voto", "texto": "A: você pisa, e amanhã o bairro inteiro quer hora marcada. B: você vai embora, e ele perde a prova. Comenta A ou B."}
+ ],
+ "descricao": "E se você nascesse como a Pisadeira? Um telhado, uma feijoada caprichada e um rapaz que resolveu usar você como despertador.",
+ "comentario_fixado": "A ou B? A: pisa e vira despertador do bairro. B: vai embora e ele perde a prova.",
+ "tags": ["pisadeira", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda da pisadeira"],
+ "musica": "misterio", "semente_musica": 103, "pergunta": ["A: PISA", "B: VAI EMBORA"],
+ "capa_texto": [["VOCÊ NASCEU COMO A", [255,255,255], 92], ["PISADEIRA", [255,206,40], 165]], "capa": 24,
+ "sons": [{"som":"vento","plano":"nasceu","vol":0.25},{"som":"vento","plano":"telhado","vol":0.3},{"som":"passos","plano":"unhas","vol":0.25},{"som":"impacto","plano":"pisa","mais":0.4,"vol":0.2},{"som":"susto","plano":"deita","vol":0.15},{"som":"tambor","plano":"bilhete","vol":0.2},{"som":"impacto","plano":"alarme","vol":0.2},{"som":"tambor","plano":"voto","vol":0.3}]
+}
