@@ -28,7 +28,7 @@ def pendentes(posts, pubs, agora):
 def legenda(c, credito):
     tag = re.sub(r"\W", "", c["tema"].casefold())
     return "\n\n".join(x for x in [c["titulo_youtube"], c["descricao"], "👇 " + c["comentario_fixado"], "Segue pra não perder: aqui a criatura é você.",
-        "🎵 " + credito.strip() if credito.strip() else "", f"#{tag} #folclorebrasileiro #lendasbrasileiras #animacao3d #folclore"] if x)[:2150]
+        "🎵 " + credito.strip() if credito.strip() else "", f"#{tag} #folclorebrasileiro #lendasbrasileiras #animacao3d #reels"] if x)[:2150]
 
 def main():
     tk, ig = os.environ.get("IG_ACCESS_TOKEN", "").strip(), os.environ.get("IG_USER_ID", "").strip()
