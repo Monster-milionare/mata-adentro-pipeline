@@ -1,0 +1,21 @@
+{
+ "id": "3d-10-voce-nasceu-como-a-mae-do-ouro", "cena": "maedoouro", "tema": "maedoouro",
+ "titulo": "Você nasceu como a Mãe do Ouro",
+ "titulo_youtube": "Você nasceu como a MÃE DO OURO ✨ e o tesouro está sob a casa dele",
+ "voz": "pt-BR-FranciscaNeural", "tom": "-2Hz", "ritmo": "+15%", "clima": "noite",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como a Mãe do Ouro."},
+  {"id": "bola", "texto": "Uma bola de fogo dourado que cruza o céu. E contam que, onde você cai, tem ouro enterrado."},
+  {"id": "regra", "texto": "Mas quem tem olho grande, você engana."},
+  {"id": "homem", "texto": "Numa tarde, um homem sobe a serra atrás de você, com uma pá."},
+  {"id": "voa", "texto": "Você voa em círculos. Ele não desiste. Até que você para em cima do ouro."},
+  {"id": "casa", "texto": "Só que o ouro está debaixo da casa dele. A casa que a mãe dele construiu."},
+  {"id": "voto", "texto": "A: você brilha, ele fica rico e a casa vem abaixo. B: você apaga, e ele nunca descobre. Comenta A ou B."}
+ ],
+ "descricao": "E se você nascesse como a Mãe do Ouro? Uma bola de luz que mostra tesouros, um homem com uma pá e uma surpresa bem debaixo da casa dele.",
+ "comentario_fixado": "A ou B? A: brilha, ele fica rico e a casa cai. B: apaga e ele nunca descobre.",
+ "tags": ["mãe do ouro", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda da mãe do ouro"],
+ "musica": "misterio", "semente_musica": 131, "pergunta": ["A: BRILHA", "B: APAGA"],
+ "capa_texto": [["VOCÊ NASCEU COMO A", [255,255,255], 92], ["MÃE DO OURO", [255,206,40], 140]], "capa": 24,
+ "sons": [{"som":"fogo","plano":"nasceu","vol":0.2},{"som":"vento","plano":"cruza","vol":0.4},{"som":"impacto","plano":"cai","mais":0.6,"vol":0.25},{"som":"susto","plano":"engana","vol":0.15},{"som":"passos","plano":"sobe","vol":0.35},{"som":"vento","plano":"circulos","vol":0.3},{"som":"tambor","plano":"para","vol":0.25},{"som":"impacto","plano":"casa","vol":0.25},{"som":"vento","plano":"mae","vol":0.15},{"som":"impacto","plano":"brilha","mais":0.3,"vol":0.3},{"som":"tambor","plano":"voto","vol":0.3}]
+}
