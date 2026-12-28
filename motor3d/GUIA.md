@@ -35,6 +35,9 @@ O kit já faz sozinho em qualquer cena: ruído procedural, relevo, rugosidade e 
 - Movimento: ação rápida (corrida, salto, vento) borra sozinha; então use velocidade de verdade.
 - `"clima"` no JSON escolhe a cor de cinema: `noite`, `tarde`, `frio`, `claro` ou `padrao`.
 
+## Parte 2 (o público manda)
+Antes de escolher uma criatura nova, veja `state/votos.json` e `motor3d/ideias.txt`: se a 1ª linha das ideias começar com `PARTE 2:`, faça essa continuação (mesma criatura, 1ª fala "Vocês escolheram ...", consequência divertida e uma escolha nova) e apague a linha.
+
 ## Passo a passo
 1. Leia os roteiros prontos, escolha uma criatura de `motor3d/ideias.txt` que ainda não tenha sido usada e escreva o JSON.
 2. `python motor3d/voz.py <nome>` (gera a narração e os tempos reais).
