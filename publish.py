@@ -28,7 +28,11 @@ def _renderizar(c, saida, estilo):
 
 PUB = config.STATE_DIR / "publicados.json"
 VIDEOS = config.STATE_DIR / "videos.json"
-HASHTAGS = "#shorts #lendasbrasileiras #folclore #curupira #saci #mitos #brasil #voceDecide"
+def hashtags(c):
+    """As 3 primeiras aparecem em cima do titulo no YouTube: a criatura do video vem primeiro (nunca a de outro video)."""
+    import re
+    bicho = re.sub(r"\W", "", str(c.get("tema") or (c.get("tags") or ["folclore"])[0]).casefold())
+    return f"#{bicho} #folclorebrasileiro #lendasbrasileiras #animacao3d #shorts"
 
 
 class CotaEsgotada(Exception):
@@ -112,7 +116,7 @@ def _descricao(c: dict) -> str:
     cred = ""
     if c.get("_creditos_musica"):
         cred = "\n\nMúsica:\n" + "\n".join(dict.fromkeys(c["_creditos_musica"]))
-    return (topo + (f"{fixo}\n\n" if fixo else "") + f"{c['descricao']}\n\nSe inscreva no Mata Adentro: as lendas do Brasil, e quem decide o caminho é você.\nComente A ou B: a opção mais votada vira o próximo vídeo!\n\nDramatização baseada no folclore brasileiro; as versões das lendas variam de região para região.{cred}\n\n{HASHTAGS}")
+    return (topo + (f"{fixo}\n\n" if fixo else "") + f"{c['descricao']}\n\nSe inscreva no Mata Adentro: as lendas do Brasil, e quem decide o caminho é você.\nComente A ou B: a opção mais votada vira o próximo vídeo!\n\nDramatização baseada no folclore brasileiro; as versões das lendas variam de região para região.{cred}\n\n{hashtags(c)}")
 
 
 def _enviar_youtube(video: Path, c: dict, publicar_em: str | None = None) -> str:
