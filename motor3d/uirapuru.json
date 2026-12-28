@@ -1,0 +1,22 @@
+{
+ "id": "3d-09-voce-nasceu-como-o-uirapuru", "cena": "uirapuru", "tema": "uirapuru",
+ "titulo": "Você nasceu como o Uirapuru",
+ "titulo_youtube": "Você nasceu como o UIRAPURU 🐦 e ela trouxe uma gaiola",
+ "voz": "pt-BR-FranciscaNeural", "tom": "+1Hz", "ritmo": "+15%", "clima": "claro",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como o Uirapuru."},
+  {"id": "pequeno", "texto": "Pequeno e marrom. Mas contam que, quando você canta, a mata inteira cala o bico."},
+  {"id": "regra", "texto": "Segundo a lenda, quem ouve pode fazer um pedido."},
+  {"id": "moca", "texto": "Hoje, uma moça chegou com uma gaiola. Você se esconde."},
+  {"id": "foto", "texto": "Só que ela deixa a porta aberta. Dentro, tem a foto de uma avó."},
+  {"id": "avo", "texto": "A avó esqueceu o nome de todo mundo. Menos o seu canto."},
+  {"id": "pede", "texto": "E a moça pede: canta pra ela. Todo dia. Lá em casa."},
+  {"id": "voto", "texto": "A: você vai, e a mata nunca mais escuta você. B: você fica, e a avó esquece até a neta. Comenta A ou B."}
+ ],
+ "descricao": "E se você nascesse como o Uirapuru? Um canto que cala a mata inteira, uma moça com uma gaiola aberta e uma avó que só lembra da sua música.",
+ "comentario_fixado": "A ou B? A: vai cantar pra avó e a mata não te escuta mais. B: fica na mata e a avó esquece até a neta.",
+ "tags": ["uirapuru", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda do uirapuru", "lendas da amazônia"],
+ "musica": "misterio", "semente_musica": 117, "pergunta": ["A: VAI", "B: FICA"],
+ "capa_texto": [["VOCÊ NASCEU COMO O", [255,255,255], 92], ["UIRAPURU", [255,206,40], 175]], "capa": 24,
+ "sons": [{"som":"assobio","plano":"nasceu","mais":0.2,"vol":0.25},{"som":"vento","plano":"pequeno","vol":0.2},{"som":"assobio","plano":"cala","vol":0.35},{"som":"assobio","plano":"regra","mais":0.4,"vol":0.2},{"som":"passos","plano":"moca","vol":0.3},{"som":"susto","plano":"esconde","vol":0.15},{"som":"impacto","plano":"foto","vol":0.18},{"som":"vento","plano":"avo","vol":0.15},{"som":"assobio","plano":"canto","vol":0.2},{"som":"tambor","plano":"pede","vol":0.2},{"som":"tambor","plano":"voto","vol":0.3}]
+}
