@@ -1,4 +1,4 @@
-"""python motor3d/fila.py -> precisa=true|false: ainda falta episodio 3D pronto? (estoque alvo: 6 = 2 dias)"""
+"""python motor3d/fila.py -> precisa=true|false: ainda falta episodio 3D pronto? (estoque alvo: 4; era 6 com 3 por dia)"""
 import json, subprocess
 from pathlib import Path
 B = Path(__file__).resolve().parent
@@ -14,4 +14,4 @@ def prontos():
             if c.get("id") and c["id"] not in pub: out.append((c["id"], a[:-4]))
     return sorted(out)
 if __name__ == "__main__":
-    p = prontos(); print("precisa=" + ("true" if len(p) < 6 else "false"))
+    p = prontos(); print("precisa=" + ("true" if len(p) < 4 else "false"))
