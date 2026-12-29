@@ -1,0 +1,23 @@
+{
+ "id": "3d-15-voce-nasceu-como-o-cobra-norato", "cena": "cobranorato", "tema": "cobranorato",
+ "titulo": "Você nasceu como o Cobra Norato",
+ "titulo_youtube": "Você nasceu como o COBRA NORATO 🐍 e guardaram a sua pele. A ou B?",
+ "voz": "pt-BR-AntonioNeural", "tom": "-2Hz", "ritmo": "+16%", "clima": "noite",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como o Cobra Norato."},
+  {"id": "cobra", "texto": "De dia, você é uma cobra enorme no rio."},
+  {"id": "moco", "texto": "Contam que, de noite, você larga a pele na beira e vira um rapaz."},
+  {"id": "festa", "texto": "Aí você vai dançar. Mas volta antes do galo cantar."},
+  {"id": "moca", "texto": "Hoje, na festa, uma moça reparou que o seu chapéu pinga água."},
+  {"id": "segue", "texto": "Ela seguiu você e achou a pele."},
+  {"id": "virada", "texto": "Só que ela não grita. Ela junta lenha."},
+  {"id": "fogo", "texto": "Segundo a lenda, se a pele queimar, você vira gente para sempre."},
+  {"id": "voto", "texto": "A: você deixa queimar, e nunca mais volta ao rio. B: você salva a pele, e ela nunca mais dança com você. Comenta A ou B."}
+ ],
+ "descricao": "E se você nascesse como o Cobra Norato? Cobra no rio de dia, rapaz na festa de noite. Até alguém achar a sua pele na beira.",
+ "comentario_fixado": "A ou B? A: queima a pele e perde o rio. B: salva a pele e perde a moça.",
+ "tags": ["cobra norato", "folclore brasileiro", "lendas da amazônia", "animação 3d", "voce nasceu como", "lenda do cobra norato", "lendas brasileiras"],
+ "musica": "misterio", "semente_musica": 181, "pergunta": ["A: QUEIMA", "B: SALVA"],
+ "capa_texto": [["VOCÊ NASCEU COMO O", [255,255,255], 92], ["COBRA NORATO", [255,206,40], 130]], "capa": 24,
+ "sons": [{"som":"vento","plano":"nasceu","vol":0.2},{"som":"rugido","plano":"cobra","vol":0.12},{"som":"impacto","plano":"pele","vol":0.18},{"som":"tambor","plano":"festa","vol":0.3},{"som":"susto","plano":"pinga","vol":0.15},{"som":"passos","plano":"segue","vol":0.3},{"som":"passos","plano":"lenha","vol":0.2},{"som":"fogo","plano":"fogo","vol":0.3},{"som":"tambor","plano":"voto_a","vol":0.3},{"som":"vento","plano":"voto_b","vol":0.25}]
+}
