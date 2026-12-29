@@ -1334,5 +1334,29 @@
   "estilo": "sepia",
   "formato": "escolha",
   "publicado_em": "2026-12-28T10:00:00Z"
+ },
+ {
+  "video_id": "e28WhDtfjE0",
+  "item_id": "3d-09-voce-nasceu-como-o-uirapuru",
+  "titulo": "Você nasceu como o Uirapuru",
+  "estilo": "3d",
+  "formato": "nasceu3d",
+  "publicado_em": "2026-12-29T17:00:00Z"
+ },
+ {
+  "video_id": "PwnmI0FfLzc",
+  "item_id": "3d-10-voce-nasceu-como-a-mae-do-ouro",
+  "titulo": "Você nasceu como a Mãe do Ouro",
+  "estilo": "3d",
+  "formato": "nasceu3d",
+  "publicado_em": "2026-12-29T20:10:00Z"
+ },
+ {
+  "video_id": "BWx0cI92rMU",
+  "item_id": "3d-11-voce-nasceu-como-o-urutau",
+  "titulo": "Você nasceu como o Urutau",
+  "estilo": "3d",
+  "formato": "nasceu3d",
+  "publicado_em": "2026-12-29T23:05:00Z"
  }
 ]
