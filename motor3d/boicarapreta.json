@@ -1,0 +1,23 @@
+{
+ "id": "3d-12-voce-nasceu-como-o-boi-da-cara-preta", "cena": "boicarapreta", "tema": "boicarapreta",
+ "titulo": "Você nasceu como o Boi da Cara Preta",
+ "titulo_youtube": "Você nasceu como o BOI DA CARA PRETA 🐮 e a menina não teve medo",
+ "voz": "pt-BR-AntonioNeural", "tom": "-3Hz", "ritmo": "+16%", "clima": "noite",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como o Boi da Cara Preta."},
+  {"id": "cantiga", "texto": "Contam que você mora dentro de uma cantiga de ninar."},
+  {"id": "regra", "texto": "Cantou seu nome, você tem que ir. E assustar quem não dorme."},
+  {"id": "mae", "texto": "Hoje, uma mãe cansada cantou."},
+  {"id": "janela", "texto": "Você enfia a cara na janela e solta um mugido."},
+  {"id": "capim", "texto": "Só que a menina não chora. Ela já separou capim pra você."},
+  {"id": "sono", "texto": "E quem cai no sono é a mãe."},
+  {"id": "pede", "texto": "A menina abraça o seu focinho e pede: agora canta pra mim."},
+  {"id": "voto", "texto": "A: você canta, e a mãe acorda com um boi no quarto. B: você sai de fininho, e a menina te chama toda noite. Comenta A ou B."}
+ ],
+ "descricao": "E se você nascesse como o Boi da Cara Preta? Uma cantiga de ninar, uma mãe cansada e uma menina que não tem medo de careta.",
+ "comentario_fixado": "A ou B? A: canta e acorda a mãe. B: sai de fininho e ela te chama toda noite.",
+ "tags": ["boi da cara preta", "folclore brasileiro", "cantiga de ninar", "animação 3d", "voce nasceu como", "lendas brasileiras"],
+ "musica": "misterio", "semente_musica": 151, "pergunta": ["A: CANTA", "B: SAI"],
+ "capa_texto": [["VOCÊ NASCEU COMO O", [255,255,255], 92], ["BOI DA CARA PRETA", [255,206,40], 104]], "capa": 24,
+ "sons": [{"som":"vento","plano":"nasceu","vol":0.2},{"som":"passos","plano":"regra","vol":0.4},{"som":"tambor","plano":"susto","vol":0.25},{"som":"susto","plano":"mugido","vol":0.18},{"som":"vento","plano":"sono","vol":0.15},{"som":"tambor","plano":"voto_a","vol":0.25},{"som":"passos","plano":"voto_b","vol":0.25}]
+}
