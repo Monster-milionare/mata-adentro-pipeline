@@ -1,0 +1,23 @@
+{
+ "id": "3d-13-voce-nasceu-como-a-boiuna", "cena": "boiuna", "tema": "boiuna",
+ "titulo": "Você nasceu como a Boiúna",
+ "titulo_youtube": "Você nasceu como a BOIÚNA, a cobra que finge ser navio. A ou B? #shorts",
+ "voz": "pt-BR-AntonioNeural", "tom": "-5Hz", "ritmo": "+16%",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como a Boiúna."},
+  {"id": "cobra", "texto": "Uma cobra preta, maior que o rio é fundo."},
+  {"id": "navio", "texto": "Contam que, de noite, você vira um navio todo iluminado."},
+  {"id": "regra", "texto": "Quem chega perto, vê que não tem ninguém a bordo."},
+  {"id": "canoa", "texto": "Hoje, no temporal, uma canoa veio atrás das suas luzes."},
+  {"id": "pai", "texto": "O pai não foge. Ele acena, feliz."},
+  {"id": "febre", "texto": "Ele acha que você é o socorro. O filho dele está ardendo em febre."},
+  {"id": "porto", "texto": "O porto é longe. E lá todo mundo vai estar olhando."},
+  {"id": "voto", "texto": "A: você leva os dois, e a cidade descobre o seu segredo. B: você afunda, e eles ficam no escuro. Comenta A ou B."}
+ ],
+ "descricao": "E se você nascesse como a Boiúna? Segundo a lenda, uma cobra enorme dos rios da Amazônia que aparece como um navio iluminado. Nesta noite, alguém acha que você é o socorro.",
+ "comentario_fixado": "A ou B? Levar os dois e revelar o segredo, ou afundar e deixar os dois no escuro?",
+ "tags": ["boiúna", "cobra grande", "folclore brasileiro", "lendas da amazônia", "animação 3d", "voce nasceu como", "navio fantasma"],
+ "musica": "misterio", "semente_musica": 61, "clima": "frio", "pergunta": ["A: LEVA", "B: AFUNDA"],
+ "capa_texto": [["VOCÊ NASCEU COMO A", [255,255,255], 92], ["BOIÚNA", [255,206,40], 190]], "capa": 24,
+ "sons": [{"som":"rugido","plano":"nasceu","mais":0.2,"vol":0.14},{"som":"vento","plano":"cobra","vol":0.3},{"som":"impacto","plano":"navio","mais":0.1,"vol":0.25},{"som":"susto","plano":"regra","mais":0.3,"vol":0.18},{"som":"vento","plano":"canoa","vol":0.45},{"som":"tambor","plano":"febre","mais":0.2,"vol":0.25},{"som":"vento","plano":"porto","vol":0.25},{"som":"tambor","plano":"voto","vol":0.25}]
+}
