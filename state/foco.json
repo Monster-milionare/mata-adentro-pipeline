@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 07:59 UTC",
+ "atualizado": "29/12/2026 08:13 UTC",
  "tema_peso": {
   "generico": 0.941,
   "iara": 0.834,
@@ -10,9 +10,9 @@
   "boitata": 1.324,
   "urutau": 1.046,
   "cabeca-de-cuia": 0.982,
-  "anhanga": 1.207,
+  "anhanga": 1.206,
   "mula-sem-cabeca": 1.233,
-  "lobisomem": 1.4,
+  "lobisomem": 1.357,
   "corpo-seco": 0.838,
   "uirapuru": 0.901,
   "minhocao": 0.832,
@@ -28,13 +28,13 @@
   "porca-dos-sete-leitoes": 1.08,
   "pai-do-mato": 0.769,
   "cuca": 0.661,
-  "cabra-cabriola": 1.319,
-  "comadre-fulozinha": 1.495,
+  "cabra-cabriola": 1.293,
+  "comadre-fulozinha": 1.297,
   "carro-de-boi": 0.864,
   "romaozinho": 0.874,
   "sino-da-lagoa": 0.881,
   "maria-caninana": 0.711,
-  "saci": 1.162,
+  "saci": 1.158,
   "mani-mandioca": 0.738,
   "curupira": 0.908,
   "batatao": 0.73,
@@ -42,7 +42,7 @@
   "chibamba": 0.748,
   "rasga-mortalha": 0.82,
   "jurupari": 0.731,
-  "pirarucu": 1.077,
+  "pirarucu": 1.073,
   "tutu-maramba": 1.177,
   "procissao-das-almas": 0.745,
   "alamoa": 0.737,
@@ -52,9 +52,9 @@
   "galinha-de-ouro": 1.117,
   "bradador": 0.987,
   "papa-figo": 0.788,
-  "boto": 1.117,
+  "boto": 1.314,
   "gorjala": 1.218,
-  "ao-ao": 1.193,
+  "ao-ao": 1.192,
   "negro-dagua": 0.683,
   "tapire-iauara": 1.235,
   "unhudo": 0.926,
@@ -70,26 +70,30 @@
   "trovoada": 0.755,
   "boi-vaquim": 0.891,
   "acaua": 0.887,
-  "bumba-meu-boi": 1.13,
+  "bumba-meu-boi": 1.133,
   "arco-iris": 0.929,
-  "chupa-cabra": 1.044,
+  "chupa-cabra": 1.045,
   "bruxa": 1.237,
   "arranca-lingua": 1.061,
-  "parintins": 1.25,
+  "parintins": 1.252,
   "folia-de-reis": 0.718,
   "labatut": 0.755,
   "vassoura": 0.738,
   "cobra-duas-cabecas": 0.825,
-  "bicho-papao": 1.171,
-  "curacanga": 1.178,
-  "quibungo": 0.913,
-  "pisadeira": 0.691,
-  "jaci-jatere": 0.833,
-  "bernuncia": 0.675
+  "bicho-papao": 1.172,
+  "curacanga": 1.167,
+  "quibungo": 0.889,
+  "pisadeira": 0.687,
+  "jaci-jatere": 0.803,
+  "bernuncia": 0.673
  },
  "formato_peso": {
   "escolha": 1.0
  },
- "alertas": [],
- "tarefas": []
+ "alertas": [
+  "ESTOQUE total de roteiros liberados: 7 (meta >= 8)."
+ ],
+ "tarefas": [
+  "Escrever mais roteiros (temas novos, cenarios novos) ate ter pelo menos 8 liberados."
+ ]
 }

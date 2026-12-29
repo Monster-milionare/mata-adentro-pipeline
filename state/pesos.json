@@ -1,18 +1,18 @@
 {
  "estilos": {
-  "epico": 0.884,
-  "sepia": 1.099,
-  "neon": 0.973,
-  "aquarela": 0.773,
-  "noir": 0.909,
+  "epico": 0.882,
+  "sepia": 1.089,
+  "neon": 0.965,
+  "aquarela": 0.833,
+  "noir": 0.884,
   "3d": 2.5
  },
  "formatos": {
-  "escolha": 0.927,
+  "escolha": 0.924,
   "nasceu3d": 2.5
  },
- "amostra": 160,
- "media_views_dia": 186.0,
- "atualizado": "2026-12-28T07:59+00:00",
+ "amostra": 164,
+ "media_views_dia": 186.6,
+ "atualizado": "2026-12-29T08:13+00:00",
  "fonte_views": "api-chave"
 }
