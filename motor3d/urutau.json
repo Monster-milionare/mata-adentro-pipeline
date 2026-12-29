@@ -1,0 +1,23 @@
+{
+ "id": "3d-11-voce-nasceu-como-o-urutau", "cena": "urutau", "tema": "urutau",
+ "titulo": "Você nasceu como o Urutau",
+ "titulo_youtube": "Você nasceu como o URUTAU 🦉 e um menino se escondeu do seu lado",
+ "voz": "pt-BR-AntonioNeural", "tom": "-2Hz", "ritmo": "+16%", "clima": "noite",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como o Urutau."},
+  {"id": "galho", "texto": "Uma ave que finge ser galho. E contam que você enxerga de olhos fechados."},
+  {"id": "regra", "texto": "Parado, ninguém te acha."},
+  {"id": "menino", "texto": "Hoje, um menino veio se esconder do seu lado."},
+  {"id": "conta", "texto": "Ele espera os amigos e conta. Cem. Quinhentos. Mil."},
+  {"id": "virada", "texto": "Só que os amigos foram jantar."},
+  {"id": "mae", "texto": "Já é noite. A mãe dele chama, no caminho errado."},
+  {"id": "grito", "texto": "Segundo a lenda, seu grito parece choro de gente."},
+  {"id": "voto", "texto": "A: você grita, ela acha o filho, e ele nunca mais volta, com medo. B: você cala, ganha um amigo, e a mãe procura até amanhecer. Comenta A ou B."}
+ ],
+ "descricao": "E se você nascesse como o Urutau? Uma ave que finge ser galho, um menino esperando no esconderijo e uma mãe procurando no caminho errado.",
+ "comentario_fixado": "A ou B? A: grita e ele nunca mais volta. B: cala e a mãe procura até amanhecer.",
+ "tags": ["urutau", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda do urutau"],
+ "musica": "misterio", "semente_musica": 139, "pergunta": ["A: GRITA", "B: CALA"],
+ "capa_texto": [["VOCÊ NASCEU COMO O", [255,255,255], 92], ["URUTAU", [255,206,40], 190]], "capa": 24,
+ "sons": [{"som":"vento","plano":"nasceu","vol":0.25},{"som":"vento","plano":"galho","vol":0.2},{"som":"passos","plano":"menino","vol":0.35},{"som":"tambor","plano":"jantar","vol":0.2},{"som":"vento","plano":"noite","vol":0.3},{"som":"passos","plano":"mae","vol":0.3},{"som":"susto","plano":"grito","mais":0.3,"vol":0.18},{"som":"tambor","plano":"voto_a","vol":0.3},{"som":"vento","plano":"voto_b","vol":0.2}]
+}
