@@ -1,0 +1,22 @@
+{
+ "id": "3d-14-voce-nasceu-como-a-vitoria-regia", "cena": "vitoriaregia", "tema": "vitoriaregia",
+ "titulo": "Você nasceu como a Vitória-Régia",
+ "titulo_youtube": "Você nasceu como a VITÓRIA-RÉGIA 🌸 só abre de noite. A ou B? #shorts",
+ "voz": "pt-BR-FranciscaNeural", "tom": "+0Hz", "ritmo": "+14%", "clima": "noite",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como a Vitória-Régia."},
+  {"id": "lenda", "texto": "Contam que você era uma moça que queria virar estrela. A Lua transformou você em flor."},
+  {"id": "regra", "texto": "Uma estrela da água, que só abre de noite."},
+  {"id": "sapo", "texto": "Hoje, um sapinho subiu na sua folha."},
+  {"id": "garca", "texto": "Atrás dele veio uma garça faminta. Você fecha a flor com ele dentro."},
+  {"id": "lua", "texto": "Só que a Lua voltou. Ela veio buscar você para o céu. É sua única chance."},
+  {"id": "abre", "texto": "Para ir, você precisa abrir. E a garça ainda está esperando."},
+  {"id": "voto", "texto": "A: você vira estrela, e o sapinho fica sozinho. B: você fica fechada, e nunca mais sobe. Comenta A ou B."}
+ ],
+ "descricao": "E se você nascesse como a Vitória-Régia? Segundo a lenda, uma moça que sonhava em ser estrela virou a flor das águas. Nesta noite, a Lua voltou.",
+ "comentario_fixado": "A ou B? Virar estrela e deixar o sapinho, ou ficar fechada e nunca mais subir?",
+ "tags": ["vitória-régia", "folclore brasileiro", "lendas da amazônia", "animação 3d", "voce nasceu como", "lenda da vitória-régia", "lendas brasileiras"],
+ "musica": "misterio", "semente_musica": 167, "pergunta": ["A: ESTRELA", "B: FICA"],
+ "capa_texto": [["VOCÊ NASCEU COMO A", [255,255,255], 92], ["VITÓRIA-RÉGIA", [255,206,40], 130]], "capa": 24,
+ "sons": [{"som":"vento","plano":"nasceu","vol":0.18},{"som":"impacto","plano":"vira","mais":0.1,"vol":0.2},{"som":"passos","plano":"sapo","vol":0.2},{"som":"susto","plano":"garca","mais":0.2,"vol":0.2},{"som":"impacto","plano":"fecha","vol":0.22},{"som":"vento","plano":"lua","vol":0.3},{"som":"tambor","plano":"abre","vol":0.25},{"som":"tambor","plano":"voto","vol":0.3}]
+}
