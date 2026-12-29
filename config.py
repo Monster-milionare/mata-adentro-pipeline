@@ -43,4 +43,4 @@ NOTIFY_TO_EMAIL = os.getenv("NOTIFY_TO_EMAIL")
 
 # 28/12/2026 (Andre): o 3D faz 4x mais views por dia que o 2D (722 x 172). So 3D daqui pra frente; os roteiros 2D ficam guardados em conteudo/.
 SO_3D = True
-SHORTS_POR_DIA = 3
+SHORTS_POR_DIA = 1      # 29/12: 1 por dia ate o limite semanal do Claude virar (a fabrica 3D usa o plano); depois voltar para 3 e o alvo do motor3d/fila.py para 6
