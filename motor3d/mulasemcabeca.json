@@ -1,0 +1,22 @@
+{
+ "id": "3d-16-voce-nasceu-como-a-mula-sem-cabeca", "cena": "mulasemcabeca", "tema": "mulasemcabeca",
+ "titulo": "Você nasceu como a Mula sem Cabeça",
+ "titulo_youtube": "Você nasceu como a MULA SEM CABEÇA 🔥 e um menino te parou",
+ "voz": "pt-BR-AntonioNeural", "tom": "-3Hz", "ritmo": "+16%",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como a Mula sem Cabeça."},
+  {"id": "fogo", "texto": "No lugar da cabeça, só fogo. E você ainda relincha."},
+  {"id": "regra", "texto": "Contam que, se a pessoa esconde as unhas, você não vê."},
+  {"id": "menino", "texto": "Hoje, um menino parou na estrada. Mostrando as dez."},
+  {"id": "milho", "texto": "Você avança. Ele levanta um espeto e assa milho no seu pescoço."},
+  {"id": "escuro", "texto": "É que ele se perdeu. Seu fogo é a única luz."},
+  {"id": "freio", "texto": "Aí ele vê o freio de ferro. Segundo a lenda, quem tira, quebra o encanto."},
+  {"id": "voto", "texto": "A: ele tira, você vira moça, e a estrada apaga. B: você leva o menino, e continua mula. Comenta A ou B."}
+ ],
+ "descricao": "E se você nascesse como a Mula sem Cabeça? Um menino perdido, um espeto de milho e um freio de ferro que pode quebrar o seu encanto. O problema é que o seu fogo é a única luz da estrada.",
+ "comentario_fixado": "A ou B? A: você vira moça e a estrada apaga. B: você guia o menino e continua mula.",
+ "tags": ["mula sem cabeça", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda da mula sem cabeça"],
+ "musica": "misterio", "semente_musica": 61, "clima": "noite", "pergunta": ["A: VIRA MOÇA", "B: SEGUE MULA"],
+ "capa_texto": [["VOCÊ NASCEU COMO A", [255,255,255], 92], ["MULA SEM", [255,206,40], 170], ["CABEÇA", [255,206,40], 170]], "capa": 24,
+ "sons": [{"som":"fogo","plano":"nasceu","vol":0.3},{"som":"rugido","plano":"fogo","mais":0.5,"vol":0.15},{"som":"passos","plano":"regra","vol":0.3},{"som":"vento","plano":"menino","vol":0.3},{"som":"passos","plano":"avanca","vol":0.4},{"som":"fogo","plano":"milho","vol":0.25},{"som":"vento","plano":"escuro","vol":0.35},{"som":"impacto","plano":"freio","mais":0.1,"vol":0.2},{"som":"tambor","plano":"moca","vol":0.25},{"som":"passos","plano":"leva","vol":0.2},{"som":"fogo","plano":"comenta","vol":0.25}]
+}
