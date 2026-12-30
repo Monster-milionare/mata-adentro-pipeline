@@ -1,25 +1,12 @@
 {
- "data": "2026-12-29",
+ "data": "2026-12-30",
  "shorts": [
   {
    "slot": 0,
-   "id": "3d-09-voce-nasceu-como-o-uirapuru",
+   "id": "3d-12-voce-nasceu-como-o-boi-da-cara-preta",
    "motor": "3d",
-   "publicar_em": "2026-12-29T17:00:00Z"
-  },
-  {
-   "slot": 1,
-   "id": "3d-10-voce-nasceu-como-a-mae-do-ouro",
-   "motor": "3d",
-   "publicar_em": "2026-12-29T20:10:00Z"
-  },
-  {
-   "slot": 2,
-   "id": "3d-11-voce-nasceu-como-o-urutau",
-   "motor": "3d",
-   "publicar_em": "2026-12-29T23:05:00Z"
+   "publicar_em": "2026-12-30T22:00:00Z"
   }
  ],
- "longo": null,
- "gerado_em": "2026-12-29T21:35:21+00:00"
+ "longo": null
 }
