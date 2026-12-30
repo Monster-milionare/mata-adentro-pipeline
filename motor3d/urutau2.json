@@ -1,0 +1,22 @@
+{
+ "id": "3d-13-voce-nasceu-como-o-urutau-parte-2", "cena": "urutau2", "tema": "urutau_parte_2",
+ "titulo": "Você nasceu como o Urutau, parte 2",
+ "titulo_youtube": "URUTAU parte 2: vocês escolheram gritar, e o menino voltou 🦉",
+ "voz": "pt-BR-AntonioNeural", "tom": "-2Hz", "ritmo": "+16%", "clima": "claro",
+ "falas": [
+  {"id": "nasceu", "texto": "Vocês escolheram gritar."},
+  {"id": "correu", "texto": "A mãe achou o filho, e ele correu como nunca."},
+  {"id": "volta", "texto": "Só que hoje de manhã ele voltou. Com a escola inteira."},
+  {"id": "fama", "texto": "Ele jura que existe um galho que berra."},
+  {"id": "parado", "texto": "Você fica imóvel. Ninguém acredita. Começam a rir dele."},
+  {"id": "menina", "texto": "Só uma menina chega perto, olha bem e pisca pra você."},
+  {"id": "sabe", "texto": "Ela também se esconde. E pede segredo."},
+  {"id": "voto", "texto": "A: você berra, ele vira herói, e vem gente todo dia. B: você cala, guarda o segredo, e ele fica de mentiroso. Comenta A ou B."}
+ ],
+ "descricao": "Parte 2 do Urutau: o menino voltou com a escola inteira para provar que existe um galho que berra. Segundo a lenda, essa ave sabe fingir como ninguém.",
+ "comentario_fixado": "A ou B? A: berra e vem gente todo dia. B: cala e ele fica de mentiroso.",
+ "tags": ["urutau", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda do urutau"],
+ "musica": "misterio", "semente_musica": 151, "pergunta": ["A: BERRA", "B: CALA"],
+ "capa_texto": [["URUTAU", [255,206,40], 190], ["PARTE 2", [255,255,255], 110]], "capa": 24,
+ "sons": [{"som":"susto","plano":"nasceu","vol":0.15},{"som":"passos","plano":"correu","vol":0.4},{"som":"passos","plano":"escola","vol":0.35},{"som":"vento","plano":"fama","vol":0.2},{"som":"tambor","plano":"riem","vol":0.25},{"som":"vento","plano":"menina","vol":0.2},{"som":"tambor","plano":"voto_a","vol":0.3},{"som":"vento","plano":"voto_b","vol":0.2}]
+}
