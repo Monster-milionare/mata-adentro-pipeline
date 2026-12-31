@@ -1,0 +1,23 @@
+{
+ "id": "3d-17-voce-nasceu-como-a-cuca", "cena": "cuca", "tema": "cuca",
+ "titulo": "Você nasceu como a Cuca",
+ "titulo_youtube": "Você nasceu como a CUCA 🐊 e deitaram na sua cama. A ou B?",
+ "voz": "pt-BR-FranciscaNeural", "tom": "-5Hz", "ritmo": "+15%", "clima": "noite",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como a Cuca."},
+  {"id": "cara", "texto": "Uma bruxa com cara de jacaré."},
+  {"id": "regra", "texto": "Contam que você só dorme uma noite a cada sete anos."},
+  {"id": "hoje", "texto": "A noite é hoje. Aí batem na porta da sua gruta."},
+  {"id": "vigia", "texto": "É o vigia da vila. Há um ano ele não prega o olho."},
+  {"id": "careta", "texto": "Você faz a sua pior careta. Ele nem liga."},
+  {"id": "cama", "texto": "Só que ele vê a sua cama, deita e ronca."},
+  {"id": "sono", "texto": "E o seu sono está chegando. Se passar, só daqui a sete anos."},
+  {"id": "voto", "texto": "A: você acorda o vigia, e ele nunca mais dorme. B: você deixa, e fica mais sete anos acordada. Comenta A ou B."}
+ ],
+ "descricao": "E se você nascesse como a Cuca? Segundo a lenda, uma bruxa que quase nunca dorme. Justo na noite do seu sono, alguém deita na sua cama.",
+ "comentario_fixado": "A ou B? A: acorda o vigia e ele nunca mais dorme. B: deixa e fica mais sete anos acordada.",
+ "tags": ["cuca", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda da cuca"],
+ "musica": "misterio", "semente_musica": 193, "pergunta": ["A: ACORDA", "B: DEIXA"],
+ "capa_texto": [["VOCÊ NASCEU COMO A", [255,255,255], 92], ["CUCA", [255,206,40], 190]], "capa": 24,
+ "sons": [{"som":"vento","plano":"nasceu","vol":0.2},{"som":"rugido","plano":"cara","vol":0.1},{"som":"impacto","plano":"porta","vol":0.3},{"som":"passos","plano":"vigia","vol":0.3},{"som":"rugido","plano":"careta","mais":0.2,"vol":0.22},{"som":"impacto","plano":"deita","vol":0.2},{"som":"tambor","plano":"sono","vol":0.25},{"som":"tambor","plano":"voto_a","vol":0.3},{"som":"vento","plano":"voto_b","vol":0.2}]
+}
