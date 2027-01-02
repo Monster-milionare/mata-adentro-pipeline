@@ -1,0 +1,23 @@
+{
+ "id": "3d-18-voce-nasceu-como-o-anhanga", "cena": "anhanga", "tema": "anhanga",
+ "titulo": "Você nasceu como o Anhangá",
+ "titulo_youtube": "Você nasceu como o ANHANGÁ 🦌🔥 e querem a sua foto",
+ "voz": "pt-BR-AntonioNeural", "tom": "-3Hz", "ritmo": "+16%", "clima": "padrao",
+ "falas": [
+  {"id": "nasceu", "texto": "Você nasceu como o Anhangá."},
+  {"id": "veado", "texto": "Um veado todo branco, com olhos de fogo."},
+  {"id": "regra", "texto": "Contam que você protege os filhotes. Quem persegue um, se perde na mata."},
+  {"id": "moca", "texto": "Hoje, uma fotógrafa chegou no seu rio."},
+  {"id": "medo", "texto": "Você acende os olhos pra assustar. Ela sorri."},
+  {"id": "virada", "texto": "Ela não quer caçar. Semana que vem, as máquinas derrubam tudo."},
+  {"id": "prova", "texto": "Uma foto sua pode salvar a mata."},
+  {"id": "mundo", "texto": "Mas aí o mundo inteiro vai querer te achar."},
+  {"id": "voto", "texto": "A: você posa, salva a mata e nunca mais tem sossego. B: você some, continua lenda, e as máquinas entram. Comenta A ou B."}
+ ],
+ "descricao": "E se você nascesse como o Anhangá? Segundo a lenda, um veado branco de olhos de fogo que protege os filhotes. Agora uma única foto pode mudar o destino da mata.",
+ "comentario_fixado": "A ou B? A: posa e perde o sossego. B: some e as máquinas entram.",
+ "tags": ["anhangá", "folclore brasileiro", "lendas brasileiras", "animação 3d", "voce nasceu como", "lenda do anhangá"],
+ "musica": "misterio", "semente_musica": 163, "pergunta": ["A: POSA", "B: SOME"],
+ "capa_texto": [["VOCÊ NASCEU COMO O", [255,255,255], 92], ["ANHANGÁ", [255,206,40], 190]], "capa": 24,
+ "sons": [{"som":"vento","plano":"nasceu","vol":0.25},{"som":"impacto","plano":"nasceu","mais":0.2,"vol":0.15},{"som":"passos","plano":"perdido","vol":0.3},{"som":"passos","plano":"moca","vol":0.25},{"som":"susto","plano":"olhos","mais":0.2,"vol":0.15},{"som":"rugido","plano":"maquinas","vol":0.2},{"som":"tambor","plano":"mundo","vol":0.3},{"som":"tambor","plano":"voto_a","vol":0.3},{"som":"vento","plano":"voto_b","vol":0.25}]
+}
